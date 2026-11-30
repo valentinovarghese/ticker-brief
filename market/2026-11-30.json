@@ -1,0 +1,308 @@
+{
+  "date": "2026-11-30",
+  "as_of_utc": "2026-11-30T12:58:34Z",
+  "headline": "Monday rally widens as China PMI and oil supply risks reset the test",
+  "overview": "At the Monday 30 November 13:00 GMT editorial cutoff, London was open and New York was 08:00 EST, before the 09:30 NYSE open. Friday 27 November is the latest completed US cash session, with the S&P 500 up 1.6%, the Dow 1.2% and the Nasdaq 2.3% in an early close. Asian shares and European markets extended the rebound on Monday, while China’s official manufacturing PMI stayed below 50 and OPEC+ disclosed no 2027 targets. Monday US futures and regional prices are intraday observations; no Monday US close is asserted.",
+  "general": [
+    {
+      "id": "equities",
+      "label": "Equities",
+      "items": [
+        {
+          "headline": "Asian and European shares extend Friday’s AI rebound",
+          "detail": "AP reported Monday 30 November that South Korea’s Kospi rose 6.2%, Taiwan’s Taiex 4.6%, Japan’s Nikkei 2.3%, and the Hang Seng 0.9%; early European DAX and CAC gains were smaller. US S&P futures were up 0.5% before the New York open. These are intraday or completed non-US observations, not a Monday US cash close.",
+          "why": "The rebound has widened beyond Friday’s US half-day, but Libella noted cap-weighted leadership and rising yields, leaving the test dependent on this week’s AI news and full-session breadth.",
+          "watch": "Compare Monday US cash breadth, volume and semiconductor leadership with Friday’s shortened close and the equal-weighted index.",
+          "status": "new",
+          "as_of": "2026-11-30",
+          "sources": [
+            {
+              "title": "AP Monday global markets",
+              "url": "https://apnews.com/article/stocks-markets-oil-8957deb2d799308d1aeada9f4f2dd158",
+              "published": "2026-11-30"
+            },
+            {
+              "title": "Libella Monday cross-asset report",
+              "url": "https://www.libella-group.com/morning/2026-11-30/",
+              "published": "2026-11-30"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "treasuries_bonds",
+      "label": "Treasuries and bonds",
+      "items": [
+        {
+          "headline": "Yields rise with the equity rebound",
+          "detail": "Libella reported the US 10-year yield at 4.96% implied in futures early Monday, up 2 basis points, after the 10-year cash yield rose 9 basis points to 4.94% Friday. Monday’s futures-implied rate is not a completed Treasury cash close.",
+          "why": "Stocks rising while yields rise means the rally is not simply a discount-rate relief move. Higher rates can challenge long-duration AI valuations, so Monday’s cash curve and the week’s employment data are critical tests.",
+          "watch": "Compare Monday Treasury cash yields with equity breadth and Friday’s 4.94% 10-year close.",
+          "status": "new",
+          "as_of": "2026-11-30",
+          "sources": [
+            {
+              "title": "Libella Monday cross-asset report",
+              "url": "https://www.libella-group.com/morning/2026-11-30/",
+              "published": "2026-11-30"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "credit",
+      "label": "Corporate credit",
+      "items": [
+        {
+          "headline": "Nvidia rating watch sharpens the credit test",
+          "detail": "Reuters reported Friday that S&P had put Nvidia’s credit rating on watch for a possible downgrade, while the company’s shares remained volatile. The last opened broad high-yield spread observation in this publication predates the latest AI selloff; no fresh market-wide spread is asserted here.",
+          "why": "A rating watch is a company-specific funding signal and cannot be treated as a general credit-market break. It does, however, make bond pricing and spread breadth important tests of whether AI governance and spending concerns are crossing from equity into debt.",
+          "watch": "Read the dated S&P rating notice and Friday investment-grade and high-yield spreads before concluding credit contagion.",
+          "status": "carry_forward",
+          "as_of": "2026-11-27",
+          "sources": [
+            {
+              "title": "Reuters Friday cross-asset and Nvidia report",
+              "url": "https://www.lse.co.uk/news/global-markets-global-stocks-rally-on-ai-rebound-after-bruising-month-while-treasuries-dip-lxwy30nwxras5by.html",
+              "published": "2026-11-27"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "currencies",
+      "label": "Currencies",
+      "items": [
+        {
+          "headline": "Dollar firms against yen and euro",
+          "detail": "AP reported the dollar at 159.73 yen, up from 159.49, while the euro slipped to $1.0919 from $1.0940 early Monday. These are intraday FX observations at the global-market cutoff. The observation is dated and remains subject to confirmation in the next completed session.",
+          "why": "A firmer dollar can tighten conditions for emerging-market borrowers and reduce translated overseas revenue, while also reflecting higher US yields. The next completed FX session and employment data will test persistence. A second observation is needed before drawing a durable market conclusion.",
+          "watch": "Compare Monday FX closes with Treasury yields and this week’s US labour data.",
+          "status": "new",
+          "as_of": "2026-11-30",
+          "sources": [
+            {
+              "title": "AP Monday FX observations",
+              "url": "https://apnews.com/article/stocks-markets-oil-8957deb2d799308d1aeada9f4f2dd158",
+              "published": "2026-11-30"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "crypto",
+      "label": "Crypto",
+      "items": [
+        {
+          "headline": "Bitcoin recovers amid the wider risk rebound",
+          "detail": "LGT’s Friday 27 November market note reported bitcoin up about 2% near $61,800 while gold and equities also recovered. The publication’s previous Coinbase one-minute observation was $58,580.61 at 13:00 GMT on Wednesday 25 November; the two prices are from different sources and times.",
+          "why": "The improvement is consistent with a broader risk rebound but does not identify leverage, fund flows or a company catalyst. Crypto trades continuously through the US holiday, so its move is an early signal that still needs multi-venue confirmation.",
+          "watch": "Check Friday multi-venue BTC prices and volume alongside the shortened US equity session.",
+          "status": "carry_forward",
+          "as_of": "2026-11-27",
+          "sources": [
+            {
+              "title": "LGT Friday cross-asset note",
+              "url": "https://www.lgt.com/li-en/market-view/china-s-support-plans-lift-asian-stocks-388920",
+              "published": "2026-11-27"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "commodities",
+      "label": "Commodities",
+      "items": [
+        {
+          "headline": "Oil rises after OPEC+ withholds 2027 targets",
+          "detail": "AP reported Monday Brent crude up 1% to $91.77 and US crude up 1% to $83.92. The move followed an OPEC+ meeting where major members warned of energy-supply interruptions but did not disclose 2027 production targets.",
+          "why": "Oil strength can reinforce inflation and transport-cost pressure while the market awaits supply policy. The lack of targets leaves a policy gap, so the cash price and official follow-up matter more than the first Monday quote.",
+          "watch": "Check the OPEC+ production statement, tanker flows and Monday oil settlement before changing the inflation read.",
+          "status": "new",
+          "as_of": "2026-11-30",
+          "sources": [
+            {
+              "title": "AP Monday oil and OPEC+ report",
+              "url": "https://apnews.com/article/stocks-markets-oil-8957deb2d799308d1aeada9f4f2dd158",
+              "published": "2026-11-30"
+            },
+            {
+              "title": "AP OPEC+ statement report",
+              "url": "https://apnews.com/article/opec-oil-production-iran-russia-2027-e5c80bd54ebd8c28e051ccdc209a0baa",
+              "published": "2026-11-30"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "housing",
+      "label": "Housing",
+      "items": [
+        {
+          "headline": "October new-home sales rise, with uncertainty around the estimate",
+          "detail": "The Census Bureau reported on Wednesday 25 November that October new single-family home sales ran at a seasonally adjusted annual rate of 701,000, 14.2% above September’s 614,000 estimate. The stated uncertainty interval was ±22.6 percentage points; inventory was 470,000 and 8.0 months of supply.",
+          "why": "The point estimate suggests stronger buying than September, but the wide sampling interval means a firm month-on-month increase is not established. The eight-month supply and higher mortgage rates remain relevant to builders’ pricing power and construction plans.",
+          "watch": "Compare the next monthly sales revision with mortgage applications, builder orders and the December 23 Census release.",
+          "status": "carry_forward",
+          "as_of": "2026-11-27",
+          "sources": [
+            {
+              "title": "US Census October new residential sales",
+              "url": "https://www.census.gov/construction/nrs/current/index.html",
+              "published": "2026-11-25"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "us_policy",
+      "label": "US policy",
+      "items": [
+        {
+          "headline": "Jobs week follows strong growth and sticky inflation",
+          "detail": "AP said Monday that this week’s US data will examine employment, industry and consumer sentiment after Q3 growth and October inflation remained strong. Friday’s employment report is the main policy test before the December Fed meeting; Monday Chicago PMI and other releases were still ahead at the cutoff. The observation is dated and remains subject to confirmation in the next completed session.",
+          "why": "Markets are pricing a high chance of another December hike, so a labour surprise can move yields and AI valuations together. The Monday pre-open cannot establish the policy outcome. A second observation is needed before drawing a durable market conclusion.",
+          "watch": "Compare the Friday payrolls, wages and unemployment data with Treasury yields and December Fed pricing.",
+          "status": "new",
+          "as_of": "2026-11-30",
+          "sources": [
+            {
+              "title": "AP Monday US outlook",
+              "url": "https://apnews.com/article/stocks-markets-oil-8957deb2d799308d1aeada9f4f2dd158",
+              "published": "2026-11-30"
+            },
+            {
+              "title": "Libella Monday catalysts",
+              "url": "https://www.libella-group.com/morning/2026-11-30/",
+              "published": "2026-11-30"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "international": [
+    {
+      "id": "uk",
+      "label": "UK",
+      "items": [
+        {
+          "headline": "FTSE edges higher with the global rebound",
+          "detail": "AP reported Britain’s FTSE 100 up 0.2% to 10,722.17 in early Monday trading. London was open at the editorial cutoff, so the quote is intraday rather than a completed UK close.",
+          "why": "The smaller UK gain versus Asian chip benchmarks suggests a different sector mix and less direct AI beta. The completed London close, sterling and commodity sectors will show how much of the move is global versus local.",
+          "watch": "Check the FTSE close, sterling and mining breadth against Monday US cash trading.",
+          "status": "new",
+          "as_of": "2026-11-30",
+          "sources": [
+            {
+              "title": "AP Monday European markets",
+              "url": "https://apnews.com/article/stocks-markets-oil-8957deb2d799308d1aeada9f4f2dd158",
+              "published": "2026-11-30"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "euro_area",
+      "label": "Euro area",
+      "items": [
+        {
+          "headline": "European shares rise ahead of inflation data",
+          "detail": "AP reported the DAX up 0.2% and CAC 40 up 0.3% in early Monday trading. Libella listed German November flash inflation and a hearing by ECB President Christine Lagarde as Monday catalysts. The observation is dated and remains subject to confirmation in the next completed session.",
+          "why": "European equities are participating, but inflation data and bond yields can change the policy signal quickly. Early gains are not evidence that tariff and rate risks have disappeared. A second observation is needed before drawing a durable market conclusion.",
+          "watch": "Read the German inflation release and compare Monday European closes with bund yields and the euro.",
+          "status": "new",
+          "as_of": "2026-11-30",
+          "sources": [
+            {
+              "title": "AP Monday European markets",
+              "url": "https://apnews.com/article/stocks-markets-oil-8957deb2d799308d1aeada9f4f2dd158",
+              "published": "2026-11-30"
+            },
+            {
+              "title": "Libella Monday catalysts",
+              "url": "https://www.libella-group.com/morning/2026-11-30/",
+              "published": "2026-11-30"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "china",
+      "label": "China",
+      "items": [
+        {
+          "headline": "China manufacturing remains in contraction",
+          "detail": "AP reported Monday that China’s official manufacturing PMI edged to 49.4 in November from 49.3 in October, with new orders flat at 49.4 and construction PMI at 49.5. High-tech manufacturing was 50.9 and equipment manufacturing 50.3, showing a split between weak domestic demand and technology-linked activity.",
+          "why": "A second month below 50 keeps pressure on Chinese domestic-demand expectations even as AI and export orders support selected sectors. Friday’s market-support rally therefore needs real orders and construction improvement to become a durable macro signal.",
+          "watch": "Watch December orders, construction data and Monday Chinese equity breadth after the PMI release.",
+          "status": "new",
+          "as_of": "2026-11-30",
+          "sources": [
+            {
+              "title": "AP China November PMI report",
+              "url": "https://apnews.com/article/china-economy-factory-pmi-exports-21710f07118ff4fbe4eb261eff941948",
+              "published": "2026-11-30"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "japan",
+      "label": "Japan",
+      "items": [
+        {
+          "headline": "Nikkei clears 60,000 as chip shares lead",
+          "detail": "AP reported Japan’s Nikkei 225 up 2.3% to 60,070.75 Monday, while Libella cited a chip-led Asian rally. The move is a completed Japanese session, not a US close, and tariff and yen risks remain in the background.",
+          "why": "A broad regional rebound supports risk appetite, but concentration in semiconductors makes the move sensitive to Nvidia news, export controls and rates. Monday US trading is the next cross-market test.",
+          "watch": "Compare Monday US semiconductor breadth and yen movement with Tuesday’s Japanese follow-through.",
+          "status": "new",
+          "as_of": "2026-11-30",
+          "sources": [
+            {
+              "title": "AP Monday global markets",
+              "url": "https://apnews.com/article/stocks-markets-oil-8957deb2d799308d1aeada9f4f2dd158",
+              "published": "2026-11-30"
+            },
+            {
+              "title": "Libella Monday cross-asset report",
+              "url": "https://www.libella-group.com/morning/2026-11-30/",
+              "published": "2026-11-30"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "other_world",
+      "label": "Other world",
+      "items": [
+        {
+          "headline": "Cobalt export suspension adds a battery-material risk",
+          "detail": "AP reported Monday that Congo, the world’s largest cobalt producer, suspended cobalt exports from mining operations until further notice beginning 30 November. Congo supplies roughly 75% of global cobalt, a metal used in rechargeable batteries.",
+          "why": "The policy can tighten battery-material availability and alter costs for EV, phone and storage supply chains, although inventories and demand weakness may cushion the initial effect. No price settlement is asserted here.",
+          "watch": "Track cobalt prices, inventory data and the duration or exemptions in Congo’s export notice.",
+          "status": "new",
+          "as_of": "2026-11-30",
+          "sources": [
+            {
+              "title": "AP Congo cobalt export suspension",
+              "url": "https://apnews.com/article/congo-minerals-cobalt-exports-8940b18155b090c03e74aefe30f0ecb5",
+              "published": "2026-11-30"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
