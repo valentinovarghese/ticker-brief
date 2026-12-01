@@ -1,0 +1,313 @@
+{
+  "date": "2026-12-01",
+  "as_of_utc": "2026-12-01T13:00:00Z",
+  "headline": "Tuesday pre-open: chip-led US gain meets oil and China risks",
+  "overview": "At Tuesday 1 December 13:00 GMT, New York was 08:00 EST and the NYSE had not opened. Monday 30 November is the latest completed US equity session: the S&P 500 rose 0.6%, Nasdaq 1.4% and Dow 0.1%. Tuesday Asian trading was mixed, European cash markets were open, and oil rose amid renewed Strait of Hormuz attacks. The US policy backdrop includes Friday payrolls and next week’s Fed meeting. All Tuesday futures, FX and commodity readings are intraday; no unfinished US cash close is presented.",
+  "general": [
+    {
+      "id": "equities",
+      "label": "Equities",
+      "items": [
+        {
+          "headline": "Monday Nasdaq led as Tuesday futures edge higher",
+          "detail": "AP reported that Monday 30 November’s completed Nasdaq gained 1.4%, S&P 500 0.6%, and Dow 0.1%, helped by chip names including Broadcom and Micron. On Tuesday 1 December AP quoted S&P futures up 0.3% before the US open, while Asian markets were mixed.",
+          "why": "The gap between chip-led Nasdaq performance and the smaller Dow gain shows uneven participation. Tuesday’s pre-open futures cannot confirm a full-session extension, especially with Nvidia governance scrutiny and payrolls ahead.",
+          "watch": "Compare Tuesday US cash breadth, chip leadership and volume with Monday’s completed close.",
+          "status": "new",
+          "as_of": "2026-12-01",
+          "sources": [
+            {
+              "title": "AP Monday US index close",
+              "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-01d37d1c7da807972b4c6e288369340b",
+              "published": "2026-11-30"
+            },
+            {
+              "title": "AP Tuesday global markets",
+              "url": "https://apnews.com/article/stock-markets-ai-earnings-oil-8350c15ef1bf5669e44ec0e4163d64f9",
+              "published": "2026-12-01"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "treasuries_bonds",
+      "label": "Treasuries and bonds",
+      "items": [
+        {
+          "headline": "Short yields rise before payrolls",
+          "detail": "HSBC reported the US 10-year Treasury yield rose 2 basis points to 4.95% Monday, while AP said the two-year yield climbed to 4.76% from 4.69%. These are completed Monday cash-market references; Tuesday’s bond trading is not yet complete.",
+          "why": "The front-end move shows a sharper reassessment of the Fed path than the ten-year move. A rate rise can challenge long-duration technology valuations even when the Nasdaq is higher, so payrolls and the next Fed meeting are central tests.",
+          "watch": "Compare Tuesday Treasury cash yields with Friday payrolls and December Fed pricing.",
+          "status": "new",
+          "as_of": "2026-12-01",
+          "sources": [
+            {
+              "title": "HSBC Tuesday market review",
+              "url": "https://www.hsbc.com.sg/wealth/insights/asset-class-views/investment-daily/id/",
+              "published": "2026-12-01"
+            },
+            {
+              "title": "AP Tuesday bond context",
+              "url": "https://apnews.com/article/stock-markets-ai-earnings-oil-8350c15ef1bf5669e44ec0e4163d64f9",
+              "published": "2026-12-01"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "credit",
+      "label": "Corporate credit",
+      "items": [
+        {
+          "headline": "Nvidia rating watch sharpens the credit test",
+          "detail": "Reuters reported Friday that S&P had put Nvidia’s credit rating on watch for a possible downgrade, while the company’s shares remained volatile. The last opened broad high-yield spread observation in this publication predates the latest AI selloff; no fresh market-wide spread is asserted here.",
+          "why": "A rating watch is a company-specific funding signal and cannot be treated as a general credit-market break. It does, however, make bond pricing and spread breadth important tests of whether AI governance and spending concerns are crossing from equity into debt.",
+          "watch": "Read the dated S&P rating notice and Friday investment-grade and high-yield spreads before concluding credit contagion.",
+          "status": "carry_forward",
+          "as_of": "2026-11-27",
+          "sources": [
+            {
+              "title": "Reuters Friday cross-asset and Nvidia report",
+              "url": "https://www.lse.co.uk/news/global-markets-global-stocks-rally-on-ai-rebound-after-bruising-month-while-treasuries-dip-lxwy30nwxras5by.html",
+              "published": "2026-11-27"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "currencies",
+      "label": "Currencies",
+      "items": [
+        {
+          "headline": "Dollar rises against yen in early trade",
+          "detail": "AP quoted 159.74 yen per dollar early Tuesday 1 December versus 159.55 previously, while the euro rose to $1.0917 from $1.0866. These are intraday global FX readings, not a completed daily currency close.",
+          "why": "A firmer dollar against the yen can affect Japanese import costs and US overseas earnings translation. The euro’s simultaneous rise shows the dollar move is not uniform, so rates and country-specific news must be checked before assigning one cause.",
+          "watch": "Compare Tuesday FX closes with US yields, ECB data and Bank of Japan signals.",
+          "status": "new",
+          "as_of": "2026-12-01",
+          "sources": [
+            {
+              "title": "AP Tuesday FX quotes",
+              "url": "https://apnews.com/article/stock-markets-ai-earnings-oil-8350c15ef1bf5669e44ec0e4163d64f9",
+              "published": "2026-12-01"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "crypto",
+      "label": "Crypto",
+      "items": [
+        {
+          "headline": "Bitcoin recovers amid the wider risk rebound",
+          "detail": "LGT’s Friday 27 November market note reported bitcoin up about 2% near $61,800 while gold and equities also recovered. The publication’s previous Coinbase one-minute observation was $58,580.61 at 13:00 GMT on Wednesday 25 November; the two prices are from different sources and times.",
+          "why": "The improvement is consistent with a broader risk rebound but does not identify leverage, fund flows or a company catalyst. Crypto trades continuously through the US holiday, so its move is an early signal that still needs multi-venue confirmation.",
+          "watch": "Check Friday multi-venue BTC prices and volume alongside the shortened US equity session.",
+          "status": "carry_forward",
+          "as_of": "2026-11-27",
+          "sources": [
+            {
+              "title": "LGT Friday cross-asset note",
+              "url": "https://www.lgt.com/li-en/market-view/china-s-support-plans-lift-asian-stocks-388920",
+              "published": "2026-11-27"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "commodities",
+      "label": "Commodities",
+      "items": [
+        {
+          "headline": "Oil jumps on renewed Hormuz attacks",
+          "detail": "AP reported Tuesday Brent crude up 1.7% to $89.48 and US crude up 1.8% to $83.92 as attacks resumed in the Strait of Hormuz. HSBC recorded Monday WTI settlement down 0.8% at $82.40, making Tuesday’s rebound an intraday reversal rather than a completed close.",
+          "why": "Shipping disruptions can raise insurance, fuel and freight costs, complicating the inflation outlook. The move needs confirmation from actual tanker flows and settlement prices before being treated as persistent supply loss.",
+          "watch": "Check confirmed shipping incidents, tanker traffic and Tuesday oil settlements.",
+          "status": "new",
+          "as_of": "2026-12-01",
+          "sources": [
+            {
+              "title": "AP Tuesday oil report",
+              "url": "https://apnews.com/article/stock-markets-ai-earnings-oil-8350c15ef1bf5669e44ec0e4163d64f9",
+              "published": "2026-12-01"
+            },
+            {
+              "title": "HSBC Monday oil settlement",
+              "url": "https://www.hsbc.com.sg/wealth/insights/asset-class-views/investment-daily/id/",
+              "published": "2026-12-01"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "housing",
+      "label": "Housing",
+      "items": [
+        {
+          "headline": "October new-home sales rise, with uncertainty around the estimate",
+          "detail": "The Census Bureau reported on Wednesday 25 November that October new single-family home sales ran at a seasonally adjusted annual rate of 701,000, 14.2% above September’s 614,000 estimate. The stated uncertainty interval was ±22.6 percentage points; inventory was 470,000 and 8.0 months of supply.",
+          "why": "The point estimate suggests stronger buying than September, but the wide sampling interval means a firm month-on-month increase is not established. The eight-month supply and higher mortgage rates remain relevant to builders’ pricing power and construction plans.",
+          "watch": "Compare the next monthly sales revision with mortgage applications, builder orders and the December 23 Census release.",
+          "status": "carry_forward",
+          "as_of": "2026-11-27",
+          "sources": [
+            {
+              "title": "US Census October new residential sales",
+              "url": "https://www.census.gov/construction/nrs/current/index.html",
+              "published": "2026-11-25"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "us_policy",
+      "label": "US policy",
+      "items": [
+        {
+          "headline": "US warns companies about China operating risk",
+          "detail": "AP reported a joint US government warning issued Monday 30 November about risks to American companies in China, including potential seizure of proprietary information and punishment for complying with US export rules. Tuesday’s US cash session was not yet open.",
+          "why": "The notice raises legal and operational uncertainty for firms with China supply chains or technology exposure, beyond the already proposed tariffs. The actual effect depends on company disclosures and any enforcement action, not a pre-open market move.",
+          "watch": "Track official notice details, company responses and Tuesday US technology breadth.",
+          "status": "new",
+          "as_of": "2026-12-01",
+          "sources": [
+            {
+              "title": "AP US China business warning",
+              "url": "https://apnews.com/article/us-china-nvidia-huang-15c8a251dd64e1de31eb6e3f72e9b8a0",
+              "published": "2026-11-30"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "international": [
+    {
+      "id": "uk",
+      "label": "UK",
+      "items": [
+        {
+          "headline": "FTSE rises in early Tuesday trading",
+          "detail": "AP reported Britain’s FTSE 100 up 0.5% to 10,744.17 in early Tuesday 1 December trade. HSBC said Monday’s FTSE had closed little changed, so the new reading is an intraday move from a flat completed session.",
+          "why": "The contrast suggests a fresh risk response rather than momentum from Monday’s close, but UK sector mix and oil exposure differ from the US technology market. Full-session breadth and sterling are needed to interpret it.",
+          "watch": "Check Tuesday FTSE closing breadth, energy shares and sterling against US cash trading.",
+          "status": "new",
+          "as_of": "2026-12-01",
+          "sources": [
+            {
+              "title": "AP Tuesday Europe report",
+              "url": "https://apnews.com/article/stock-markets-ai-earnings-oil-8350c15ef1bf5669e44ec0e4163d64f9",
+              "published": "2026-12-01"
+            },
+            {
+              "title": "HSBC Monday UK close",
+              "url": "https://www.hsbc.com.sg/wealth/insights/asset-class-views/investment-daily/id/",
+              "published": "2026-12-01"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "euro_area",
+      "label": "Euro area",
+      "items": [
+        {
+          "headline": "DAX and CAC rise as policy data approach",
+          "detail": "AP reported the DAX up 0.6% and CAC 40 up 0.3% in early Tuesday trading. HSBC recorded Monday’s DAX down 0.3% and CAC down 0.1%, so Tuesday’s move partly reverses the prior session rather than extending it.",
+          "why": "European valuation support is sensitive to inflation, tariff terms and bond yields. Early index gains can narrow before the close, and the euro-area inflation release is a more direct policy test.",
+          "watch": "Compare Tuesday European cash closes with inflation data, bund yields and the euro.",
+          "status": "new",
+          "as_of": "2026-12-01",
+          "sources": [
+            {
+              "title": "AP Tuesday Europe report",
+              "url": "https://apnews.com/article/stock-markets-ai-earnings-oil-8350c15ef1bf5669e44ec0e4163d64f9",
+              "published": "2026-12-01"
+            },
+            {
+              "title": "HSBC Monday Europe close",
+              "url": "https://www.hsbc.com.sg/wealth/insights/asset-class-views/investment-daily/id/",
+              "published": "2026-12-01"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "china",
+      "label": "China",
+      "items": [
+        {
+          "headline": "Chinese shares fall as robot controls widen",
+          "detail": "AP reported Tuesday Shanghai’s Composite down 0.6% and Hong Kong’s Hang Seng down 0.4%. China also introduced licensing for exports of certain advanced robots announced Monday; AP said Unitree shares fell more than 8% Tuesday while UBTech declined more than 3%.",
+          "why": "The controls may affect the robotics supply chain even as China promotes strategic technology. The index losses and company declines do not establish the long-run economic effect; implementation details and customer exposure matter.",
+          "watch": "Watch license criteria, exporter disclosures and Wednesday Chinese technology breadth.",
+          "status": "new",
+          "as_of": "2026-12-01",
+          "sources": [
+            {
+              "title": "AP Tuesday global markets",
+              "url": "https://apnews.com/article/stock-markets-ai-earnings-oil-8350c15ef1bf5669e44ec0e4163d64f9",
+              "published": "2026-12-01"
+            },
+            {
+              "title": "AP China robotics controls",
+              "url": "https://apnews.com/article/china-robots-military-us-export-5c50feae62b29f1343907cf921716242",
+              "published": "2026-12-01"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "japan",
+      "label": "Japan",
+      "items": [
+        {
+          "headline": "Nikkei adds to chip-led recovery",
+          "detail": "AP reported Japan’s Nikkei 225 up 0.5% to 60,355.85 Tuesday, with SoftBank Group up 4.7%. The dollar also strengthened to 159.74 yen in early trading, an FX observation that can alter exporters’ earnings translations.",
+          "why": "The index gain extends Monday’s chip-led rally but remains exposed to higher energy costs and yen volatility. SoftBank’s move alone cannot establish sustained domestic demand or broad market participation.",
+          "watch": "Compare Wednesday Japanese breadth, SoftBank follow-through and yen moves with Tuesday US technology trading.",
+          "status": "new",
+          "as_of": "2026-12-01",
+          "sources": [
+            {
+              "title": "AP Tuesday Japan and FX report",
+              "url": "https://apnews.com/article/stock-markets-ai-earnings-oil-8350c15ef1bf5669e44ec0e4163d64f9",
+              "published": "2026-12-01"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "other_world",
+      "label": "Other world",
+      "items": [
+        {
+          "headline": "Korea’s export surge supports chip shares",
+          "detail": "AP reported Tuesday South Korea’s Kospi up 1.2% to 5,284.58 and November exports at a record $121.64 billion, more than double a year earlier, with chips accounting for much of the increase. Taiwan’s Taiex gained 1% while India’s Sensex fell 0.8%.",
+          "why": "The export number gives firmer demand evidence for regional semiconductors than index momentum alone, but the contrast with India shows global risk appetite is not uniform. Subsequent orders and margins will test sustainability.",
+          "watch": "Check Korean export composition and chip orders against Wednesday regional breadth and US semiconductor closes.",
+          "status": "new",
+          "as_of": "2026-12-01",
+          "sources": [
+            {
+              "title": "AP Tuesday Asian markets",
+              "url": "https://apnews.com/article/stock-markets-ai-earnings-oil-8350c15ef1bf5669e44ec0e4163d64f9",
+              "published": "2026-12-01"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
