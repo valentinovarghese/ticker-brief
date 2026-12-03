@@ -1,0 +1,308 @@
+{
+  "date": "2026-12-02",
+  "as_of_utc": "2026-12-02T12:57:50Z",
+  "headline": "Wednesday pre-open: AI nerves return as jobs and yields take focus",
+  "overview": "At Wednesday 2 December 13:00 GMT, London was open and New York was 08:00 EST, before the NYSE open. Tuesday 1 December is the latest completed US cash session: the S&P 500 rose 0.8%, Nasdaq 1.3% and Dow 0.2% in a broad AI-led advance. Wednesday futures were mixed with Nvidia lower before congressional questioning, while Asian shares rose and European markets were muted. Oil and Treasury yields remain elevated, and Friday payrolls are the next major policy test. No Wednesday US cash close is asserted.",
+  "general": [
+    {
+      "id": "equities",
+      "label": "Equities",
+      "items": [
+        {
+          "headline": "US futures mixed after AI-led Tuesday advance",
+          "detail": "AP reported Tuesday 1 December’s completed S&P 500 up 0.8%, Nasdaq up 1.3% and Dow up 0.2%. Early Wednesday AP reported mixed US futures and Nvidia down 2% before testimony by its general counsel. Asian equities were mostly higher and European markets muted. This is a dated observation and requires confirmation in the next completed session.",
+          "why": "The completed Tuesday breadth supports the rebound, but the pre-open Nvidia move and upcoming congressional testimony test whether governance and export-control risks can interrupt the AI trade. A second observation is needed before drawing a durable conclusion.",
+          "watch": "Compare Wednesday cash breadth and semiconductor volume with Tuesday’s completed close.",
+          "status": "new",
+          "as_of": "2026-12-02",
+          "sources": [
+            {
+              "title": "AP Tuesday US index close",
+              "url": "https://apnews.com/article/75aba9fb5759b3e8046092cf4f69f3f3",
+              "published": "2026-12-01"
+            },
+            {
+              "title": "AP Wednesday pre-open markets",
+              "url": "https://apnews.com/article/1a64d4af96f4dba9240caffb351b6af8c",
+              "published": "2026-12-02"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "treasuries_bonds",
+      "label": "Treasuries and bonds",
+      "items": [
+        {
+          "headline": "Yields stay high ahead of payrolls",
+          "detail": "AP said Tuesday Treasury yields jumped after strong economic reports and oil gains; market coverage put the 10-year around 5%. Friday’s payrolls remain the next major US rates test, while Wednesday’s cash curve is not yet complete.",
+          "why": "High yields can cap long-duration valuations even as equities rally, making the AI rebound vulnerable to a stronger-than-expected labour report. The exact yield and curve shape matter more than a single headline level.",
+          "watch": "Compare Wednesday’s Treasury curve and Friday payrolls with December Fed pricing.",
+          "status": "new",
+          "as_of": "2026-12-02",
+          "sources": [
+            {
+              "title": "AP Tuesday market close",
+              "url": "https://apnews.com/article/75aba9fb5759b3e8046092cf4f69f3f3",
+              "published": "2026-12-01"
+            },
+            {
+              "title": "AP Tuesday jobs context",
+              "url": "https://apnews.com/article/f19b7adb0a9baabfa7a349a5421f40bc",
+              "published": "2026-12-01"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "credit",
+      "label": "Corporate credit",
+      "items": [
+        {
+          "headline": "Nvidia rating watch sharpens the credit test",
+          "detail": "Reuters reported Friday that S&P had put Nvidia’s credit rating on watch for a possible downgrade, while the company’s shares remained volatile. The last opened broad high-yield spread observation in this publication predates the latest AI selloff; no fresh market-wide spread is asserted here.",
+          "why": "A rating watch is a company-specific funding signal and cannot be treated as a general credit-market break. It does, however, make bond pricing and spread breadth important tests of whether AI governance and spending concerns are crossing from equity into debt.",
+          "watch": "Read the dated S&P rating notice and Friday investment-grade and high-yield spreads before concluding credit contagion.",
+          "status": "carry_forward",
+          "as_of": "2026-11-27",
+          "sources": [
+            {
+              "title": "Reuters Friday cross-asset and Nvidia report",
+              "url": "https://www.lse.co.uk/news/global-markets-global-stocks-rally-on-ai-rebound-after-bruising-month-while-treasuries-dip-lxwy30nwxras5by.html",
+              "published": "2026-11-27"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "currencies",
+      "label": "Currencies",
+      "items": [
+        {
+          "headline": "Dollar rises against yen in early trade",
+          "detail": "AP quoted 159.74 yen per dollar early Tuesday 1 December versus 159.55 previously, while the euro rose to $1.0917 from $1.0866. These are intraday global FX readings, not a completed daily currency close.",
+          "why": "A firmer dollar against the yen can affect Japanese import costs and US overseas earnings translation. The euro’s simultaneous rise shows the dollar move is not uniform, so rates and country-specific news must be checked before assigning one cause.",
+          "watch": "Compare Tuesday FX closes with US yields, ECB data and Bank of Japan signals.",
+          "status": "carry_forward",
+          "as_of": "2026-12-01",
+          "sources": [
+            {
+              "title": "AP Tuesday FX quotes",
+              "url": "https://apnews.com/article/stock-markets-ai-earnings-oil-8350c15ef1bf5669e44ec0e4163d64f9",
+              "published": "2026-12-01"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "crypto",
+      "label": "Crypto",
+      "items": [
+        {
+          "headline": "Bitcoin recovers amid the wider risk rebound",
+          "detail": "LGT’s Friday 27 November market note reported bitcoin up about 2% near $61,800 while gold and equities also recovered. The publication’s previous Coinbase one-minute observation was $58,580.61 at 13:00 GMT on Wednesday 25 November; the two prices are from different sources and times.",
+          "why": "The improvement is consistent with a broader risk rebound but does not identify leverage, fund flows or a company catalyst. Crypto trades continuously through the US holiday, so its move is an early signal that still needs multi-venue confirmation.",
+          "watch": "Check Friday multi-venue BTC prices and volume alongside the shortened US equity session.",
+          "status": "carry_forward",
+          "as_of": "2026-11-27",
+          "sources": [
+            {
+              "title": "LGT Friday cross-asset note",
+              "url": "https://www.lgt.com/li-en/market-view/china-s-support-plans-lift-asian-stocks-388920",
+              "published": "2026-11-27"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "commodities",
+      "label": "Commodities",
+      "items": [
+        {
+          "headline": "Oil remains exposed to Hormuz escalation",
+          "detail": "AP reported Tuesday that Brent crude rose more than 1% as attacks resumed in the Strait of Hormuz. The same report said substantial oil still flows through escorted tankers and bypass pipelines, so the supply shock remains fragile rather than total. This is a dated observation and requires confirmation in the next completed session.",
+          "why": "The tension between continued flows and renewed attacks is why oil can move sharply without a confirmed production loss. A sustained price increase would feed inflation and transport costs. A second observation is needed before drawing a durable conclusion.",
+          "watch": "Check tanker flows, official incident reports and Wednesday oil settlement prices.",
+          "status": "new",
+          "as_of": "2026-12-02",
+          "sources": [
+            {
+              "title": "AP Middle East oil-flow report",
+              "url": "https://apnews.com/article/a91bc13d2af0266fc0dcfb4344165481",
+              "published": "2026-12-01"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "housing",
+      "label": "Housing",
+      "items": [
+        {
+          "headline": "October new-home sales rise, with uncertainty around the estimate",
+          "detail": "The Census Bureau reported on Wednesday 25 November that October new single-family home sales ran at a seasonally adjusted annual rate of 701,000, 14.2% above September’s 614,000 estimate. The stated uncertainty interval was ±22.6 percentage points; inventory was 470,000 and 8.0 months of supply.",
+          "why": "The point estimate suggests stronger buying than September, but the wide sampling interval means a firm month-on-month increase is not established. The eight-month supply and higher mortgage rates remain relevant to builders’ pricing power and construction plans.",
+          "watch": "Compare the next monthly sales revision with mortgage applications, builder orders and the December 23 Census release.",
+          "status": "carry_forward",
+          "as_of": "2026-11-27",
+          "sources": [
+            {
+              "title": "US Census October new residential sales",
+              "url": "https://www.census.gov/construction/nrs/current/index.html",
+              "published": "2026-11-25"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "us_policy",
+      "label": "US policy",
+      "items": [
+        {
+          "headline": "Job openings rise while hiring stays subdued",
+          "detail": "AP reported Tuesday that October US job openings rose to 7.7 million, the highest since 2024, while hiring remained subdued. The data precede Friday’s payrolls and the next Fed meeting. This is a dated observation and requires confirmation in the next completed session.",
+          "why": "The combination points to a low-fire, low-hire labour market: demand for workers is firm, but conversion into hiring is weaker. That distinction matters for wage pressure, consumption and the Fed’s policy path. A second observation is needed before drawing a durable conclusion.",
+          "watch": "Read Friday payrolls, wages and unemployment against the job-openings release.",
+          "status": "new",
+          "as_of": "2026-12-02",
+          "sources": [
+            {
+              "title": "AP October job openings report",
+              "url": "https://apnews.com/article/f19b7adb0a9baabfa7a349a5421f40bc",
+              "published": "2026-12-01"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "international": [
+    {
+      "id": "uk",
+      "label": "UK",
+      "items": [
+        {
+          "headline": "European markets pause after the rally",
+          "detail": "AP reported early Wednesday DAX up 0.6%, CAC 0.3% and FTSE 100 0.5%, while Reuters described European shares little changed after four gains. UK housebuilder Berkeley fell sharply after a profit warning, showing that index strength can hide company-specific weakness.",
+          "why": "A pause with sector dispersion is more informative than a uniform rally: rates, housing and AI exposure affect markets differently. The full UK close and construction data are needed for confirmation.",
+          "watch": "Compare Wednesday UK closing breadth, housebuilders and gilt yields with US opening moves.",
+          "status": "new",
+          "as_of": "2026-12-02",
+          "sources": [
+            {
+              "title": "AP Wednesday Europe report",
+              "url": "https://apnews.com/article/stock-markets-ai-earnings-oil-8350c15ef1bf5669e44ec0e4163d64f9",
+              "published": "2026-12-02"
+            },
+            {
+              "title": "Reuters Wednesday Europe report",
+              "url": "https://www.streetinsider.com/Reuters/European%2Bshares%2Bmuted%2Bafter%2Brally%2Bwith%2BFed%2Boutlook%2Bin%2Bfocus/27423585.html",
+              "published": "2026-12-02"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "euro_area",
+      "label": "Euro area",
+      "items": [
+        {
+          "headline": "European rates and inflation take focus",
+          "detail": "Reuters reported European shares were little changed Wednesday as investors awaited data for central-bank clues. The DAX and CAC were still modestly higher in AP’s early snapshot; German and euro-area inflation remain the next direct tests. This is a dated observation and requires confirmation in the next completed session.",
+          "why": "A softer inflation path can support bonds and equities, but stronger wages or energy prices could reverse that relief. Intraday index gains do not settle the policy direction. A second observation is needed before drawing a durable conclusion.",
+          "watch": "Read euro-area inflation and compare Wednesday bund yields, euro moves and closing equity breadth.",
+          "status": "new",
+          "as_of": "2026-12-02",
+          "sources": [
+            {
+              "title": "Reuters Wednesday Europe report",
+              "url": "https://www.streetinsider.com/Reuters/European%2Bshares%2Bmuted%2Bafter%2Brally%2Bwith%2BFed%2Boutlook%2Bin%2Bfocus/27423585.html",
+              "published": "2026-12-02"
+            },
+            {
+              "title": "AP Wednesday Europe report",
+              "url": "https://apnews.com/article/stock-markets-ai-earnings-oil-8350c15ef1bf5669e44ec0e4163d64f9",
+              "published": "2026-12-02"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "china",
+      "label": "China",
+      "items": [
+        {
+          "headline": "China and AI governance remain linked risks",
+          "detail": "AP reported Wednesday Nvidia’s general counsel was due before Congress, while Tuesday reporting described China’s technology controls and US warnings about operating risk. Asian shares rose overall, but the policy channel for advanced chips remains unsettled. This is a dated observation and requires confirmation in the next completed session.",
+          "why": "The AI trade now carries both earnings and national-security tests. Export controls, compliance costs and company testimony can affect supply and demand expectations simultaneously. A second observation is needed before drawing a durable conclusion.",
+          "watch": "Track Wednesday testimony, export-control detail and Chinese technology shares.",
+          "status": "new",
+          "as_of": "2026-12-02",
+          "sources": [
+            {
+              "title": "AP Wednesday Nvidia pre-open report",
+              "url": "https://apnews.com/article/1a64d4af96f4dba9240caffb351b6af8c",
+              "published": "2026-12-02"
+            },
+            {
+              "title": "AP Tuesday China robotics controls",
+              "url": "https://apnews.com/article/5c50feae62b29f1343907cf921716242",
+              "published": "2026-12-01"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "japan",
+      "label": "Japan",
+      "items": [
+        {
+          "headline": "Japanese shares extend the technology rebound",
+          "detail": "AP reported Japan’s Nikkei 225 up 0.5% to 60,355.85 Tuesday, with SoftBank up 4.7%; Wednesday Asian trading extended the broader technology rebound. These are regional observations before the US session. This is a dated observation and requires confirmation in the next completed session.",
+          "why": "The move shows continued demand for AI-linked Asian assets, but a stronger dollar and higher yields can pressure domestic financial conditions. Follow-through and sector breadth matter. A second observation is needed before drawing a durable conclusion.",
+          "watch": "Compare Wednesday Japanese close, yen and semiconductor breadth with US cash trading.",
+          "status": "new",
+          "as_of": "2026-12-02",
+          "sources": [
+            {
+              "title": "AP Tuesday Asian markets",
+              "url": "https://apnews.com/article/stock-markets-ai-earnings-oil-8350c15ef1bf5669e44ec0e4163d64f9",
+              "published": "2026-12-01"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "other_world",
+      "label": "Other world",
+      "items": [
+        {
+          "headline": "Asian shares rise while Chinese benchmarks lag",
+          "detail": "AP reported Wednesday Kospi up 1.2%, Taiwan up 1%, and Australia up 0.8%, while Hang Seng fell 0.4% and Shanghai 0.6%. South Korea’s November exports hit a record $121.64 billion, with chips a major contributor.",
+          "why": "The split between export-led semiconductor markets and China’s weaker benchmarks shows that global AI demand and China policy risk are distinct channels. The next orders and policy data will test durability.",
+          "watch": "Check Korean chip exports, Chinese breadth and Wednesday US semiconductor volume.",
+          "status": "new",
+          "as_of": "2026-12-02",
+          "sources": [
+            {
+              "title": "AP Wednesday Asian markets",
+              "url": "https://apnews.com/article/stock-markets-ai-earnings-oil-8350c15ef1bf5669e44ec0e4163d64f9",
+              "published": "2026-12-02"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
