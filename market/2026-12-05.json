@@ -1,0 +1,323 @@
+{
+  "date": "2026-12-05",
+  "as_of_utc": "2026-12-05T13:03:14Z",
+  "headline": "Saturday: weak jobs report resets the rate and AI tests",
+  "overview": "At Saturday 5 December 13:00 GMT, London was open but the NYSE and other US cash markets were closed for the weekend. Friday 4 December is the latest completed US session: the S&P 500 fell 1.5%, Nasdaq 2.4% and Dow 0.8% after a surprisingly weak November jobs report and sharp AI-stock losses. The next US cash session is Monday; the Fed meets Tuesday and Wednesday.",
+  "general": [
+    {
+      "id": "equities",
+      "label": "Equities",
+      "items": [
+        {
+          "headline": "Friday AI losses closed the week lower",
+          "detail": "AP reported Friday 4 December that the S&P 500 fell 1.5%, the Dow 0.8% and Nasdaq 2.4%; Nvidia was the heaviest weight as investors questioned whether AI investment can generate enough profit and productivity. Friday is the latest completed US cash session and Saturday has no US close.",
+          "why": "The sharp Nasdaq underperformance makes the AI trade the key weekend risk channel, but one session cannot establish a durable earnings reset. Monday breadth, semiconductor volume and company disclosures will show whether the selloff broadens or stabilizes.",
+          "watch": "Compare Monday semiconductor breadth, equal-weight performance and AI-capex commentary with Friday’s completed close.",
+          "status": "new",
+          "as_of": "2026-12-05",
+          "sources": [
+            {
+              "title": "AP Friday US indexes",
+              "url": "https://apnews.com/article/3bc4ddd96bd53fd0f3b81dafae86ad06",
+              "published": "2026-12-05"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "treasuries_bonds",
+      "label": "Treasuries and bonds",
+      "items": [
+        {
+          "headline": "Weak jobs data eased Treasury yields",
+          "detail": "AP reported that yields eased after the weak November jobs report; its jobs coverage said the 10-year Treasury yield fell to 5.04% from 5.07% before the release. Saturday quotes are closed, so Friday is the latest completed bond-market observation.",
+          "why": "Lower yields can support long-duration assets, but the bond move also reflects concern about growth. The Fed’s decision next week and inflation data will test whether the market is pricing easier policy or a stagflation risk.",
+          "watch": "Check Monday’s curve and Tuesday-Wednesday Fed decision against the jobs revisions and next week’s CPI.",
+          "status": "new",
+          "as_of": "2026-12-05",
+          "sources": [
+            {
+              "title": "AP jobs reaction",
+              "url": "https://apnews.com/article/960e9cbeb042b9d0ef9607ade6684ae9",
+              "published": "2026-12-05"
+            },
+            {
+              "title": "BLS November Employment Situation",
+              "url": "https://www.bls.gov/news.release/empsit.nr0.htm",
+              "published": "2026-12-04"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "credit",
+      "label": "Corporate credit",
+      "items": [
+        {
+          "headline": "Nvidia rating watch sharpens the credit test",
+          "detail": "Reuters reported Friday that S&P had put Nvidia’s credit rating on watch for a possible downgrade, while the company’s shares remained volatile. The last opened broad high-yield spread observation in this publication predates the latest AI selloff; no fresh market-wide spread is asserted here.",
+          "why": "A rating watch is a company-specific funding signal and cannot be treated as a general credit-market break. It does, however, make bond pricing and spread breadth important tests of whether AI governance and spending concerns are crossing from equity into debt.",
+          "watch": "Read the dated S&P rating notice and Friday investment-grade and high-yield spreads before concluding credit contagion.",
+          "status": "carry_forward",
+          "as_of": "2026-11-27",
+          "sources": [
+            {
+              "title": "Reuters Friday cross-asset and Nvidia report",
+              "url": "https://www.lse.co.uk/news/global-markets-global-stocks-rally-on-ai-rebound-after-bruising-month-while-treasuries-dip-lxwy30nwxras5by.html",
+              "published": "2026-11-27"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "currencies",
+      "label": "Currencies",
+      "items": [
+        {
+          "headline": "Dollar rises against yen in early trade",
+          "detail": "AP quoted 159.74 yen per dollar early Tuesday 1 December versus 159.55 previously, while the euro rose to $1.0917 from $1.0866. These are intraday global FX readings, not a completed daily currency close.",
+          "why": "A firmer dollar against the yen can affect Japanese import costs and US overseas earnings translation. The euro’s simultaneous rise shows the dollar move is not uniform, so rates and country-specific news must be checked before assigning one cause.",
+          "watch": "Compare Tuesday FX closes with US yields, ECB data and Bank of Japan signals.",
+          "status": "carry_forward",
+          "as_of": "2026-12-01",
+          "sources": [
+            {
+              "title": "AP Tuesday FX quotes",
+              "url": "https://apnews.com/article/stock-markets-ai-earnings-oil-8350c15ef1bf5669e44ec0e4163d64f9",
+              "published": "2026-12-01"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "crypto",
+      "label": "Crypto",
+      "items": [
+        {
+          "headline": "Crypto losses deepen the risk test",
+          "detail": "AP reported Friday 4 December that cryptocurrencies extended their losses ahead of the jobs report while US futures were mixed. The report also described Asian markets lower and Nvidia down more than 4% before the open. Crypto trades continuously, but this is still an early Friday observation rather than a daily close.",
+          "why": "Crypto weakness can be a leverage and risk-appetite signal, but it does not prove a common cause for equities. The useful test is whether losses broaden into high-beta shares and credit after payrolls or remain isolated to digital assets.",
+          "watch": "Compare BTC breadth, crypto-linked equities, credit spreads and small-cap performance after the employment release.",
+          "status": "carry_forward",
+          "as_of": "2026-12-04",
+          "sources": [
+            {
+              "title": "AP Friday pre-open markets",
+              "url": "https://apnews.com/article/241e864d287230b0b68d809d508db46d",
+              "published": "2026-12-04"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "commodities",
+      "label": "Commodities",
+      "items": [
+        {
+          "headline": "Oil holds firm as Middle East negotiations remain unresolved",
+          "detail": "AP reported Thursday 3 December that oil prices stabilized even as the US and Iran had not reached a permanent deal and tensions remained high in the Middle East. AP's Wednesday close report said higher oil helped push Treasury yields up. This is an early Thursday observation, not a settled daily close.",
+          "why": "Energy risk can feed into headline inflation, real incomes and central-bank reaction functions. A durable supply premium would make the 5% yield threshold harder to reverse, while a diplomatic deal or inventory build would test whether the recent oil strength was mostly geopolitical positioning.",
+          "watch": "Compare Thursday Brent moves with confirmed shipping developments, inventory data and inflation breakevens.",
+          "status": "carry_forward",
+          "as_of": "2026-12-03",
+          "sources": [
+            {
+              "title": "AP Thursday world markets and oil",
+              "url": "https://apnews.com/article/17c2269d42045d58402e51f85057f3de",
+              "published": "2026-12-03"
+            },
+            {
+              "title": "AP Wednesday US close",
+              "url": "https://apnews.com/article/c1173ba9d2de1ad739902e9b68c62b5e",
+              "published": "2026-12-03"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "housing",
+      "label": "Housing",
+      "items": [
+        {
+          "headline": "Lower yields offer a limited housing test",
+          "detail": "AP reported that the prospect of lower borrowing costs helped homebuilder shares after the weak jobs report, while its weekly preview described home sales as stuck in a long slump under high prices and mortgage rates. Saturday has no new US housing close.",
+          "why": "Housing is a rate-sensitive confirmation channel: if lower yields reduce mortgage pressure, sales and builder breadth should improve, but supply constraints and high prices can keep activity weak. The next existing-home-sales release is the concrete test.",
+          "watch": "Compare mortgage rates, builder shares and the next existing-home-sales release after the Fed meeting.",
+          "status": "new",
+          "as_of": "2026-12-05",
+          "sources": [
+            {
+              "title": "AP Friday jobs reaction",
+              "url": "https://apnews.com/article/960e9cbeb042b9d0ef9607ade6684ae9",
+              "published": "2026-12-05"
+            },
+            {
+              "title": "AP housing and Fed weekly preview",
+              "url": "https://apnews.com/article/cc2e8f5783d96fd7e7a75d716bf09f0d",
+              "published": "2026-12-04"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "us_policy",
+      "label": "US policy",
+      "items": [
+        {
+          "headline": "Fed meeting follows a weak but inflationary labour signal",
+          "detail": "BLS reported November payroll employment essentially unchanged at minus 6,000, unemployment at 4.0% and average hourly earnings up 3.0% over 12 months. AP said the Fed is widely expected to raise its policy rate by a quarter point at the December 8–9 meeting, while inflation remains above target.",
+          "why": "The combination complicates the policy path: hiring stalled, but wage growth and inflation keep the Fed from treating the labour number as a simple easing signal. The decision, statement and inflation data will determine whether Friday’s yield fall persists.",
+          "watch": "Read the Fed decision with November CPI and the payroll revisions; do not infer a new policy regime from the jobs headline alone.",
+          "status": "new",
+          "as_of": "2026-12-05",
+          "sources": [
+            {
+              "title": "BLS Employment Situation",
+              "url": "https://www.bls.gov/news.release/empsit.nr0.htm",
+              "published": "2026-12-04"
+            },
+            {
+              "title": "AP Fed and inflation preview",
+              "url": "https://apnews.com/article/cc2e8f5783d96fd7e7a75d716bf09f0d",
+              "published": "2026-12-04"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "international": [
+    {
+      "id": "uk",
+      "label": "UK",
+      "items": [
+        {
+          "headline": "European markets pause after the rally",
+          "detail": "AP reported early Wednesday DAX up 0.6%, CAC 0.3% and FTSE 100 0.5%, while Reuters described European shares little changed after four gains. UK housebuilder Berkeley fell sharply after a profit warning, showing that index strength can hide company-specific weakness.",
+          "why": "A pause with sector dispersion is more informative than a uniform rally: rates, housing and AI exposure affect markets differently. The full UK close and construction data are needed for confirmation.",
+          "watch": "Compare Wednesday UK closing breadth, housebuilders and gilt yields with US opening moves.",
+          "status": "carry_forward",
+          "as_of": "2026-12-02",
+          "sources": [
+            {
+              "title": "AP Wednesday Europe report",
+              "url": "https://apnews.com/article/stock-markets-ai-earnings-oil-8350c15ef1bf5669e44ec0e4163d64f9",
+              "published": "2026-12-02"
+            },
+            {
+              "title": "Reuters Wednesday Europe report",
+              "url": "https://www.streetinsider.com/Reuters/European%2Bshares%2Bmuted%2Bafter%2Brally%2Bwith%2BFed%2Boutlook%2Bin%2Bfocus/27423585.html",
+              "published": "2026-12-02"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "euro_area",
+      "label": "Euro area",
+      "items": [
+        {
+          "headline": "European rates and inflation take focus",
+          "detail": "Reuters reported European shares were little changed Wednesday as investors awaited data for central-bank clues. The DAX and CAC were still modestly higher in AP’s early snapshot; German and euro-area inflation remain the next direct tests. This is a dated observation and requires confirmation in the next completed session.",
+          "why": "A softer inflation path can support bonds and equities, but stronger wages or energy prices could reverse that relief. Intraday index gains do not settle the policy direction. A second observation is needed before drawing a durable conclusion.",
+          "watch": "Read euro-area inflation and compare Wednesday bund yields, euro moves and closing equity breadth.",
+          "status": "carry_forward",
+          "as_of": "2026-12-02",
+          "sources": [
+            {
+              "title": "Reuters Wednesday Europe report",
+              "url": "https://www.streetinsider.com/Reuters/European%2Bshares%2Bmuted%2Bafter%2Brally%2Bwith%2BFed%2Boutlook%2Bin%2Bfocus/27423585.html",
+              "published": "2026-12-02"
+            },
+            {
+              "title": "AP Wednesday Europe report",
+              "url": "https://apnews.com/article/stock-markets-ai-earnings-oil-8350c15ef1bf5669e44ec0e4163d64f9",
+              "published": "2026-12-02"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "china",
+      "label": "China",
+      "items": [
+        {
+          "headline": "China and AI governance remain linked risks",
+          "detail": "AP reported Wednesday Nvidia’s general counsel was due before Congress, while Tuesday reporting described China’s technology controls and US warnings about operating risk. Asian shares rose overall, but the policy channel for advanced chips remains unsettled. This is a dated observation and requires confirmation in the next completed session.",
+          "why": "The AI trade now carries both earnings and national-security tests. Export controls, compliance costs and company testimony can affect supply and demand expectations simultaneously. A second observation is needed before drawing a durable conclusion.",
+          "watch": "Track Wednesday testimony, export-control detail and Chinese technology shares.",
+          "status": "carry_forward",
+          "as_of": "2026-12-02",
+          "sources": [
+            {
+              "title": "AP Wednesday Nvidia pre-open report",
+              "url": "https://apnews.com/article/1a64d4af96f4dba9240caffb351b6af8c",
+              "published": "2026-12-02"
+            },
+            {
+              "title": "AP Tuesday China robotics controls",
+              "url": "https://apnews.com/article/5c50feae62b29f1343907cf921716242",
+              "published": "2026-12-01"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "japan",
+      "label": "Japan",
+      "items": [
+        {
+          "headline": "Japanese shares extend the technology rebound",
+          "detail": "AP reported Japan’s Nikkei 225 up 0.5% to 60,355.85 Tuesday, with SoftBank up 4.7%; Wednesday Asian trading extended the broader technology rebound. These are regional observations before the US session. This is a dated observation and requires confirmation in the next completed session.",
+          "why": "The move shows continued demand for AI-linked Asian assets, but a stronger dollar and higher yields can pressure domestic financial conditions. Follow-through and sector breadth matter. A second observation is needed before drawing a durable conclusion.",
+          "watch": "Compare Wednesday Japanese close, yen and semiconductor breadth with US cash trading.",
+          "status": "carry_forward",
+          "as_of": "2026-12-02",
+          "sources": [
+            {
+              "title": "AP Tuesday Asian markets",
+              "url": "https://apnews.com/article/stock-markets-ai-earnings-oil-8350c15ef1bf5669e44ec0e4163d64f9",
+              "published": "2026-12-01"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "other_world",
+      "label": "Other world",
+      "items": [
+        {
+          "headline": "Weekend global markets digest the AI reversal",
+          "detail": "Friday’s US AI selloff followed a regional reversal already visible in Asian semiconductor markets, while the completed US indexes fell sharply. With Saturday cash markets closed, the next observable test is Monday’s Asian and European opening breadth rather than a made-up weekend price move.",
+          "why": "The regional channel matters because AI capital spending and chip supply chains are global. A Monday stabilization would support a positioning explanation; continued weakness across Asia, Europe and US futures would suggest a broader risk reset.",
+          "watch": "Check Monday Asian chip breadth, European futures and US pre-open moves against Friday’s Nasdaq decline.",
+          "status": "new",
+          "as_of": "2026-12-05",
+          "sources": [
+            {
+              "title": "AP Friday US indexes",
+              "url": "https://apnews.com/article/3bc4ddd96bd53fd0f3b81dafae86ad06",
+              "published": "2026-12-05"
+            },
+            {
+              "title": "AP Friday jobs report",
+              "url": "https://apnews.com/article/960e9cbeb042b9d0ef9607ade6684ae9",
+              "published": "2026-12-05"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
