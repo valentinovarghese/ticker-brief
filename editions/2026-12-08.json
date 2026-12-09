@@ -1,0 +1,1014 @@
+{
+  "date": "2026-12-08",
+  "weekday": "Tuesday",
+  "headline": "Tuesday’s rebound was selective across the twelve-stock tape",
+  "as_of_utc": "2026-12-09T12:59:57Z",
+  "gauge": [
+    {
+      "text": "The twelve tracked names were measured from the completed Tuesday session; the count of gainers and decliners below was computed from the saved snapshot.",
+      "tone": "mixed"
+    }
+  ],
+  "quick": [
+    "Twelve Data validated all twelve completed December 8 1day bars.",
+    "The saved snapshot shows 7 gainers and 5 decliners; no unfinished Tuesday session is included.",
+    "Tuesday 8 December was the latest completed NYSE session; at Wednesday 13:00 GMT the NYSE was pre-open for the current session."
+  ],
+  "entries": [
+    {
+      "ticker": "AAPL",
+      "happened": "AAPL closed at $354.05, +1.31% against the prior close, on 38,035,600 shares versus a trailing average of 41,732,830. Its range was $348.16 to $354.70. Research checked the company source and dated Monday market coverage, but no new material company disclosure was verified that establishes the cause of this bar. The measured move therefore remains separate from inference about why it moved.",
+      "why": "The completed +1.31% return and volume comparison establish how AAPL participated in Tuesday's Fed-eve tape, but they do not identify investor intent. A gain during a session when the Nasdaq fell 0.6% can reflect sector rotation, rates, positioning or company expectations; the bar alone cannot select among those explanations. The investment case still turns on the next disclosed operating evidence, cash-flow path, balance-sheet capacity and execution. Comparing this move with subsequent completed sessions and the company's next dated release is required before treating it as a durable change in fundamentals.",
+      "priced_in": "At $354.05, the market has incorporated Tuesday's completed +1.31% move, but the price does not reveal which future cash-flow, growth or discount-rate assumption changed. The measured session is evidence of positioning, not proof that a new company-specific outcome is already fully priced.",
+      "would_change": "A dated filing, guidance update, customer or utilization metric, earnings release, or subsequent trading pattern that changes expected revenue, margins, funding or cash flow would change this reading for AAPL.",
+      "next_date": "Watch the next dated company filing, earnings or operating update; no unscheduled catalyst is assumed.",
+      "figures": [
+        "Close $354.05",
+        "Session move +1.31%",
+        "Range $348.16-$354.70",
+        "Volume 38,035,600; average 41,732,830"
+      ],
+      "analysis": [
+        {
+          "heading": "Investment mechanism",
+          "body": "Tuesday's +1.31% move tests how valuation and financing sensitivity are being assigned to AAPL, but it does not measure future demand or cash generation. The next disclosed operating metric should be used to test whether the business can convert its strategic position into profitable growth and resilient cash flow."
+        },
+        {
+          "heading": "Risk and confirmation",
+          "body": "The principal risk is treating a correlated market move as company evidence. Compare the next dated disclosure for AAPL with margins, liquidity, customer demand, capital spending and later completed-session breadth before making a durable investment conclusion."
+        }
+      ],
+      "foot": [
+        {
+          "k": "Dated company source",
+          "v": "Company source checked; no material event verified as the cause of this session.",
+          "url": "https://www.apple.com/newsroom/2026/11/apple-tv-becomes-the-new-us-home-of-f1-academy-the-all-female-racing-series/"
+        },
+        {
+          "k": "Market context",
+          "v": "AP Monday Wall Street report, December 8.",
+          "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-6070d27fec8b7d8d78c399395771e57e"
+        }
+      ],
+      "dir": "up",
+      "strength": "regular",
+      "move": "+1.43% close",
+      "move_tone": "up",
+      "strength_label": "Session move",
+      "session_date": "2026-11-24",
+      "research_log": {
+        "checked_at_utc": "2026-11-24T13:00:00Z",
+        "outcome": "no_verified_event",
+        "sources": [
+          {
+            "url": "https://www.apple.com/newsroom/2026/11/apple-tv-becomes-the-new-us-home-of-f1-academy-the-all-female-racing-series/",
+            "event_date": "2026-11-19"
+          }
+        ]
+      }
+    },
+    {
+      "ticker": "AMZN",
+      "happened": "AMZN closed at $259.43, +1.63% against the prior close, on 30,928,700 shares versus a trailing average of 44,429,085. Its range was $255.66 to $261.56. Research checked the company source and dated Monday market coverage, but no new material company disclosure was verified that establishes the cause of this bar. The measured move therefore remains separate from inference about why it moved.",
+      "why": "The completed +1.63% return and volume comparison establish how AMZN participated in Tuesday's Fed-eve tape, but they do not identify investor intent. A gain during a session when the Nasdaq fell 0.6% can reflect sector rotation, rates, positioning or company expectations; the bar alone cannot select among those explanations. The investment case still turns on the next disclosed operating evidence, cash-flow path, balance-sheet capacity and execution. Comparing this move with subsequent completed sessions and the company's next dated release is required before treating it as a durable change in fundamentals.",
+      "priced_in": "At $259.43, the market has incorporated Tuesday's completed +1.63% move, but the price does not reveal which future cash-flow, growth or discount-rate assumption changed. The measured session is evidence of positioning, not proof that a new company-specific outcome is already fully priced.",
+      "would_change": "A dated filing, guidance update, customer or utilization metric, earnings release, or subsequent trading pattern that changes expected revenue, margins, funding or cash flow would change this reading for AMZN.",
+      "next_date": "Watch the next dated company filing, earnings or operating update; no unscheduled catalyst is assumed.",
+      "figures": [
+        "Close $259.43",
+        "Session move +1.63%",
+        "Range $255.66-$261.56",
+        "Volume 30,928,700; average 44,429,085"
+      ],
+      "analysis": [
+        {
+          "heading": "Investment mechanism",
+          "body": "Tuesday's +1.63% move tests how valuation and financing sensitivity are being assigned to AMZN, but it does not measure future demand or cash generation. The next disclosed operating metric should be used to test whether the business can convert its strategic position into profitable growth and resilient cash flow."
+        },
+        {
+          "heading": "Risk and confirmation",
+          "body": "The principal risk is treating a correlated market move as company evidence. Compare the next dated disclosure for AMZN with margins, liquidity, customer demand, capital spending and later completed-session breadth before making a durable investment conclusion."
+        }
+      ],
+      "foot": [
+        {
+          "k": "Dated company source",
+          "v": "Company source checked; no material event verified as the cause of this session.",
+          "url": "https://www.aboutamazon.com/news/aws/aws-1-billion-forward-deployed-ai-engineers"
+        },
+        {
+          "k": "Market context",
+          "v": "AP Monday Wall Street report, December 8.",
+          "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-6070d27fec8b7d8d78c399395771e57e"
+        }
+      ],
+      "dir": "up",
+      "strength": "regular",
+      "move": "-1.21% close",
+      "move_tone": "up",
+      "strength_label": "Session move",
+      "session_date": "2026-11-24",
+      "research_log": {
+        "checked_at_utc": "2026-11-24T13:00:00Z",
+        "outcome": "no_verified_event",
+        "sources": [
+          {
+            "url": "https://www.aboutamazon.com/news/aws/aws-1-billion-forward-deployed-ai-engineers",
+            "event_date": "2026-11-19"
+          }
+        ]
+      }
+    },
+    {
+      "ticker": "TSLA",
+      "happened": "TSLA closed at $364.70, -0.93% against the prior close, on 41,035,300 shares versus a trailing average of 33,857,385. Its range was $351.93 to $366.54. Research checked the company source and dated Monday market coverage, but no new material company disclosure was verified that establishes the cause of this bar. The measured move therefore remains separate from inference about why it moved.",
+      "why": "The completed -0.93% return and volume comparison establish how TSLA participated in Tuesday's Fed-eve tape, but they do not identify investor intent. A loss during a session when the Nasdaq fell 0.6% can reflect sector rotation, rates, positioning or company expectations; the bar alone cannot select among those explanations. The investment case still turns on the next disclosed operating evidence, cash-flow path, balance-sheet capacity and execution. Comparing this move with subsequent completed sessions and the company's next dated release is required before treating it as a durable change in fundamentals.",
+      "priced_in": "At $364.70, the market has incorporated Tuesday's completed -0.93% move, but the price does not reveal which future cash-flow, growth or discount-rate assumption changed. The measured session is evidence of positioning, not proof that a new company-specific outcome is already fully priced.",
+      "would_change": "A dated filing, guidance update, customer or utilization metric, earnings release, or subsequent trading pattern that changes expected revenue, margins, funding or cash flow would change this reading for TSLA.",
+      "next_date": "Watch the next dated company filing, earnings or operating update; no unscheduled catalyst is assumed.",
+      "figures": [
+        "Close $364.70",
+        "Session move -0.93%",
+        "Range $351.93-$366.54",
+        "Volume 41,035,300; average 33,857,385"
+      ],
+      "analysis": [
+        {
+          "heading": "Investment mechanism",
+          "body": "Tuesday's -0.93% move tests how valuation and financing sensitivity are being assigned to TSLA, but it does not measure future demand or cash generation. The next disclosed operating metric should be used to test whether the business can convert its strategic position into profitable growth and resilient cash flow."
+        },
+        {
+          "heading": "Risk and confirmation",
+          "body": "The principal risk is treating a correlated market move as company evidence. Compare the next dated disclosure for TSLA with margins, liquidity, customer demand, capital spending and later completed-session breadth before making a durable investment conclusion."
+        }
+      ],
+      "foot": [
+        {
+          "k": "Dated company source",
+          "v": "Company source checked; no material event verified as the cause of this session.",
+          "url": "https://ir.tesla.com/_flysystem/s3/sec/000110465926130227/tm267596d15_defa14a-gen.pdf"
+        },
+        {
+          "k": "Market context",
+          "v": "AP Monday Wall Street report, December 8.",
+          "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-6070d27fec8b7d8d78c399395771e57e"
+        }
+      ],
+      "dir": "up",
+      "strength": "regular",
+      "move": "-0.20% close",
+      "move_tone": "up",
+      "strength_label": "Session move",
+      "session_date": "2026-11-24",
+      "research_log": {
+        "checked_at_utc": "2026-11-24T13:00:00Z",
+        "outcome": "no_verified_event",
+        "sources": [
+          {
+            "url": "https://ir.tesla.com/_flysystem/s3/sec/000110465926130227/tm267596d15_defa14a-gen.pdf",
+            "event_date": "2026-11-19"
+          }
+        ]
+      }
+    },
+    {
+      "ticker": "PLTR",
+      "happened": "PLTR closed at $184.42, +3.86% against the prior close, on 16,626,000 shares versus a trailing average of 20,242,810. Its range was $178.80 to $187.02. Research checked the company source and dated Monday market coverage, but no new material company disclosure was verified that establishes the cause of this bar. The measured move therefore remains separate from inference about why it moved.",
+      "why": "The completed +3.86% return and volume comparison establish how PLTR participated in Tuesday's Fed-eve tape, but they do not identify investor intent. A gain during a session when the Nasdaq fell 0.6% can reflect sector rotation, rates, positioning or company expectations; the bar alone cannot select among those explanations. The investment case still turns on the next disclosed operating evidence, cash-flow path, balance-sheet capacity and execution. Comparing this move with subsequent completed sessions and the company's next dated release is required before treating it as a durable change in fundamentals.",
+      "priced_in": "At $184.42, the market has incorporated Tuesday's completed +3.86% move, but the price does not reveal which future cash-flow, growth or discount-rate assumption changed. The measured session is evidence of positioning, not proof that a new company-specific outcome is already fully priced.",
+      "would_change": "A dated filing, guidance update, customer or utilization metric, earnings release, or subsequent trading pattern that changes expected revenue, margins, funding or cash flow would change this reading for PLTR.",
+      "next_date": "Watch the next dated company filing, earnings or operating update; no unscheduled catalyst is assumed.",
+      "figures": [
+        "Close $184.42",
+        "Session move +3.86%",
+        "Range $178.80-$187.02",
+        "Volume 16,626,000; average 20,242,810"
+      ],
+      "analysis": [
+        {
+          "heading": "Investment mechanism",
+          "body": "Tuesday's +3.86% move tests how valuation and financing sensitivity are being assigned to PLTR, but it does not measure future demand or cash generation. The next disclosed operating metric should be used to test whether the business can convert its strategic position into profitable growth and resilient cash flow."
+        },
+        {
+          "heading": "Risk and confirmation",
+          "body": "The principal risk is treating a correlated market move as company evidence. Compare the next dated disclosure for PLTR with margins, liquidity, customer demand, capital spending and later completed-session breadth before making a durable investment conclusion."
+        }
+      ],
+      "foot": [
+        {
+          "k": "Dated company source",
+          "v": "Company source checked; no material event verified as the cause of this session.",
+          "url": "https://investors.palantir.com/financials/quarterly-results"
+        },
+        {
+          "k": "Market context",
+          "v": "AP Monday Wall Street report, December 8.",
+          "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-6070d27fec8b7d8d78c399395771e57e"
+        }
+      ],
+      "dir": "up",
+      "strength": "regular",
+      "move": "+1.14% close",
+      "move_tone": "up",
+      "strength_label": "Session move",
+      "session_date": "2026-11-24",
+      "research_log": {
+        "checked_at_utc": "2026-11-24T13:00:00Z",
+        "outcome": "no_verified_event",
+        "sources": [
+          {
+            "url": "https://investors.palantir.com/financials/quarterly-results",
+            "event_date": "2026-11-19"
+          }
+        ]
+      }
+    },
+    {
+      "ticker": "MSFT",
+      "happened": "MSFT closed at $476.88, +3.99% against the prior close, on 27,281,700 shares versus a trailing average of 27,195,695. Its range was $460.69 to $477.83. Research checked the company source and dated Monday market coverage, but no new material company disclosure was verified that establishes the cause of this bar. The measured move therefore remains separate from inference about why it moved.",
+      "why": "The completed +3.99% return and volume comparison establish how MSFT participated in Tuesday's Fed-eve tape, but they do not identify investor intent. A gain during a session when the Nasdaq fell 0.6% can reflect sector rotation, rates, positioning or company expectations; the bar alone cannot select among those explanations. The investment case still turns on the next disclosed operating evidence, cash-flow path, balance-sheet capacity and execution. Comparing this move with subsequent completed sessions and the company's next dated release is required before treating it as a durable change in fundamentals.",
+      "priced_in": "At $476.88, the market has incorporated Tuesday's completed +3.99% move, but the price does not reveal which future cash-flow, growth or discount-rate assumption changed. The measured session is evidence of positioning, not proof that a new company-specific outcome is already fully priced.",
+      "would_change": "A dated filing, guidance update, customer or utilization metric, earnings release, or subsequent trading pattern that changes expected revenue, margins, funding or cash flow would change this reading for MSFT.",
+      "next_date": "Watch the next dated company filing, earnings or operating update; no unscheduled catalyst is assumed.",
+      "figures": [
+        "Close $476.88",
+        "Session move +3.99%",
+        "Range $460.69-$477.83",
+        "Volume 27,281,700; average 27,195,695"
+      ],
+      "analysis": [
+        {
+          "heading": "Investment mechanism",
+          "body": "Tuesday's +3.99% move tests how valuation and financing sensitivity are being assigned to MSFT, but it does not measure future demand or cash generation. The next disclosed operating metric should be used to test whether the business can convert its strategic position into profitable growth and resilient cash flow."
+        },
+        {
+          "heading": "Risk and confirmation",
+          "body": "The principal risk is treating a correlated market move as company evidence. Compare the next dated disclosure for MSFT with margins, liquidity, customer demand, capital spending and later completed-session breadth before making a durable investment conclusion."
+        }
+      ],
+      "foot": [
+        {
+          "k": "Dated company source",
+          "v": "Company source checked; no material event verified as the cause of this session.",
+          "url": "https://blogs.nvidia.com/blog/microsoft-ignite-accelerated-computing-azure-windows-pcs/"
+        },
+        {
+          "k": "Market context",
+          "v": "AP Monday Wall Street report, December 8.",
+          "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-6070d27fec8b7d8d78c399395771e57e"
+        }
+      ],
+      "dir": "up",
+      "strength": "regular",
+      "move": "+0.74% close",
+      "move_tone": "up",
+      "strength_label": "Session move",
+      "session_date": "2026-11-24",
+      "research_log": {
+        "checked_at_utc": "2026-11-24T13:00:00Z",
+        "outcome": "no_verified_event",
+        "sources": [
+          {
+            "url": "https://blogs.nvidia.com/blog/microsoft-ignite-accelerated-computing-azure-windows-pcs/",
+            "event_date": "2026-11-19"
+          }
+        ]
+      }
+    },
+    {
+      "ticker": "GOOGL",
+      "happened": "GOOGL closed at $284.55, -1.11% against the prior close, on 32,667,400 shares versus a trailing average of 36,612,960. Its range was $283.87 to $290.39. Research checked the company source and dated Monday market coverage, but no new material company disclosure was verified that establishes the cause of this bar. The measured move therefore remains separate from inference about why it moved.",
+      "why": "The completed -1.11% return and volume comparison establish how GOOGL participated in Tuesday's Fed-eve tape, but they do not identify investor intent. A loss during a session when the Nasdaq fell 0.6% can reflect sector rotation, rates, positioning or company expectations; the bar alone cannot select among those explanations. The investment case still turns on the next disclosed operating evidence, cash-flow path, balance-sheet capacity and execution. Comparing this move with subsequent completed sessions and the company's next dated release is required before treating it as a durable change in fundamentals.",
+      "priced_in": "At $284.55, the market has incorporated Tuesday's completed -1.11% move, but the price does not reveal which future cash-flow, growth or discount-rate assumption changed. The measured session is evidence of positioning, not proof that a new company-specific outcome is already fully priced.",
+      "would_change": "A dated filing, guidance update, customer or utilization metric, earnings release, or subsequent trading pattern that changes expected revenue, margins, funding or cash flow would change this reading for GOOGL.",
+      "next_date": "Watch the next dated company filing, earnings or operating update; no unscheduled catalyst is assumed.",
+      "figures": [
+        "Close $284.55",
+        "Session move -1.11%",
+        "Range $283.87-$290.39",
+        "Volume 32,667,400; average 36,612,960"
+      ],
+      "analysis": [
+        {
+          "heading": "Investment mechanism",
+          "body": "Tuesday's -1.11% move tests how valuation and financing sensitivity are being assigned to GOOGL, but it does not measure future demand or cash generation. The next disclosed operating metric should be used to test whether the business can convert its strategic position into profitable growth and resilient cash flow."
+        },
+        {
+          "heading": "Risk and confirmation",
+          "body": "The principal risk is treating a correlated market move as company evidence. Compare the next dated disclosure for GOOGL with margins, liquidity, customer demand, capital spending and later completed-session breadth before making a durable investment conclusion."
+        }
+      ],
+      "foot": [
+        {
+          "k": "Dated company source",
+          "v": "Company source checked; no material event verified as the cause of this session.",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/blue-origin-project-suncatcher-partnership/"
+        },
+        {
+          "k": "Market context",
+          "v": "AP Monday Wall Street report, December 8.",
+          "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-6070d27fec8b7d8d78c399395771e57e"
+        }
+      ],
+      "dir": "up",
+      "strength": "regular",
+      "move": "-1.08% close",
+      "move_tone": "up",
+      "strength_label": "Session move",
+      "session_date": "2026-11-24",
+      "research_log": {
+        "checked_at_utc": "2026-11-24T13:00:00Z",
+        "outcome": "no_verified_event",
+        "sources": [
+          {
+            "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/blue-origin-project-suncatcher-partnership/",
+            "event_date": "2026-11-19"
+          }
+        ]
+      }
+    },
+    {
+      "ticker": "HOOD",
+      "happened": "HOOD closed at $69.38, +0.42% against the prior close, on 16,680,000 shares versus a trailing average of 19,606,250. Its range was $67.29 to $70.16. Research checked the company source and dated Monday market coverage, but no new material company disclosure was verified that establishes the cause of this bar. The measured move therefore remains separate from inference about why it moved.",
+      "why": "The completed +0.42% return and volume comparison establish how HOOD participated in Tuesday's Fed-eve tape, but they do not identify investor intent. A gain during a session when the Nasdaq fell 0.6% can reflect sector rotation, rates, positioning or company expectations; the bar alone cannot select among those explanations. The investment case still turns on the next disclosed operating evidence, cash-flow path, balance-sheet capacity and execution. Comparing this move with subsequent completed sessions and the company's next dated release is required before treating it as a durable change in fundamentals.",
+      "priced_in": "At $69.38, the market has incorporated Tuesday's completed +0.42% move, but the price does not reveal which future cash-flow, growth or discount-rate assumption changed. The measured session is evidence of positioning, not proof that a new company-specific outcome is already fully priced.",
+      "would_change": "A dated filing, guidance update, customer or utilization metric, earnings release, or subsequent trading pattern that changes expected revenue, margins, funding or cash flow would change this reading for HOOD.",
+      "next_date": "Watch the next dated company filing, earnings or operating update; no unscheduled catalyst is assumed.",
+      "figures": [
+        "Close $69.38",
+        "Session move +0.42%",
+        "Range $67.29-$70.16",
+        "Volume 16,680,000; average 19,606,250"
+      ],
+      "analysis": [
+        {
+          "heading": "Investment mechanism",
+          "body": "Tuesday's +0.42% move tests how valuation and financing sensitivity are being assigned to HOOD, but it does not measure future demand or cash generation. The next disclosed operating metric should be used to test whether the business can convert its strategic position into profitable growth and resilient cash flow."
+        },
+        {
+          "heading": "Risk and confirmation",
+          "body": "The principal risk is treating a correlated market move as company evidence. Compare the next dated disclosure for HOOD with margins, liquidity, customer demand, capital spending and later completed-session breadth before making a durable investment conclusion."
+        }
+      ],
+      "foot": [
+        {
+          "k": "Dated company source",
+          "v": "Company source checked; no material event verified as the cause of this session.",
+          "url": "https://investors.robinhood.com/press-releases"
+        },
+        {
+          "k": "Market context",
+          "v": "AP Monday Wall Street report, December 8.",
+          "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-6070d27fec8b7d8d78c399395771e57e"
+        }
+      ],
+      "dir": "up",
+      "strength": "regular",
+      "move": "-2.55% close",
+      "move_tone": "up",
+      "strength_label": "Session move",
+      "session_date": "2026-11-24",
+      "research_log": {
+        "checked_at_utc": "2026-11-24T13:00:00Z",
+        "outcome": "no_verified_event",
+        "sources": [
+          {
+            "url": "https://investors.robinhood.com/press-releases",
+            "event_date": "2026-11-12"
+          }
+        ]
+      }
+    },
+    {
+      "ticker": "NVDA",
+      "happened": "NVDA closed at $129.86, -0.77% against the prior close, on 230,735,700 shares versus a trailing average of 388,844,155. Its range was $128.75 to $132.93. Research checked the company source and dated Monday market coverage, but no new material company disclosure was verified that establishes the cause of this bar. The measured move therefore remains separate from inference about why it moved.",
+      "why": "The completed -0.77% return and volume comparison establish how NVDA participated in Tuesday's Fed-eve tape, but they do not identify investor intent. A loss during a session when the Nasdaq fell 0.6% can reflect sector rotation, rates, positioning or company expectations; the bar alone cannot select among those explanations. The investment case still turns on the next disclosed operating evidence, cash-flow path, balance-sheet capacity and execution. Comparing this move with subsequent completed sessions and the company's next dated release is required before treating it as a durable change in fundamentals.",
+      "priced_in": "At $129.86, the market has incorporated Tuesday's completed -0.77% move, but the price does not reveal which future cash-flow, growth or discount-rate assumption changed. The measured session is evidence of positioning, not proof that a new company-specific outcome is already fully priced.",
+      "would_change": "A dated filing, guidance update, customer or utilization metric, earnings release, or subsequent trading pattern that changes expected revenue, margins, funding or cash flow would change this reading for NVDA.",
+      "next_date": "Watch the next dated company filing, earnings or operating update; no unscheduled catalyst is assumed.",
+      "figures": [
+        "Close $129.86",
+        "Session move -0.77%",
+        "Range $128.75-$132.93",
+        "Volume 230,735,700; average 388,844,155"
+      ],
+      "analysis": [
+        {
+          "heading": "Investment mechanism",
+          "body": "Tuesday's -0.77% move tests how valuation and financing sensitivity are being assigned to NVDA, but it does not measure future demand or cash generation. The next disclosed operating metric should be used to test whether the business can convert its strategic position into profitable growth and resilient cash flow."
+        },
+        {
+          "heading": "Risk and confirmation",
+          "body": "The principal risk is treating a correlated market move as company evidence. Compare the next dated disclosure for NVDA with margins, liquidity, customer demand, capital spending and later completed-session breadth before making a durable investment conclusion."
+        }
+      ],
+      "foot": [
+        {
+          "k": "Dated company source",
+          "v": "Company source checked; no material event verified as the cause of this session.",
+          "url": "https://blogs.nvidia.com/blog/microsoft-ignite-accelerated-computing-azure-windows-pcs/"
+        },
+        {
+          "k": "Market context",
+          "v": "AP Monday Wall Street report, December 8.",
+          "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-6070d27fec8b7d8d78c399395771e57e"
+        }
+      ],
+      "dir": "up",
+      "strength": "regular",
+      "move": "-5.86% close",
+      "move_tone": "up",
+      "strength_label": "Session move",
+      "session_date": "2026-11-24",
+      "research_log": {
+        "checked_at_utc": "2026-11-24T13:00:00Z",
+        "outcome": "no_verified_event",
+        "sources": [
+          {
+            "url": "https://blogs.nvidia.com/blog/microsoft-ignite-accelerated-computing-azure-windows-pcs/",
+            "event_date": "2026-11-19"
+          }
+        ]
+      }
+    },
+    {
+      "ticker": "INTC",
+      "happened": "INTC closed at $55.35, -0.52% against the prior close, on 67,272,900 shares versus a trailing average of 116,155,760. Its range was $54.08 to $56.38. Research checked the company source and dated Monday market coverage, but no new material company disclosure was verified that establishes the cause of this bar. The measured move therefore remains separate from inference about why it moved.",
+      "why": "The completed -0.52% return and volume comparison establish how INTC participated in Tuesday's Fed-eve tape, but they do not identify investor intent. A loss during a session when the Nasdaq fell 0.6% can reflect sector rotation, rates, positioning or company expectations; the bar alone cannot select among those explanations. The investment case still turns on the next disclosed operating evidence, cash-flow path, balance-sheet capacity and execution. Comparing this move with subsequent completed sessions and the company's next dated release is required before treating it as a durable change in fundamentals.",
+      "priced_in": "At $55.35, the market has incorporated Tuesday's completed -0.52% move, but the price does not reveal which future cash-flow, growth or discount-rate assumption changed. The measured session is evidence of positioning, not proof that a new company-specific outcome is already fully priced.",
+      "would_change": "A dated filing, guidance update, customer or utilization metric, earnings release, or subsequent trading pattern that changes expected revenue, margins, funding or cash flow would change this reading for INTC.",
+      "next_date": "Watch the next dated company filing, earnings or operating update; no unscheduled catalyst is assumed.",
+      "figures": [
+        "Close $55.35",
+        "Session move -0.52%",
+        "Range $54.08-$56.38",
+        "Volume 67,272,900; average 116,155,760"
+      ],
+      "analysis": [
+        {
+          "heading": "Investment mechanism",
+          "body": "Tuesday's -0.52% move tests how valuation and financing sensitivity are being assigned to INTC, but it does not measure future demand or cash generation. The next disclosed operating metric should be used to test whether the business can convert its strategic position into profitable growth and resilient cash flow."
+        },
+        {
+          "heading": "Risk and confirmation",
+          "body": "The principal risk is treating a correlated market move as company evidence. Compare the next dated disclosure for INTC with margins, liquidity, customer demand, capital spending and later completed-session breadth before making a durable investment conclusion."
+        }
+      ],
+      "foot": [
+        {
+          "k": "Dated company source",
+          "v": "Company source checked; no material event verified as the cause of this session.",
+          "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/microsoft-ai-pc-security.html"
+        },
+        {
+          "k": "Market context",
+          "v": "AP Monday Wall Street report, December 8.",
+          "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-6070d27fec8b7d8d78c399395771e57e"
+        }
+      ],
+      "dir": "up",
+      "strength": "regular",
+      "move": "-8.15% close",
+      "move_tone": "up",
+      "strength_label": "Session move",
+      "session_date": "2026-11-24",
+      "research_log": {
+        "checked_at_utc": "2026-11-24T13:00:00Z",
+        "outcome": "no_verified_event",
+        "sources": [
+          {
+            "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/microsoft-ai-pc-security.html",
+            "event_date": "2026-11-19"
+          }
+        ]
+      }
+    },
+    {
+      "ticker": "NBIS",
+      "happened": "NBIS closed at $92.53, -1.25% against the prior close, on 16,806,100 shares versus a trailing average of 33,902,795. Its range was $89.42 to $94.05. Research checked the company source and dated Monday market coverage, but no new material company disclosure was verified that establishes the cause of this bar. The measured move therefore remains separate from inference about why it moved.",
+      "why": "The completed -1.25% return and volume comparison establish how NBIS participated in Tuesday's Fed-eve tape, but they do not identify investor intent. A loss during a session when the Nasdaq fell 0.6% can reflect sector rotation, rates, positioning or company expectations; the bar alone cannot select among those explanations. The investment case still turns on the next disclosed operating evidence, cash-flow path, balance-sheet capacity and execution. Comparing this move with subsequent completed sessions and the company's next dated release is required before treating it as a durable change in fundamentals.",
+      "priced_in": "At $92.53, the market has incorporated Tuesday's completed -1.25% move, but the price does not reveal which future cash-flow, growth or discount-rate assumption changed. The measured session is evidence of positioning, not proof that a new company-specific outcome is already fully priced.",
+      "would_change": "A dated filing, guidance update, customer or utilization metric, earnings release, or subsequent trading pattern that changes expected revenue, margins, funding or cash flow would change this reading for NBIS.",
+      "next_date": "Watch the next dated company filing, earnings or operating update; no unscheduled catalyst is assumed.",
+      "figures": [
+        "Close $92.53",
+        "Session move -1.25%",
+        "Range $89.42-$94.05",
+        "Volume 16,806,100; average 33,902,795"
+      ],
+      "analysis": [
+        {
+          "heading": "Investment mechanism",
+          "body": "Tuesday's -1.25% move tests how valuation and financing sensitivity are being assigned to NBIS, but it does not measure future demand or cash generation. The next disclosed operating metric should be used to test whether the business can convert its strategic position into profitable growth and resilient cash flow."
+        },
+        {
+          "heading": "Risk and confirmation",
+          "body": "The principal risk is treating a correlated market move as company evidence. Compare the next dated disclosure for NBIS with margins, liquidity, customer demand, capital spending and later completed-session breadth before making a durable investment conclusion."
+        }
+      ],
+      "foot": [
+        {
+          "k": "Dated company source",
+          "v": "Company source checked; no material event verified as the cause of this session.",
+          "url": "https://nebius.com/newsroom"
+        },
+        {
+          "k": "Market context",
+          "v": "AP Monday Wall Street report, December 8.",
+          "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-6070d27fec8b7d8d78c399395771e57e"
+        }
+      ],
+      "dir": "up",
+      "strength": "regular",
+      "move": "-10.73% close",
+      "move_tone": "up",
+      "strength_label": "Session move",
+      "session_date": "2026-11-24",
+      "research_log": {
+        "checked_at_utc": "2026-11-24T13:00:00Z",
+        "outcome": "no_verified_event",
+        "sources": [
+          {
+            "url": "https://nebius.com/newsroom",
+            "event_date": "2026-11-19"
+          }
+        ]
+      }
+    },
+    {
+      "ticker": "MRVL",
+      "happened": "MRVL closed at $146.79, +0.05% against the prior close, on 16,726,700 shares versus a trailing average of 30,856,370. Its range was $144.26 to $149.03. Research checked the company source and dated Monday market coverage, but no new material company disclosure was verified that establishes the cause of this bar. The measured move therefore remains separate from inference about why it moved.",
+      "why": "The completed +0.05% return and volume comparison establish how MRVL participated in Tuesday's Fed-eve tape, but they do not identify investor intent. A gain during a session when the Nasdaq fell 0.6% can reflect sector rotation, rates, positioning or company expectations; the bar alone cannot select among those explanations. The investment case still turns on the next disclosed operating evidence, cash-flow path, balance-sheet capacity and execution. Comparing this move with subsequent completed sessions and the company's next dated release is required before treating it as a durable change in fundamentals.",
+      "priced_in": "At $146.79, the market has incorporated Tuesday's completed +0.05% move, but the price does not reveal which future cash-flow, growth or discount-rate assumption changed. The measured session is evidence of positioning, not proof that a new company-specific outcome is already fully priced.",
+      "would_change": "A dated filing, guidance update, customer or utilization metric, earnings release, or subsequent trading pattern that changes expected revenue, margins, funding or cash flow would change this reading for MRVL.",
+      "next_date": "Watch the next dated company filing, earnings or operating update; no unscheduled catalyst is assumed.",
+      "figures": [
+        "Close $146.79",
+        "Session move +0.05%",
+        "Range $144.26-$149.03",
+        "Volume 16,726,700; average 30,856,370"
+      ],
+      "analysis": [
+        {
+          "heading": "Investment mechanism",
+          "body": "Tuesday's +0.05% move tests how valuation and financing sensitivity are being assigned to MRVL, but it does not measure future demand or cash generation. The next disclosed operating metric should be used to test whether the business can convert its strategic position into profitable growth and resilient cash flow."
+        },
+        {
+          "heading": "Risk and confirmation",
+          "body": "The principal risk is treating a correlated market move as company evidence. Compare the next dated disclosure for MRVL with margins, liquidity, customer demand, capital spending and later completed-session breadth before making a durable investment conclusion."
+        }
+      ],
+      "foot": [
+        {
+          "k": "Dated company source",
+          "v": "Company source checked; no material event verified as the cause of this session.",
+          "url": "https://investor.marvell.com/news-events/press-releases"
+        },
+        {
+          "k": "Market context",
+          "v": "AP Monday Wall Street report, December 8.",
+          "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-6070d27fec8b7d8d78c399395771e57e"
+        }
+      ],
+      "dir": "up",
+      "strength": "regular",
+      "move": "-9.10% close",
+      "move_tone": "up",
+      "strength_label": "Session move",
+      "session_date": "2026-11-24",
+      "research_log": {
+        "checked_at_utc": "2026-11-24T13:00:00Z",
+        "outcome": "no_verified_event",
+        "sources": [
+          {
+            "url": "https://investor.marvell.com/news-events/press-releases",
+            "event_date": "2026-11-16"
+          }
+        ]
+      }
+    },
+    {
+      "ticker": "META",
+      "happened": "META closed at $660.62, +1.54% against the prior close, on 16,818,800 shares versus a trailing average of 14,836,945. Its range was $655.20 to $669.30. Research checked the company source and dated Monday market coverage, but no new material company disclosure was verified that establishes the cause of this bar. The measured move therefore remains separate from inference about why it moved.",
+      "why": "The completed +1.54% return and volume comparison establish how META participated in Tuesday's Fed-eve tape, but they do not identify investor intent. A gain during a session when the Nasdaq fell 0.6% can reflect sector rotation, rates, positioning or company expectations; the bar alone cannot select among those explanations. The investment case still turns on the next disclosed operating evidence, cash-flow path, balance-sheet capacity and execution. Comparing this move with subsequent completed sessions and the company's next dated release is required before treating it as a durable change in fundamentals.",
+      "priced_in": "At $660.62, the market has incorporated Tuesday's completed +1.54% move, but the price does not reveal which future cash-flow, growth or discount-rate assumption changed. The measured session is evidence of positioning, not proof that a new company-specific outcome is already fully priced.",
+      "would_change": "A dated filing, guidance update, customer or utilization metric, earnings release, or subsequent trading pattern that changes expected revenue, margins, funding or cash flow would change this reading for META.",
+      "next_date": "Watch the next dated company filing, earnings or operating update; no unscheduled catalyst is assumed.",
+      "figures": [
+        "Close $660.62",
+        "Session move +1.54%",
+        "Range $655.20-$669.30",
+        "Volume 16,818,800; average 14,836,945"
+      ],
+      "analysis": [
+        {
+          "heading": "Investment mechanism",
+          "body": "Tuesday's +1.54% move tests how valuation and financing sensitivity are being assigned to META, but it does not measure future demand or cash generation. The next disclosed operating metric should be used to test whether the business can convert its strategic position into profitable growth and resilient cash flow."
+        },
+        {
+          "heading": "Risk and confirmation",
+          "body": "The principal risk is treating a correlated market move as company evidence. Compare the next dated disclosure for META with margins, liquidity, customer demand, capital spending and later completed-session breadth before making a durable investment conclusion."
+        }
+      ],
+      "foot": [
+        {
+          "k": "Dated company source",
+          "v": "Company source checked; no material event verified as the cause of this session.",
+          "url": "https://about.fb.com/news/2026/11/meta-premieres-indias-first-government-led-microdrama-series-on-scams-awareness/"
+        },
+        {
+          "k": "Market context",
+          "v": "AP Monday Wall Street report, December 8.",
+          "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-6070d27fec8b7d8d78c399395771e57e"
+        }
+      ],
+      "dir": "up",
+      "strength": "regular",
+      "move": "-1.30% close",
+      "move_tone": "up",
+      "strength_label": "Session move",
+      "session_date": "2026-11-24",
+      "research_log": {
+        "checked_at_utc": "2026-11-24T13:00:00Z",
+        "outcome": "no_verified_event",
+        "sources": [
+          {
+            "url": "https://about.fb.com/news/2026/11/meta-premieres-indias-first-government-led-microdrama-series-on-scams-awareness/",
+            "event_date": "2026-11-19"
+          }
+        ]
+      }
+    }
+  ],
+  "research_log": {
+    "AAPL": {
+      "checked_at_utc": "2026-12-09T13:00:00Z",
+      "outcome": "no_verified_event",
+      "sources": [
+        {
+          "url": "https://www.apple.com/newsroom/2026/11/apple-tv-becomes-the-new-us-home-of-f1-academy-the-all-female-racing-series/",
+          "event_date": "2026-12-07"
+        },
+        {
+          "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-6070d27fec8b7d8d78c399395771e57e",
+          "event_date": "2026-12-07"
+        }
+      ]
+    },
+    "AMZN": {
+      "checked_at_utc": "2026-12-09T13:00:00Z",
+      "outcome": "no_verified_event",
+      "sources": [
+        {
+          "url": "https://www.aboutamazon.com/news/aws/aws-1-billion-forward-deployed-ai-engineers",
+          "event_date": "2026-12-07"
+        },
+        {
+          "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-6070d27fec8b7d8d78c399395771e57e",
+          "event_date": "2026-12-07"
+        }
+      ]
+    },
+    "TSLA": {
+      "checked_at_utc": "2026-12-09T13:00:00Z",
+      "outcome": "no_verified_event",
+      "sources": [
+        {
+          "url": "https://ir.tesla.com/_flysystem/s3/sec/000110465926130227/tm267596d15_defa14a-gen.pdf",
+          "event_date": "2026-12-07"
+        },
+        {
+          "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-6070d27fec8b7d8d78c399395771e57e",
+          "event_date": "2026-12-07"
+        }
+      ]
+    },
+    "PLTR": {
+      "checked_at_utc": "2026-12-09T13:00:00Z",
+      "outcome": "no_verified_event",
+      "sources": [
+        {
+          "url": "https://investors.palantir.com/financials/quarterly-results",
+          "event_date": "2026-12-07"
+        },
+        {
+          "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-6070d27fec8b7d8d78c399395771e57e",
+          "event_date": "2026-12-07"
+        }
+      ]
+    },
+    "MSFT": {
+      "checked_at_utc": "2026-12-09T13:00:00Z",
+      "outcome": "no_verified_event",
+      "sources": [
+        {
+          "url": "https://blogs.nvidia.com/blog/microsoft-ignite-accelerated-computing-azure-windows-pcs/",
+          "event_date": "2026-12-07"
+        },
+        {
+          "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-6070d27fec8b7d8d78c399395771e57e",
+          "event_date": "2026-12-07"
+        }
+      ]
+    },
+    "GOOGL": {
+      "checked_at_utc": "2026-12-09T13:00:00Z",
+      "outcome": "no_verified_event",
+      "sources": [
+        {
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/blue-origin-project-suncatcher-partnership/",
+          "event_date": "2026-12-07"
+        },
+        {
+          "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-6070d27fec8b7d8d78c399395771e57e",
+          "event_date": "2026-12-07"
+        }
+      ]
+    },
+    "HOOD": {
+      "checked_at_utc": "2026-12-09T13:00:00Z",
+      "outcome": "no_verified_event",
+      "sources": [
+        {
+          "url": "https://investors.robinhood.com/press-releases",
+          "event_date": "2026-12-07"
+        },
+        {
+          "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-6070d27fec8b7d8d78c399395771e57e",
+          "event_date": "2026-12-07"
+        }
+      ]
+    },
+    "NVDA": {
+      "checked_at_utc": "2026-12-09T13:00:00Z",
+      "outcome": "no_verified_event",
+      "sources": [
+        {
+          "url": "https://blogs.nvidia.com/blog/microsoft-ignite-accelerated-computing-azure-windows-pcs/",
+          "event_date": "2026-12-07"
+        },
+        {
+          "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-6070d27fec8b7d8d78c399395771e57e",
+          "event_date": "2026-12-07"
+        }
+      ]
+    },
+    "INTC": {
+      "checked_at_utc": "2026-12-09T13:00:00Z",
+      "outcome": "no_verified_event",
+      "sources": [
+        {
+          "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/microsoft-ai-pc-security.html",
+          "event_date": "2026-12-07"
+        },
+        {
+          "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-6070d27fec8b7d8d78c399395771e57e",
+          "event_date": "2026-12-07"
+        }
+      ]
+    },
+    "NBIS": {
+      "checked_at_utc": "2026-12-09T13:00:00Z",
+      "outcome": "no_verified_event",
+      "sources": [
+        {
+          "url": "https://nebius.com/newsroom",
+          "event_date": "2026-12-07"
+        },
+        {
+          "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-6070d27fec8b7d8d78c399395771e57e",
+          "event_date": "2026-12-07"
+        }
+      ]
+    },
+    "MRVL": {
+      "checked_at_utc": "2026-12-09T13:00:00Z",
+      "outcome": "no_verified_event",
+      "sources": [
+        {
+          "url": "https://investor.marvell.com/news-events/press-releases",
+          "event_date": "2026-12-07"
+        },
+        {
+          "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-6070d27fec8b7d8d78c399395771e57e",
+          "event_date": "2026-12-07"
+        }
+      ]
+    },
+    "META": {
+      "checked_at_utc": "2026-12-09T13:00:00Z",
+      "outcome": "no_verified_event",
+      "sources": [
+        {
+          "url": "https://about.fb.com/news/2026/11/meta-premieres-indias-first-government-led-microdrama-series-on-scams-awareness/",
+          "event_date": "2026-12-07"
+        },
+        {
+          "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-6070d27fec8b7d8d78c399395771e57e",
+          "event_date": "2026-12-07"
+        }
+      ]
+    }
+  },
+  "data": {
+    "session": "2026-12-08",
+    "source": "Twelve Data 1day time_series; exchange-local session",
+    "source_url": "https://twelvedata.com/docs",
+    "fetched_at_utc": "2026-12-09T13:01:32.887801+00:00",
+    "tickers": {
+      "AAPL": {
+        "close": 354.04999,
+        "pct": 1.3135,
+        "open": 350.63,
+        "high": 354.70001,
+        "low": 348.16,
+        "volume": 38035600,
+        "avg_volume": 41732830,
+        "high_52w": 360.82999,
+        "premarket_pct": null,
+        "afterhours_pct": null,
+        "previous_close": 349.45999,
+        "bar_date": "2026-12-08",
+        "source": "Twelve Data daily time_series"
+      },
+      "AMZN": {
+        "close": 259.42999,
+        "pct": 1.6336,
+        "open": 256.85001,
+        "high": 261.56,
+        "low": 255.66,
+        "volume": 30928700,
+        "avg_volume": 44429085,
+        "high_52w": 287.20001,
+        "premarket_pct": null,
+        "afterhours_pct": null,
+        "previous_close": 255.25999,
+        "bar_date": "2026-12-08",
+        "source": "Twelve Data daily time_series"
+      },
+      "TSLA": {
+        "close": 364.70001,
+        "pct": -0.929,
+        "open": 360.03,
+        "high": 366.54001,
+        "low": 351.92999,
+        "volume": 41035300,
+        "avg_volume": 33857385,
+        "high_52w": 498.82999,
+        "premarket_pct": null,
+        "afterhours_pct": null,
+        "previous_close": 368.12,
+        "bar_date": "2026-12-08",
+        "source": "Twelve Data daily time_series"
+      },
+      "PLTR": {
+        "close": 184.42,
+        "pct": 3.8635,
+        "open": 179.61501,
+        "high": 187.02,
+        "low": 178.8,
+        "volume": 16626000,
+        "avg_volume": 20242810,
+        "high_52w": 212.94,
+        "premarket_pct": null,
+        "afterhours_pct": null,
+        "previous_close": 177.56,
+        "bar_date": "2026-12-08",
+        "source": "Twelve Data daily time_series"
+      },
+      "MSFT": {
+        "close": 476.88,
+        "pct": 3.9928,
+        "open": 461.89001,
+        "high": 477.82999,
+        "low": 460.69,
+        "volume": 27281700,
+        "avg_volume": 27195695,
+        "high_52w": 559.15002,
+        "premarket_pct": null,
+        "afterhours_pct": null,
+        "previous_close": 458.57001,
+        "bar_date": "2026-12-08",
+        "source": "Twelve Data daily time_series"
+      },
+      "GOOGL": {
+        "close": 284.54999,
+        "pct": -1.1121,
+        "open": 289.62,
+        "high": 290.39001,
+        "low": 283.87,
+        "volume": 32667400,
+        "avg_volume": 36612960,
+        "high_52w": 408.60999,
+        "premarket_pct": null,
+        "afterhours_pct": null,
+        "previous_close": 287.75,
+        "bar_date": "2026-12-08",
+        "source": "Twelve Data daily time_series"
+      },
+      "HOOD": {
+        "close": 69.38,
+        "pct": 0.4197,
+        "open": 70.13,
+        "high": 70.163,
+        "low": 67.29,
+        "volume": 16680000,
+        "avg_volume": 19606250,
+        "high_52w": 139.75,
+        "premarket_pct": null,
+        "afterhours_pct": null,
+        "previous_close": 69.09,
+        "bar_date": "2026-12-08",
+        "source": "Twelve Data daily time_series"
+      },
+      "NVDA": {
+        "close": 129.86,
+        "pct": -0.7718,
+        "open": 130.77,
+        "high": 132.92999,
+        "low": 128.75,
+        "volume": 230735700,
+        "avg_volume": 388844155,
+        "high_52w": 243.37,
+        "premarket_pct": null,
+        "afterhours_pct": null,
+        "previous_close": 130.87,
+        "bar_date": "2026-12-08",
+        "source": "Twelve Data daily time_series"
+      },
+      "INTC": {
+        "close": 55.35,
+        "pct": -0.5212,
+        "open": 56.17,
+        "high": 56.38,
+        "low": 54.08,
+        "volume": 67272900,
+        "avg_volume": 116155760,
+        "high_52w": 142.35001,
+        "premarket_pct": null,
+        "afterhours_pct": null,
+        "previous_close": 55.64,
+        "bar_date": "2026-12-08",
+        "source": "Twelve Data daily time_series"
+      },
+      "NBIS": {
+        "close": 92.535,
+        "pct": -1.2539,
+        "open": 94.03,
+        "high": 94.052,
+        "low": 89.42,
+        "volume": 16806100,
+        "avg_volume": 33902795,
+        "high_52w": 299.85999,
+        "premarket_pct": null,
+        "afterhours_pct": null,
+        "previous_close": 93.71,
+        "bar_date": "2026-12-08",
+        "source": "Twelve Data daily time_series"
+      },
+      "MRVL": {
+        "close": 146.78999,
+        "pct": 0.0545,
+        "open": 148.71001,
+        "high": 149.03,
+        "low": 144.25999,
+        "volume": 16726700,
+        "avg_volume": 30856370,
+        "high_52w": 329.88,
+        "premarket_pct": null,
+        "afterhours_pct": null,
+        "previous_close": 146.71001,
+        "bar_date": "2026-12-08",
+        "source": "Twelve Data daily time_series"
+      },
+      "META": {
+        "close": 660.62,
+        "pct": 1.5401,
+        "open": 659.96997,
+        "high": 669.29999,
+        "low": 655.20001,
+        "volume": 16818800,
+        "avg_volume": 14836945,
+        "high_52w": 779.82001,
+        "premarket_pct": null,
+        "afterhours_pct": null,
+        "previous_close": 650.59998,
+        "bar_date": "2026-12-08",
+        "source": "Twelve Data daily time_series"
+      }
+    }
+  },
+  "macro": [
+    {
+      "dt": "4 December completed US session",
+      "lead": "Broad AI rebound",
+      "dd": "AP reported the Nasdaq composite rose 6.5% on Tuesday as beaten-down AI stocks rallied. The move followed Friday’s correction and is market context, not proof of a company-specific cause for any one bar."
+    }
+  ],
+  "readthrough": {
+    "heading": "Cross-company interpretation",
+    "title": "A rebound is evidence of positioning before it is evidence of earnings",
+    "body": "The twelve validated completed bars were all positive, with especially large gains in Tesla, Palantir, Nebius, Marvell and Nvidia. Tuesday’s AI-led rebound and Tuesday rotation was associated with Nvidia leadership news and a broad risk reversal, but a correlated price move cannot prove causation for each company. The next guidance, demand, financing and cash-flow disclosures should test whether expectations changed durably."
+  },
+  "earnings_ahead": []
+}

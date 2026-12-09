@@ -1,0 +1,308 @@
+{
+  "date": "2026-12-09",
+  "as_of_utc": "2026-12-09T12:59:57Z",
+  "headline": "Wednesday pre-open: Fed decision, AI jitters and a mixed global tape",
+  "overview": "At Wednesday 9 December 13:00 GMT, London was open and New York was 08:00 EST, before the NYSE core open. Tuesday 8 December is the latest completed US cash session: the S&P 500 rose 0.5%, the Dow 0.6% and Nasdaq 0.8%, while the Russell 2000 fell 0.3%. Wednesday futures were lower and the Fed decision was due later; no Wednesday US core close is asserted.",
+  "general": [
+    {
+      "id": "equities",
+      "label": "Equities",
+      "items": [
+        {
+          "headline": "Tuesday rebound meets a weaker Wednesday pre-open",
+          "detail": "AP’s completed Tuesday scorecard recorded gains of 0.5% for the S&P 500, 0.6% for the Dow and 0.8% for the Nasdaq, with the Russell 2000 down 0.3%. Reuters reported Wednesday that S&P futures were down 0.5% and Nasdaq futures 0.8% as investors waited for the Fed; the cash session had not opened at the cutoff.",
+          "why": "The rebound was concentrated in large technology names and is vulnerable to a rate repricing. Breadth, equal-weight performance and semiconductor volume after the open will show whether Tuesday was a durable risk reset or a pre-Fed positioning bounce.",
+          "watch": "Compare Wednesday cash breadth and volume with Tuesday’s index move and the Russell 2000 divergence.",
+          "status": "new",
+          "as_of": "2026-12-09",
+          "sources": [
+            {
+              "title": "AP Tuesday US indexes",
+              "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-6070d27fec8b7d8d78c399395771e57e",
+              "published": "2026-12-08"
+            },
+            {
+              "title": "Reuters global markets",
+              "url": "https://in.marketscreener.com/news/global-stocks-steady-ahead-of-fed-ai-jitters-persist-ce7850dad18ef022",
+              "published": "2026-12-09"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "treasuries_bonds",
+      "label": "Treasuries and bonds",
+      "items": [
+        {
+          "headline": "Fed path matters more than the expected decision",
+          "detail": "Reuters reported Wednesday that Treasury yields were largely steady before the Fed and that investors were focused on the dot plot and Chair Warsh’s press conference. The Federal Reserve calendar dates the two-day FOMC meeting to December 8–9, with the decision due Wednesday afternoon.",
+          "why": "A widely expected hike can still move duration assets if projections imply more 2027 tightening. The curve reaction, especially in the two-year and ten-year sectors, is the clean test of whether the market heard a change in policy risk.",
+          "watch": "Compare the statement, projections and press-conference language with the 2-year/10-year curve after 14:00 ET.",
+          "status": "new",
+          "as_of": "2026-12-09",
+          "sources": [
+            {
+              "title": "Reuters global markets",
+              "url": "https://in.marketscreener.com/news/global-stocks-steady-ahead-of-fed-ai-jitters-persist-ce7850dad18ef022",
+              "published": "2026-12-09"
+            },
+            {
+              "title": "Federal Reserve December calendar",
+              "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
+              "published": "2026-12-09"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "credit",
+      "label": "Corporate credit",
+      "items": [
+        {
+          "headline": "Nvidia rating watch sharpens the credit test",
+          "detail": "Reuters reported Friday that S&P had put Nvidia’s credit rating on watch for a possible downgrade, while the company’s shares remained volatile. The last opened broad high-yield spread observation in this publication predates the latest AI selloff; no fresh market-wide spread is asserted here.",
+          "why": "A rating watch is a company-specific funding signal and cannot be treated as a general credit-market break. It does, however, make bond pricing and spread breadth important tests of whether AI governance and spending concerns are crossing from equity into debt.",
+          "watch": "Read the dated S&P rating notice and Friday investment-grade and high-yield spreads before concluding credit contagion.",
+          "status": "carry_forward",
+          "as_of": "2026-11-27",
+          "sources": [
+            {
+              "title": "Reuters Friday cross-asset and Nvidia report",
+              "url": "https://www.lse.co.uk/news/global-markets-global-stocks-rally-on-ai-rebound-after-bruising-month-while-treasuries-dip-lxwy30nwxras5by.html",
+              "published": "2026-11-27"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "currencies",
+      "label": "Currencies",
+      "items": [
+        {
+          "headline": "Dollar strength keeps yen intervention risk visible",
+          "detail": "Reuters reported Wednesday that the euro was near $1.0862 and the dollar near 161.17 yen, close to recent highs. These are early Wednesday readings, not completed daily closes. The report also said the dollar’s strength was pressuring major currencies as traders waited for the Fed decision.",
+          "why": "A strong dollar can tighten global financial conditions and raise Japan’s policy sensitivity. The yen level matters through imported inflation and intervention risk, while the euro shows how much of the move is broad dollar strength versus local weakness. The cross-asset link runs through relative rates, so the Fed reaction is the cleanest test.",
+          "watch": "Compare the post-Fed dollar move with Treasury yields and USD/JPY intervention commentary.",
+          "status": "new",
+          "as_of": "2026-12-09",
+          "sources": [
+            {
+              "title": "Reuters global markets",
+              "url": "https://in.marketscreener.com/news/global-stocks-steady-ahead-of-fed-ai-jitters-persist-ce7850dad18ef022",
+              "published": "2026-12-09"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "crypto",
+      "label": "Crypto",
+      "items": [
+        {
+          "headline": "Bitcoin rebounds but remains tied to technology risk",
+          "detail": "Reuters reported Wednesday that bitcoin rose 1.9% to $48,328 and ether 0.6% to $1,414, while both remained near recent multi-year lows. These are intraday observations before the US cash open, and the report linked crypto’s movement to its correlation with technology risk and liquidity conditions.",
+          "why": "A rebound from depressed levels is not yet a trend reversal. Crypto’s response to real yields and the Fed will test whether it is trading as a liquidity-sensitive technology asset or idiosyncratically. A sustained move needs breadth, turnover and a better response to policy volatility.",
+          "watch": "Compare bitcoin and ether’s post-Fed move with real yields, Nasdaq breadth and turnover.",
+          "status": "new",
+          "as_of": "2026-12-09",
+          "sources": [
+            {
+              "title": "Reuters global markets",
+              "url": "https://in.marketscreener.com/news/global-stocks-steady-ahead-of-fed-ai-jitters-persist-ce7850dad18ef022",
+              "published": "2026-12-09"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "commodities",
+      "label": "Commodities",
+      "items": [
+        {
+          "headline": "Oil rises on supply disruption while inflation stays in focus",
+          "detail": "Reuters reported Wednesday that Brent was up 0.3% at $91.04 and US crude 0.5% at $82.71 after supply disruptions linked to the Iran war. AP likewise described volatile oil after attacks in Saudi Arabia. These are pre-open prices, not a completed settlement.",
+          "why": "Higher oil can keep inflation expectations elevated and make a hawkish Fed path easier to justify, while a supply shock can hurt demand-sensitive sectors. Inventory and shipping data will separate transient risk premium from persistent scarcity.",
+          "watch": "Check Wednesday’s settlement, inventories and shipping developments against inflation breakevens.",
+          "status": "new",
+          "as_of": "2026-12-09",
+          "sources": [
+            {
+              "title": "Reuters global markets",
+              "url": "https://in.marketscreener.com/news/global-stocks-steady-ahead-of-fed-ai-jitters-persist-ce7850dad18ef022",
+              "published": "2026-12-09"
+            },
+            {
+              "title": "AP world markets",
+              "url": "https://apnews.com/article/stock-markets-ai-earnings-oil-4edcac40c482ff96b1e1e8588b523aed",
+              "published": "2026-12-09"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "housing",
+      "label": "Housing",
+      "items": [
+        {
+          "headline": "UK house-price growth remains modest",
+          "detail": "The ONS November 2026 bulletin reported UK average house prices up 1.2% year over year to £273,000 in September, with London down 3.5%. This is a dated housing observation, not a claim about Wednesday’s mortgage market.",
+          "why": "Modest national growth with a sharp London divergence shows that rates and regional affordability still matter. The next test is whether mortgage pricing and transaction volumes improve as the rate path becomes clearer.",
+          "watch": "Compare the next ONS house-price release with mortgage rates and London transaction evidence.",
+          "status": "carry_forward",
+          "as_of": "2026-09-01",
+          "sources": [
+            {
+              "title": "ONS private rent and house prices",
+              "url": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/november2026/pdf",
+              "published": "2026-11-18"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "us_policy",
+      "label": "US policy",
+      "items": [
+        {
+          "headline": "FOMC decision and projections arrive Wednesday",
+          "detail": "The Federal Reserve’s official December calendar lists the two-day FOMC meeting on December 8–9, with the statement at 2:00 p.m. ET and press conference at 2:30 p.m. ET on Wednesday. Reuters said markets widely expected a 25-basis-point increase and were focused on 2027 projections. The decision was still ahead at the London cutoff.",
+          "why": "The decision is the day’s direct policy test, but the projections and press conference determine the discount-rate path for long-duration equities, credit and the dollar. A hike that is already priced can still produce a large move if the projected path or inflation language changes expectations.",
+          "watch": "Read the statement, projections and press conference together; compare yields, dollar and breadth immediately afterward.",
+          "status": "new",
+          "as_of": "2026-12-09",
+          "sources": [
+            {
+              "title": "Federal Reserve December calendar",
+              "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
+              "published": "2026-12-09"
+            },
+            {
+              "title": "Reuters US futures",
+              "url": "https://www.investing.com/news/economy-news/us-stock-futures-edge-down-after-recovery-fed-in-focus-5075954",
+              "published": "2026-12-09"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "international": [
+    {
+      "id": "uk",
+      "label": "UK",
+      "items": [
+        {
+          "headline": "UK equities rise with global risk appetite before the Fed",
+          "detail": "AP reported early Wednesday that the FTSE 100 gained 0.5% to 11,001.35 while Germany and France also rose. The observation is pre-open US time and does not describe a completed UK close.",
+          "why": "European strength can coexist with weaker US futures when sector composition and rate exposure differ. The test is whether the move holds after the Fed and whether banks and defensives lead or reverse.",
+          "watch": "Compare the completed FTSE close with US futures and post-Fed European sectors.",
+          "status": "new",
+          "as_of": "2026-12-09",
+          "sources": [
+            {
+              "title": "AP world markets",
+              "url": "https://apnews.com/article/stock-markets-ai-earnings-oil-4edcac40c482ff96b1e1e8588b523aed",
+              "published": "2026-12-09"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "euro_area",
+      "label": "Euro area",
+      "items": [
+        {
+          "headline": "Euro-area inflation eased in November but energy remains the pressure point",
+          "detail": "Eurostat’s December 1 flash estimate put euro-area annual inflation at 3.7% in November, down from 4.0% in October; energy was still the largest component at 18.1%. This is the latest official euro-area inflation observation available at the cutoff.",
+          "why": "The mix of easing headline inflation and high energy inflation complicates the ECB’s path and European bond pricing. Oil and services inflation are the next tests of whether disinflation broadens.",
+          "watch": "Compare the next Eurostat release with energy futures and euro-area yields.",
+          "status": "carry_forward",
+          "as_of": "2026-12-01",
+          "sources": [
+            {
+              "title": "Eurostat November flash inflation",
+              "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01122026-ap",
+              "published": "2026-12-01"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "china",
+      "label": "China",
+      "items": [
+        {
+          "headline": "China CPI rises 0.6% year over year in November",
+          "detail": "China’s National Bureau of Statistics reported Wednesday that November CPI rose 0.6% year over year and fell 0.2% month over month; core CPI rose 0.8% year over year. PPI rose 5.3% year over year but fell 0.3% month over month.",
+          "why": "The combination points to positive headline inflation with uneven domestic demand and producer-price pressure. It matters for Chinese consumption, industrial margins and policy expectations, while semiconductor trade headlines remain a separate risk.",
+          "watch": "Check December credit, retail and industrial data to see whether core prices and demand are broadening.",
+          "status": "new",
+          "as_of": "2026-12-09",
+          "sources": [
+            {
+              "title": "China National Bureau of Statistics CPI",
+              "url": "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261209_1966050.html",
+              "published": "2026-12-09"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "japan",
+      "label": "Japan",
+      "items": [
+        {
+          "headline": "Japan GDP contraction and yen level keep policy tension high",
+          "detail": "AP reported Wednesday that Japan’s revised July–September GDP contracted at an annualized 0.8%; the same report put the yen near 161.24 per dollar. These observations combine a dated real-economy release with an early FX level, while Japan’s chip-heavy equity market was under pressure in the same report.",
+          "why": "Weak domestic activity argues for caution, while a weak yen raises imported-price and intervention concerns. The next BoJ communication and wage/inflation data will test which constraint dominates. Exporters may benefit from currency translation, but domestic demand and financing conditions remain a separate check.",
+          "watch": "Compare JGB yields, USD/JPY and Japanese equity breadth with the next BoJ signal.",
+          "status": "new",
+          "as_of": "2026-12-09",
+          "sources": [
+            {
+              "title": "AP world markets",
+              "url": "https://apnews.com/article/stock-markets-ai-earnings-oil-4edcac40c482ff96b1e1e8588b523aed",
+              "published": "2026-12-09"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "other_world",
+      "label": "Other world",
+      "items": [
+        {
+          "headline": "Asia weakens while Europe rises into the Fed",
+          "detail": "AP reported Wednesday that Japan’s Nikkei fell 1.1%, Korea’s Kospi 1.3%, Taiwan 0.9% and Hong Kong 0.5%, while Germany, France and Britain opened higher. Reuters similarly described Asia-Pacific shares outside Japan down 0.8% and Europe’s STOXX 600 up 0.3%.",
+          "why": "The regional split is a live test of AI and rate sensitivity: chip-heavy Asia is absorbing technology anxiety while Europe is benefiting from sector mix. US cash breadth after the Fed will show whether the split persists.",
+          "watch": "Compare completed regional closes with semiconductor performance and the Fed reaction.",
+          "status": "new",
+          "as_of": "2026-12-09",
+          "sources": [
+            {
+              "title": "AP world markets",
+              "url": "https://apnews.com/article/stock-markets-ai-earnings-oil-4edcac40c482ff96b1e1e8588b523aed",
+              "published": "2026-12-09"
+            },
+            {
+              "title": "Reuters global markets",
+              "url": "https://in.marketscreener.com/news/global-stocks-steady-ahead-of-fed-ai-jitters-persist-ce7850dad18ef022",
+              "published": "2026-12-09"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
