@@ -1,0 +1,313 @@
+{
+  "date": "2026-12-11",
+  "as_of_utc": "2026-12-11T13:05:38Z",
+  "headline": "Friday pre-open: inflation shock extends the AI and rate repricing",
+  "overview": "At Thursday 10 December 13:00 GMT, London was open and New York was 08:00 EST, before the NYSE core open. Wednesday 9 December is the latest completed US cash session: the Fed raised rates 25 basis points, US stocks finished near flat and Treasury yields fell. Thursday futures were lower and the Fed aftermath was still being priced; no Thursday US core close is asserted.",
+  "general": [
+    {
+      "id": "equities",
+      "label": "Equities",
+      "items": [
+        {
+          "headline": "Post-Fed whipsaw leaves Thursday futures lower",
+          "detail": "AP reported that the S&P 500 fell as much as 1.4% after the Fed decision before recovering, while Wednesday’s completed session ended near flat. AP said Thursday US futures were lower as global stocks mixed. No Thursday cash move is asserted before the open.",
+          "why": "A flat close after a sharp intraday repricing signals disagreement about the rate path rather than a clean risk-on or risk-off result. Breadth and duration-sensitive technology volume will show whether investors are still absorbing the dot-plot shock.",
+          "watch": "Compare Thursday cash breadth, Nasdaq leadership and volume with the Wednesday post-Fed reversal.",
+          "status": "new",
+          "as_of": "2026-12-10",
+          "sources": [
+            {
+              "title": "AP Wednesday US indexes",
+              "url": "https://apnews.com/article/e236400c210bfe20ab0fd642a35c89a8",
+              "published": "2026-12-09"
+            },
+            {
+              "title": "AP Thursday world markets",
+              "url": "https://apnews.com/article/c7c4583ff8491399ed73805531756146",
+              "published": "2026-12-10"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "treasuries_bonds",
+      "label": "Treasuries and bonds",
+      "items": [
+        {
+          "headline": "Yields fall after a hike that points to more hikes",
+          "detail": "Reuters reported that US stocks ended little changed after the Fed raised rates a quarter point, while the 10-year Treasury yield fell about 7.7 basis points to 4.931%. The Fed’s official statement records the December 9 decision and its policy rationale.",
+          "why": "The bond rally says investors may be weighing future growth risk or a less hawkish reaction than the headline hike implies. Curve shape and real yields are more useful than the policy rate alone for valuing long-duration equities.",
+          "watch": "Check Thursday 2-year/10-year yields, breakevens and the curve against the Fed projections.",
+          "status": "new",
+          "as_of": "2026-12-10",
+          "sources": [
+            {
+              "title": "Reuters US market close",
+              "url": "https://gvwire.com/2026/12/10/wall-street-declines-tech-industrials-weigh-rate-hike-bets-build/",
+              "published": "2026-12-10"
+            },
+            {
+              "title": "Federal Reserve statement",
+              "url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20261209a1.pdf",
+              "published": "2026-12-09"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "credit",
+      "label": "Corporate credit",
+      "items": [
+        {
+          "headline": "Credit needs confirmation after the rate shock",
+          "detail": "Wednesday’s rate decision changed the policy path, but the available Reuters closing account reported no broad credit-market break. The latest company-specific credit observation in this brief remains Nvidia’s November 27 rating watch, so no fresh spread level is asserted.",
+          "why": "A policy repricing can widen spreads if investors see a growth threat, or leave them contained if nominal growth remains resilient. Credit breadth is the test separating an equity valuation reset from a wider funding problem.",
+          "watch": "Read current investment-grade and high-yield spreads alongside defaults and new-issue concessions before calling contagion.",
+          "status": "carry_forward",
+          "as_of": "2026-11-27",
+          "sources": [
+            {
+              "title": "Reuters US market close",
+              "url": "https://gvwire.com/2026/12/10/wall-street-declines-tech-industrials-weigh-rate-hike-bets-build/",
+              "published": "2026-12-10"
+            },
+            {
+              "title": "Reuters Nvidia rating watch",
+              "url": "https://www.lse.co.uk/news/global-markets-global-stocks-rally-on-ai-rebound-after-bruising-month-while-treasuries-dip-lxwy30nwxras5by.html",
+              "published": "2026-11-27"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "currencies",
+      "label": "Currencies",
+      "items": [
+        {
+          "headline": "Dollar reaction softens after Fed decision",
+          "detail": "Reuters reported Wednesday that US yields fell after the Fed hike; AP’s Thursday global snapshot put the euro at $1.0863, down from $1.0893. These are early Thursday readings, not completed currency closes.",
+          "why": "A dollar that fails to strengthen on a higher policy rate can indicate the hike was already priced or that markets are focusing on future growth. The yen and euro response will test the cross-asset interpretation.",
+          "watch": "Compare Thursday FX closes with US yields, rate expectations and intervention commentary.",
+          "status": "new",
+          "as_of": "2026-12-10",
+          "sources": [
+            {
+              "title": "AP Thursday world markets",
+              "url": "https://apnews.com/article/c7c4583ff8491399ed73805531756146",
+              "published": "2026-12-10"
+            },
+            {
+              "title": "Reuters US market close",
+              "url": "https://gvwire.com/2026/12/10/wall-street-declines-tech-industrials-weigh-rate-hike-bets-build/",
+              "published": "2026-12-10"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "crypto",
+      "label": "Crypto",
+      "items": [
+        {
+          "headline": "Crypto remains a liquidity-sensitive test",
+          "detail": "The prior Reuters global-markets report placed bitcoin near $48,328 and ether near $1,414 after modest gains, while both remained near multi-year lows. No new Thursday crypto close is asserted at the London cutoff. This is a dated pre-open observation and does not establish a completed Friday close. This is a dated pre-open observation and does not establish a completed Friday close.",
+          "why": "The post-Fed response can show whether crypto is trading as a high-beta duration asset. A durable recovery requires follow-through despite higher projected rates, not one overnight bounce. The next completed session is needed before treating it as a durable change. The next completed session is needed before treating it as a durable change.",
+          "watch": "Compare Thursday crypto performance with real yields, Nasdaq futures and turnover.",
+          "status": "carry_forward",
+          "as_of": "2026-12-09",
+          "sources": [
+            {
+              "title": "Reuters global markets",
+              "url": "https://in.marketscreener.com/news/global-stocks-steady-ahead-of-fed-ai-jitters-persist-ce7850dad18ef022",
+              "published": "2026-12-09"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "commodities",
+      "label": "Commodities",
+      "items": [
+        {
+          "headline": "Oil retreats despite geopolitical supply risk",
+          "detail": "Reuters reported Wednesday that Brent settled at $89.70, down 1.16%, and WTI at $82.01, down 0.34%, even as supply disruptions remained in the backdrop. These are completed Wednesday settlements. This is a dated pre-open observation and does not establish a completed Friday close. This is a dated pre-open observation and does not establish a completed Friday close.",
+          "why": "Lower oil can ease inflation pressure after the Fed hike, but geopolitical supply risk can reverse the move. The next inventory and shipping observations determine whether the decline is demand-led or a temporary risk-premium unwind. The next completed session is needed before treating it as a durable change. The next completed session is needed before treating it as a durable change.",
+          "watch": "Compare Thursday crude prices, inventories and inflation breakevens.",
+          "status": "new",
+          "as_of": "2026-12-10",
+          "sources": [
+            {
+              "title": "Reuters US market close",
+              "url": "https://gvwire.com/2026/12/10/wall-street-declines-tech-industrials-weigh-rate-hike-bets-build/",
+              "published": "2026-12-10"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "housing",
+      "label": "Housing",
+      "items": [
+        {
+          "headline": "Housing remains a dated affordability cross-check",
+          "detail": "The ONS November bulletin reported average UK house prices up 1.2% year over year to £273,000 in September, while London fell 3.5%. It remains the latest official housing observation available at the cutoff.",
+          "why": "The regional split shows that financing conditions and local affordability matter more than a single national average. The post-Fed global rate reaction is a useful backdrop but not a substitute for mortgage and transaction data.",
+          "watch": "Compare the next ONS release with mortgage rates and completed transactions.",
+          "status": "carry_forward",
+          "as_of": "2026-09-01",
+          "sources": [
+            {
+              "title": "ONS private rent and house prices",
+              "url": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/november2026/pdf",
+              "published": "2026-11-18"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "us_policy",
+      "label": "US policy",
+      "items": [
+        {
+          "headline": "Fed hikes and signals additional 2027 increases",
+          "detail": "The Federal Reserve’s December 9 statement raised the target range by 25 basis points to 4.00%–4.25%. Reuters reported officials signaled further 2027 increases and stocks ended near flat after a sharp intraday reversal.",
+          "why": "The policy decision is now a dated fact; the investment question is how the projected path changes real yields, earnings multiples and financing. The market’s reversal shows that the press conference and projections mattered alongside the hike.",
+          "watch": "Compare the next inflation release, Treasury curve and long-duration equity breadth with the projected path.",
+          "status": "new",
+          "as_of": "2026-12-10",
+          "sources": [
+            {
+              "title": "Federal Reserve statement",
+              "url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20261209a1.pdf",
+              "published": "2026-12-09"
+            },
+            {
+              "title": "Reuters US market close",
+              "url": "https://gvwire.com/2026/12/10/wall-street-declines-tech-industrials-weigh-rate-hike-bets-build/",
+              "published": "2026-12-10"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "international": [
+    {
+      "id": "uk",
+      "label": "UK",
+      "items": [
+        {
+          "headline": "European shares rise as US futures fall after the Fed",
+          "detail": "AP reported Thursday that global markets were mixed after the Fed hike, with Japan’s Nikkei up 0.8% while European and US futures reflected the post-decision repricing. The report is an early Thursday snapshot, not a completed UK close. This is a dated pre-open observation and does not establish a completed Friday close. This is a dated pre-open observation and does not establish a completed Friday close.",
+          "why": "Europe’s sector mix and rate sensitivity can produce a different response from US technology futures. The completed FTSE session and bank-versus-growth breadth will test whether the divergence persists. The next completed session is needed before treating it as a durable change. The next completed session is needed before treating it as a durable change.",
+          "watch": "Compare the FTSE close with gilt yields, US futures and European bank breadth.",
+          "status": "new",
+          "as_of": "2026-12-10",
+          "sources": [
+            {
+              "title": "AP Thursday world markets",
+              "url": "https://apnews.com/article/c7c4583ff8491399ed73805531756146",
+              "published": "2026-12-10"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "euro_area",
+      "label": "Euro area",
+      "items": [
+        {
+          "headline": "Euro-area inflation remains energy-led",
+          "detail": "Eurostat’s December 1 flash estimate put euro-area annual inflation at 3.7% in November, down from 4.0% in October, with energy at 18.1%. This remains the latest official euro-area inflation observation. This is a dated pre-open observation and does not establish a completed Friday close. This is a dated pre-open observation and does not establish a completed Friday close.",
+          "why": "Headline disinflation can coexist with energy pressure and restrictive policy. The next energy and services readings will determine whether ECB easing expectations can survive a higher global rate path. The next completed session is needed before treating it as a durable change. The next completed session is needed before treating it as a durable change.",
+          "watch": "Compare the next Eurostat release with energy prices and euro-area yields.",
+          "status": "carry_forward",
+          "as_of": "2026-12-01",
+          "sources": [
+            {
+              "title": "Eurostat November flash inflation",
+              "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01122026-ap",
+              "published": "2026-12-01"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "china",
+      "label": "China",
+      "items": [
+        {
+          "headline": "China CPI shows mild consumer inflation and falling monthly prices",
+          "detail": "China’s NBS reported November CPI up 0.6% year over year and down 0.2% month over month; core CPI rose 0.8%. PPI rose 5.3% year over year but fell 0.3% month over month.",
+          "why": "The mix suggests headline prices are positive but domestic momentum is uneven. That matters for Chinese demand, industrial margins and global commodities, especially as higher US rates compete with local policy support.",
+          "watch": "Check December credit, retail sales and industrial data for evidence of broader demand.",
+          "status": "new",
+          "as_of": "2026-12-10",
+          "sources": [
+            {
+              "title": "China NBS November CPI",
+              "url": "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261209_1966050.html",
+              "published": "2026-12-10"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "japan",
+      "label": "Japan",
+      "items": [
+        {
+          "headline": "Japan equities rebound while the yen remains weak",
+          "detail": "AP’s Thursday snapshot reported the Nikkei 225 up 0.8% to 59,814.04 and the euro at $1.0863; the earlier AP report placed the yen near 161 per dollar. Japan’s response is being read alongside the Fed’s higher projected US rates. This is a dated pre-open observation and does not establish a completed Friday close. This is a dated pre-open observation and does not establish a completed Friday close.",
+          "why": "A firmer equity market alongside a weak yen can reflect exporter support rather than broad domestic confidence. JGB yields, wages and the next BoJ signal will test that interpretation. The next completed session is needed before treating it as a durable change. The next completed session is needed before treating it as a durable change.",
+          "watch": "Compare Japanese equity breadth, USD/JPY and JGB yields after the Fed repricing.",
+          "status": "new",
+          "as_of": "2026-12-10",
+          "sources": [
+            {
+              "title": "AP Thursday world markets",
+              "url": "https://apnews.com/article/c7c4583ff8491399ed73805531756146",
+              "published": "2026-12-10"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "other_world",
+      "label": "Other world",
+      "items": [
+        {
+          "headline": "Asia is mixed after the Fed while AI risk persists",
+          "detail": "AP reported Thursday that global stocks were mixed after the Fed, with Japan higher while other Asian markets varied. Reuters’ prior report said AI jitters persisted and technology-heavy Asia had weakened before the decision. The regional observations are dated before the current US cash open and are not completed Friday closes.",
+          "why": "The regional split keeps AI valuation and rate sensitivity linked. Completed Asian breadth and semiconductor performance will show whether the Fed’s path is producing a durable rotation or only short-term volatility. Completed regional breadth and the US session are needed before treating the split as durable.",
+          "watch": "Compare regional closes, chip stocks and US cash breadth through Thursday.",
+          "status": "new",
+          "as_of": "2026-12-10",
+          "sources": [
+            {
+              "title": "AP Thursday world markets",
+              "url": "https://apnews.com/article/c7c4583ff8491399ed73805531756146",
+              "published": "2026-12-10"
+            },
+            {
+              "title": "Reuters global markets",
+              "url": "https://in.marketscreener.com/news/global-stocks-steady-ahead-of-fed-ai-jitters-persist-ce7850dad18ef022",
+              "published": "2026-12-09"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
