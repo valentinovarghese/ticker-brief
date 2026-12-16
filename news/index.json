@@ -1,81 +1,163 @@
 {
- "checked": "2026-12-16T14:23:04+00:00",
- "changed": "2026-12-16T14:23:04+00:00",
+ "checked": "2026-12-16T22:14:51+00:00",
+ "changed": "2026-12-16T22:14:51+00:00",
  "window_hours": 48,
  "tickers": {
   "AAPL": [
    {
-    "id": "7cc156a969f971f2",
-    "title": "Why Buffett Holds a Heavy Stake in Apple: Should Investors Still Buy AAPL Now?",
-    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNUjdCZzlTelY1S2l6a3pKZmVoRmtfcF9XaDFWVWV5bjgzYUl6ZE8xSXhIRXF1eXFNNDY1T3NSX1NsU0lIX1hORC1HYjUtQjBxLVpsd09JMExWS3hQcjQ1OVVSazhfYW1sdFVqc0ltNW1hLTZYQjJOb3NmeS1NOU9mOWpMQVlHc24tZE5LRGZjQTFaZ281X05TSERnS1RyLVVMbUNpejBFRzVMbEVONjN5TGRVdkotc1ZSYkhoaG43Qmt4TlhjTlJxcWxn?oc=5",
-    "source": "TradingKey",
-    "published": "2026-12-16T09:15+00:00",
-    "score": 10,
+    "id": "041ece916d7d468b",
+    "title": "Bank Of Montreal (BMO): Autocallable notes on Apple stock with 2.4625% quarterly coupon",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPT29TaUgzRTBROXVvRDQ2YU4xdE0wRmFGbFRLdDVteG9XWjFUVUJzYTZZQ0dSRXNLOG03V3NBcWZXRUpXS0JkVjlVUlFYQ1E5YjZ1NzJZa3EyWEhWYTlJM2lEQjFyaG0yOTlKa19pbWZJaHJPNjNwbE9Sck1WUzFZLWEwaFYzSm5v?oc=5",
+    "source": "Quantisnow",
+    "published": "2026-12-16T18:59+00:00",
+    "score": 11,
     "tags": [
-     "capital",
+     "earnings",
+     "capital"
+    ],
+    "direction": "negative",
+    "primary": false
+   },
+   {
+    "id": "abfc5efbe3e8249c",
+    "title": "Apple built its own modems after a Qualcomm fight and an Intel deal",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQRmRsWTJHcGp3SnhReV9xZ2ROYXEtekdBSHYxWHoxcVhpQWtEVFhKcFc5Mk42OERweFE3QXNlWXhSeXFBeFhsOHdNSXNMNU1GMkxmVDhMWXFVZ1dHNms2RVlsX0V6b20zSUprMUtjWWtHa1NuV201TnB4akQ2ZEphLVdUREpUV0U?oc=5",
+    "source": "qz.com",
+    "published": "2026-12-16T18:58+00:00",
+    "score": 5,
+    "tags": [
+     "contract"
+    ],
+    "direction": "neutral",
+    "primary": false
+   },
+   {
+    "id": "3a60f5066d8cbac3",
+    "title": "Apple Vision Pro fades away; unavailable at 99% of its US retail locations: report",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOR3N3ZTUxcm5HRDA5UkhyM0d0a3puNVpqdDI5WnR0UWxSeXBQR0M4RjlLcVFKNU5GR2d4UmI0ZF9BS1gzTUV6ZnJxSlRZNVNrUllwelFDV2JRemxDdGRlWmpDRGVYNDdUZDB6Zk5oci0zM0tZRjVnQW4zMHVRWnpUUmpHTDBaUWFZdTJWZW5YNFRqa19wY1h5SmFGWnNlVjZDa1ZVQkk3dXVQN3RWbjlzWVd6Y2k4d2xD?oc=5",
+    "source": "Seeking Alpha",
+    "published": "2026-12-16T18:24+00:00",
+    "score": 6,
+    "tags": [
+     "earnings"
+    ],
+    "direction": "neutral",
+    "primary": false
+   },
+   {
+    "id": "a92157566a5c66ea",
+    "title": "Billionaire Warren Stephens’ Stephens Inc. Reported a $9.1 Billion 13F Portfolio Across 1,319 Positions, With Apple on Top",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNaXZXYWlmbXlVWkxEeENNdUtqeFpLNDRXMzlkZGNvUXYxbzZzSTE2MEVHeENETVNYX3hPZUstUVZGQV9vQ00yOVlJYU5TeEhGMUk3eFJYX0puZG1JRFdFVFZBUTd0RWk3MEVuOWRnSG5YN0RsVzRkd1ZmRm1aOGhjc0JQd2Q4M1JhME96dXRrb3c5Z2tocFhOT01nRTIwVVhvdVNYbjN5QmU?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2026-12-16T18:14+00:00",
+    "score": 15,
+    "tags": [
+     "earnings",
+     "filing"
+    ],
+    "direction": "neutral",
+    "primary": false
+   },
+   {
+    "id": "5db3d2931f73e8c0",
+    "title": "Apple Scales Back Vision Pro Sales, Raising Doubts About Headset’s Future",
+    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQeHFuX3dvc1VIMXlSWDduQWtFNDlET2p2LXdoV2x1VmI4TVQ1NFk0MU93c3lCQnZPcHhPX25KdE5RSWhPME5mNG1PdjViN3lrcjI1NldOVHU1Vk9kVWJsaTZCWVpxLW94VVNDSFIyU0VuUkZjMFdjV2JtMkJGSDB1RFlLcExjcEhrbFBjdTFybG9MQy1oUmxENW1lV2oyYlZ2c2JZcTJWenVQNnU4NjRuV2JIb3Q4V3pvZ3dPSHA4WkIwa01TV0Zv?oc=5",
+    "source": "Bloomberg",
+    "published": "2026-12-16T17:57+00:00",
+    "score": 5,
+    "tags": [
+     "operations"
+    ],
+    "direction": "positive",
+    "primary": false
+   },
+   {
+    "id": "ac6e2cd78c1e5c45",
+    "title": "Apple 36x P/E: Citi Lifts Target to $400, Keeps Buy",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQWnQ4cFYwTWxfYl9uSUx3NjIybWZ3Nmd4WmNkWVJlUFZIX3ZmRjFfQ3FsY2V2eUwtOVg1NnVocVZnZ2hULVRDMk9Nc0JRZTlYYXRqd1c5anp4QjZUWnVVMmNyRWN0d3hyaVg3NFJXaDdOV3haN2pNYW5oY0RWZlc0dGxR?oc=5",
+    "source": "shattered.io",
+    "published": "2026-12-16T17:50+00:00",
+    "score": 8,
+    "tags": [
      "ma"
     ],
     "direction": "neutral",
     "primary": false
    },
    {
-    "id": "7799be686ccbbf62",
-    "title": "Apple stocks in Italy decline, with Golden Delicious and Gala among the varieties in shortest supply",
-    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNb0VzN1BHaEJEdkR2QzB5QndsdnhlTnhBRkg1di1pdzA4enQ5OHdjMGdCQl82elRBLWF5WkJzYXR1SktPeV9yQ2tqN0lzVG5JVnl1LXdMRlpOLWVkLTQ1U3hXUzZRQ1NZV0xOQ2d1Y0pNVF9oMU9vSkdGNWpOYTd0RWU1VF82R1RIckgzQ0hOdElTWjN0WHM5Y0ZpR29mUC15dzlCTnhZSTYzeC1UbXVMYm5aMmNFZHRqakZNbFJ6S3R0T1k2TEppMlpzQQ?oc=5",
-    "source": "EastFruit",
-    "published": "2026-12-16T08:41+00:00",
+    "id": "67867f54a4c8a900",
+    "title": "Apple pays, Micron pops, so who wins? Why Apple (AAPL) stock crashes 1.12% today as Micron (MU) jumps 6% o",
+    "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxOWTVfdWw1M2ROdHJFWjdxYUM0cXZ4bGF3RDlHUXl5Z3BQQ0xsaUdrRGhGT0NzZ0N3T2phRDlOcnBPZWNKeWcxQ0lRRHUyMThzZGhrVjdqX0xoLVdORGtaRHY2bGo5T1dGN0FMcW1VbXdNOXYzWFgzLThIa1RlRC1mYjZwUDlzcnZtR1gwLVpEb3hmUURZVnl2T1V5N1ZvZVdoRHEzeEtBNGxETC1hbng0S0hxLXZuczVSRDZLYTZTZ3NfOU1WYmxfbXljdUg0ZGY2OUNSUV9BUGt0RHhSUzNwS18xTjlBV2doYmJYaVozeGcwdElmWVpVUlZQbnJXOWpHV3hKSkxKUEYzUGVVWmt2ajZ5UEE2N2RkV1kyTUpMRXppV0hYamRMTnJyYjXSAbICQVVfeXFMTjk3eGpXLVFkWEYwVUNXMlVxcGNwb29ZXzQ0aEVJZlB",
+    "source": "The Economic Times",
+    "published": "2026-12-16T16:14+00:00",
     "score": 5,
     "tags": [
      "contract"
     ],
-    "direction": "negative",
+    "direction": "positive",
     "primary": false
    },
    {
-    "id": "c089fa925e7f9d8b",
-    "title": "Apple Christmas Delivery 2026: Order-By Date and Pickup",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0yeDl3SHFHbnpfUHd6NFp2MEZ0WEtidFBsY2hoY3hzc0JuY1l0NENWNVhQN0lNSnpTNFEyV2lBandIZTE4WVl0b01DNUtyZlAtZk16bEJUYU9KRkdxV1JmbE9DdWJ5Q0Rh?oc=5",
-    "source": "Digital Boom",
-    "published": "2026-12-16T05:45+00:00",
-    "score": 5,
-    "tags": [
-     "contract"
-    ],
-    "direction": "neutral",
-    "primary": false
-   },
-   {
-    "id": "22934381afa1a2d2",
-    "title": "Morgan Stanley (MS): AAPL auto-callable notes offer 10% annual coupon, principal at risk",
-    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQRGdSUF85alViYjJiNG41anlwNjJ4Wm4zSUtRd0h2c0xZMTRJcHRId1htbUNVaHZCQi1KXy1hOFJSeUJrdUE4UEo5VDlNc0gySDM2WFFDTVh2SWQ0WF9HVWp5NF9xTzZwME1Eck9SaFJiV2I5bmc5SE5WdGMzM2UwdmpLTE1FZw?oc=5",
-    "source": "Quantisnow",
-    "published": "2026-12-15T17:08+00:00",
-    "score": 5,
-    "tags": [
-     "capital"
-    ],
-    "direction": "neutral",
-    "primary": false
-   },
-   {
-    "id": "e5e42c7f6245ced9",
-    "title": "Tuesday’s Top Analyst Dividend Stock Calls From Wall Street: Apple Hospitality REIT, Digital Realty, DTE Energy, Tyson Foods and More",
-    "link": "https://news.google.com/rss/articles/CBMitwJBVV95cUxPaDVxYW51Qm1USlBWWHQwRV9WZXZiZnhHZWdDNnU5M2pRRXZta1FEZnZCUkVMbE54T29CeG5BaTVTbU5RbWp1SENWWEVJODZHMnBRS0MwMFFicEJjR2s4V2N3OHQwLVItQ25yNjNHTkowcmt2VkN2T0gzbElnZmVES1ZXUjF0QnJMVjJ5YmI4dnBldHI3eFA1bklQWmxuZkhRNVEtOHhyeHM2aUxGWUN5SE9Zd3p2Rl85N1BzekhGMG5lLXhLcHFUd2dfMEx3aGNGc3BlOW5JQlpLb1diVjVGbUNDVkI0VUdKS0RXQ2hlSU9uMXZhTFpLeDRVcmZXblgtZjVSVzJGLWczQ2V4U1MwN2ZwamVkd3ZXY3U4UmR6NzJQLWxnSzBKdUVVZTA0YnY4X3BzVEdYbw?oc=5",
-    "source": "The Globe and Mail",
-    "published": "2026-12-15T14:29+00:00",
-    "score": 5,
-    "tags": [
-     "capital"
-    ],
-    "direction": "neutral",
-    "primary": false
-   },
-   {
-    "id": "87b686587638976f",
-    "title": "Bill Gates’ Microsoft Invested $150 Million In A Near-Broke Apple In 1997 And Sold Its Entire Stake By 2003. Four Years Later, The First iPhone Was Sold. Today Microsoft’s $150 Million Would Be Worth About $340 Billion.",
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNYWRYUXVycEc4NDIxRW9fVDhUN1FJQ0JMTENmWFIybk1VeE9lRFk4R2ZLcGp1ME5vbjZhRjdtX2JpNHpQZDhlVk9oU0ZucllaWVZGMFktLWhBME9ZbnJQTzNCdF9iTENFZ01UNUU1YndyOGltM1A4dWFJc01ZdTFnNDEtU3BuSHVEOG5GZlM4Y2ZIclZWeVpTcGJYX1o4VDQ?oc=5",
+    "id": "d81ac76e1ba54436",
+    "title": "Micron and Apple Expand Memory Partnership With $8.5 Billion in Financial Commitments and Virginia Manufacturing Investment",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTXNfbEZSU1c1UkktSzVJZlZNV0N4UEtURWMwT28tcDhRcTNQZkhuZThZQ0JYQ0trYUNnRUpCaG9EN3QyM3kxZ3hRN1dCVlo3WldMdnVETFU2b19LSnRzc1dDWW9DenUxSjhZa0YyVVE5dV8tNWYyNjRVWTRqdm0yNmI1N3BlVWREUFdINHZSVWdSbFR1TFE0MDhUOVVVbktJ?oc=5",
     "source": "Yahoo Finance",
-    "published": "2026-12-15T09:24+00:00",
+    "published": "2026-12-16T15:45+00:00",
+    "score": 8,
+    "tags": [
+     "contract"
+    ],
+    "direction": "positive",
+    "primary": false
+   },
+   {
+    "id": "babc59fae8f84881",
+    "title": "Why Is Micron (NASDAQ:MU) Stock Rising Today? Shares Surge 6% After $8.5 Billion Apple Chip Deal",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9CQXlEcU91Q1dMbTFYdGo5N3JiUkt5SUFNdU1MQ3Y2UkVleEdvV25lZV9yRE9odUJ6c0tEX0RtMXRsakxBN3Zpa1BfdDFuMGt0LVhTS3pMYWxadzVTUG83aXpZUkF1cVkyek9NZmZQMG12WFNrLTRvYUpyc1k3Sm8?oc=5",
+    "source": "Stocks Down Under",
+    "published": "2026-12-16T15:29+00:00",
+    "score": 8,
+    "tags": [
+     "contract"
+    ],
+    "direction": "positive",
+    "primary": false
+   },
+   {
+    "id": "6dffe2306a6fc4a5",
+    "title": "Micron, Apple Strike $8.5B US-Made Memory Deal, With Production Set For 2028 — MU Stock Surges",
+    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPRk1RS2NDaEhDOXVlOTRUc1cxZEljV2ZEUm5RNjhJNk5lQWNUd2licDk0d0dkWTJMUlp4SEpoUkQ0OW1ybmRFc1VLSW1wcDRoX1FtYUpXSjNCXzh1bWtGellMRllsX0hVd1RKMV8tcjRjUjhlcGVTSDE0MkV5WWhyMmVmX3JwcnZPdHNqamt4Z3JHWWh6WXF0R0dldWVFQkc0OGpaR1FhVVhNQklBczlmdHJOd21sNTBLY1Z5NzBhOXlNdkFhRE9uaVJaV0hZZTE5cnJYSGNZNmltOVNSVVdyeURBOVA?oc=5",
+    "source": "TradingView",
+    "published": "2026-12-16T14:55+00:00",
+    "score": 13,
+    "tags": [
+     "contract",
+     "operations"
+    ],
+    "direction": "positive",
+    "primary": false
+   }
+  ],
+  "AMZN": [
+   {
+    "id": "4325da2d8d2131b4",
+    "title": "AI Stocks Without Dividends? Direxion’s New Amazon, Apple, Microsoft ETFs Target 20% Income",
+    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOZG03bV9VMFdrZWRBMV9VZUxPbzM3X3RuZ0ZfUWdvMXhfNXRMQTVXc0NsZTFVNWhnNHZXWlJneUlXcTRkVlpaeTRRVGszVDdqRzhSYmZWZ1R4YkZQODhRT2FQUnZBdzZ6TlpkMXhLaV9tSGQ5NUVxeGpkblFRVk5YYlBTUmgxRlFVbmR0WllJMDVmQXBJazh1ZFVBdVZGNHRBZ2dGUU5nWUl2NW9YU1ZOY2NtN0lVeHZIYjFBVVNsN2p4S2lNUzZQR09UMnlqcXloZUFROTFZbjRQYVkzaG44?oc=5",
+    "source": "TradingView",
+    "published": "2026-12-16T18:58+00:00",
+    "score": 5,
+    "tags": [
+     "capital"
+    ],
+    "direction": "neutral",
+    "primary": false
+   },
+   {
+    "id": "533848d44fcf13c5",
+    "title": "BMO sets $1,000 autocallable notes tied to Amazon stock",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOd3VQS2M2TEFFOWxDTzRuZUp0cjE3M3Q5WlJHbTh5LU1vMDRvYWt5ellNdEVTbTBEbFpheXJzMzZ4MXJVY0Z2NFVjTkJmT3R2MG52TW1VR1dkVURsOXpGQ1RJNUNUZDYzdlZsY3p4UUxPTkhkOVFQRnVNNktxUmxnX0VJbkV0bnhu?oc=5",
+    "source": "Quantisnow",
+    "published": "2026-12-16T18:54+00:00",
     "score": 8,
     "tags": [
      "capital"
@@ -84,25 +166,11 @@
     "primary": false
    },
    {
-    "id": "57f8ef5f7dc21e57",
-    "title": "Apple indefinitely delays launch of some AI-powered smartwatch features, Bloomberg News reports",
-    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQXQ3M3J1TDNkNkZoeUhJelpSTkt6TVlGTUNUOVF0NWdPYlhSdVNMU2JxVnRDMGMzLTYzZ1F6T3lwcXFnRGl6aEQtYUZIdnVBZkQ0enJ2a0laUVFrX0o2MVg4VWJWS2ZtMGZlZHRaeU16T2QxU1RPQVBfNWZ5bEtQektGQlZnWFNu?oc=5",
+    "id": "1bcb2ad72435432f",
+    "title": "3 AI Optical Connectivity Stocks Investors Are Watching After Amazon’s Laser Chip Deal",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOV2VJOVBaVHJqUWFuaXI2T0plN01fQXBpMUk4MThzZ000eVVwdzdfTmgzaVgzZXcwOFpIZkhjNExOeVJId29sLVhFRDR0MVAtd1Q5TTh4SEJJS0ZEWVZscUp6cVFqUE9VcGdXY1RrQktGLTloRWdJNWdjQV91VW1Mc0NVN2VLbkdYV1lrdzhvZ3BUU1M0QWptdWlxbXo?oc=5",
     "source": "Yahoo Finance",
-    "published": "2026-12-14T21:08+00:00",
-    "score": 11,
-    "tags": [
-     "earnings",
-     "operations"
-    ],
-    "direction": "neutral",
-    "primary": false
-   },
-   {
-    "id": "c2b9f16b6cd48234",
-    "title": "Apple Inks First Offshore Wind Deal, Trailing Microsoft, Alphabet and Amazon",
-    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSUloSFpZN040cEdsVFktRllMSFl0b0NLOHhfZkxIX21KdGxxbmtzNEJVMlo5ZWEyREd4QnRpanM2U01RLXU3MXBaNFJ2V0xNeVNMQzR1UzVGdnFFNTJYUW5qeHEteTlpanNLYVctaFJxU0E2Z1BnaXVvMUNQZkNIb3I4SmpTQ2hTOGFPRWo5bUo?oc=5",
-    "source": "Investor's Business Daily",
-    "published": "2026-12-14T18:46+00:00",
+    "published": "2026-12-16T15:11+00:00",
     "score": 5,
     "tags": [
      "contract"
@@ -111,33 +179,31 @@
     "primary": false
    },
    {
-    "id": "08cd9f40bdea4c37",
-    "title": "Apple Delays Public Release of Siri Recap and Live Rewind for Apple Watch",
-    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBUX2UtM04zVnhBelFCRC1ZVUJGRmRPbGhlRG51bmVUdzJscGg0VnlNSUJNTG1HR0N5X3NWLTlFcnhUdWN3OXpVRC1IQWo2dw?oc=5",
-    "source": "Appleosophy",
-    "published": "2026-12-14T18:39+00:00",
-    "score": 5,
-    "tags": [
-     "operations"
-    ],
-    "direction": "negative",
-    "primary": false
-   },
-   {
-    "id": "0d48d0ae93558a87",
-    "title": "Apple stock outlook: Mixed momentum and resistance cap upside for now",
-    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSVM5b1hwMlNweFlVdmd3Q19wcGRmcHQyU3hTS0VMWXgyaWZOcmpWZDFJQXJYd0F0UGl6ZDVNQkY5VmlvcUdCWTZJRFBNNWVzMF9yd0VDeXh5QVR3VFM3QUV1cUd1M2NwMHFSMTFxa3RqT1RDN3NfQUJWWlVwVlAxZ1pTWDN3RDh6NVdpU0pDVHY?oc=5",
-    "source": "Traders Union",
-    "published": "2026-12-14T17:11+00:00",
+    "id": "c7236cf292c89b61",
+    "title": "(AMZN) Trading Report (AMZN:CA)",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdnpWWENTclg3ak5ncHVzd1B0WXgtOE5mRll1RllKdG9zeXJtYkM3RERlcEIxS2FxakoxSlFkMkN3eng1X2xFYS1YSThsSjdCMXFXQWFwbmF0X2paQm4tU19oNGVabmp4RUZnU05LY3dKLWh1Nm5hRmNoVmRBYzR1YUNqUQ?oc=5",
+    "source": "Stock Traders Daily",
+    "published": "2026-12-16T14:52+00:00",
     "score": 6,
     "tags": [
      "earnings"
     ],
     "direction": "neutral",
     "primary": false
-   }
-  ],
-  "AMZN": [
+   },
+   {
+    "id": "8d002eb8fa195b77",
+    "title": "Jeff Bezos Gave Away $629 Million in Amazon Stock. I’m a CPA: Why Giving Stock Can Beat Cash",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMHkxUjJMaHYxSFNDLVBIcFEtRFkzcFRNMS1GREd0SDhVWlNfcl9aNjlTTGxJdHpJUndsWmh1MXU5N2VBNFZZcVdlQ081YUZxUWhZdlM4d0NMR28tcEIyMGRjcjNHZDVEMEl2RndnNlI5SGpQdm01Rkd1TEZWQi02QnlvX2dhNVRob2lydmN3Y2tXNnJjblJoSHQxcmJWV3hKZFZKWElhbDN2WjU2bENGR05KeHI4eUE?oc=5",
+    "source": "Money Talks News",
+    "published": "2026-12-16T13:15+00:00",
+    "score": 9,
+    "tags": [
+     "earnings"
+    ],
+    "direction": "positive",
+    "primary": false
+   },
    {
     "id": "1cb1000650e33ae9",
     "title": "STM Share Price Rises 5% After Multibillion-Dollar AWS Deal; Also Puts Amazon Stock in Focus",
@@ -191,80 +257,14 @@
     "primary": false
    },
    {
-    "id": "07bbbc81272a73e9",
-    "title": "Cyber Monday PS5 and PS5 Pro deals: Check deals at Amazon, Walmart, Target, and Best Buy",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBaRXFUZTlkalE3VUhzQ2Q0NG82OWRCbVFxeUVUbnpETDltTHB0R3lsSHo0WmxaV3Y2TmNiTUlOVVNtYjB0MzFfbmU3YUpJc0VOcWlpRU9UWXpFSTFZbGlib09Tbk9fQ0JhRjExQld1WHE?oc=5",
-    "source": "Mashable",
-    "published": "2026-12-15T23:00+00:00",
-    "score": 10,
-    "tags": [
-     "ma",
-     "contract"
-    ],
-    "direction": "neutral",
-    "primary": false
-   },
-   {
-    "id": "081b826cbcebbfe0",
-    "title": "Top Research Reports for Amazon, Morgan Stanley & Applied Materials",
-    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbm9sam9BUGxvZkZJcjBYdF9hcXU3eUdmbUlwZHNRVl9icngtOFBYbUlzejZYakl2QU1jQU1VZVRPV2FEWl9jSFdHUXZZU25wcUVXWFN5aTVwVE1MLXdlcVVKN3hOU0FaaWxMYkVJSkVIR0E4UURWMld6MWlSRGdia0wwZEVvVFMzWHBfdHU2cVdzNGxuZnZB?oc=5",
-    "source": "Nasdaq",
-    "published": "2026-12-15T21:40+00:00",
-    "score": 6,
-    "tags": [
-     "earnings"
-    ],
-    "direction": "neutral",
-    "primary": false
-   },
-   {
-    "id": "3e160d8ce41136e4",
-    "title": "Broadcom Is “Taking Some Incremental Share” at Amazon and Google, per an Analyst. Amazon’s Nvidia Order Says Otherwise",
-    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNSmZPM21nbGhid1ZmbXAyR2lJY1Bud2d5dWFuNVdpdVpvVlFtRUhnbExveUNIbEltZnA5czZVQndraGVNZDdwckhYSjlLcWhzbS1JTTY4dEx5V3NpRlFJRTlsMUZqTV9LTDR1a0x0NWpwTjZjU1hzcDcxNDN4TER6YktnWXByZWR1YXRfd0xxbzZrYmkzRlR2U2lMdDRXSDFtUV9TUm1Ea0NJem5NWjQtVEVVTXluUC1LX2MxSExtclB0aVJoSU1tYU5BVWE2TGNOdFF2bzZkWVJGUm9kSEVSUUV4cThmWFU?oc=5",
-    "source": "TIKR.com",
-    "published": "2026-12-15T19:04+00:00",
+    "id": "7b4886e5bdb87034",
+    "title": "Watch Anthropic Rebounds; STMicroelectronics Moves on Amazon Deal | Stock Movers",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMTI4Q3dyNW1sT0t2WGhNNVVWQUhVR1dxY2wyX2dFTHhic3lsaTJrZDZJZ2taUVl3cHJIa3EzdDdEaUNGSEJwUUNqRGF2WmNRLUI1S3NTRnI0dGdwXy1WX3gxWWFXQ05zQW5ZVU5tUlIwSHotcWMzTEdNcDVEcF9Wek42Rlltb0dBNDJFS3JfWTRmb0VXR0dLcjZYQ2toUWYxbU9UQjFaaw?oc=5",
+    "source": "Bloomberg.com",
+    "published": "2026-12-16T00:00+00:00",
     "score": 5,
     "tags": [
      "contract"
-    ],
-    "direction": "neutral",
-    "primary": false
-   },
-   {
-    "id": "00c7f84ec32ab456",
-    "title": "Buy Amazon Stock Now, Or Wait For The Cash?",
-    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPc1lCZW5BT1pTYXF4SndHenBOTGJrNkpERG9PbWx0QW4zSGR0VFk2SmNGTGZmOEI2UXZsUWwwUEFtNDJjbExraURkVHI4SmFST1h0dG9lcW5hbTkzdHdnVFZqRXRmbU85N21ZYTIyOW9JaHJOUm9rRGNKNUhvVEQ3WlFNWE1JY2RmejVpcU5RdnU2X3V6?oc=5",
-    "source": "Yahoo Finance",
-    "published": "2026-12-15T14:34+00:00",
-    "score": 5,
-    "tags": [
-     "ma"
-    ],
-    "direction": "neutral",
-    "primary": false
-   },
-   {
-    "id": "39c4feb02b3d6d46",
-    "title": "Nvidia Extends AI Chip Payment Terms for Amazon and Meta, Financial Times Reports",
-    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTlloN2lVYVZpekVwTWtuRVM4b0lTT3hRZ0xhVWxmWVYxYy1oREhmNzk0elFtdDA1WDB2V0Zpak9sYWRrdkFiUWZ0QXY2UlBJYk5hVEJnZXY1aGl5ZjVfWEY3N1JqX1NLakloRzd6bDFiTlpLNERSeVVYUE1aQkp4RWR3ODJvbk5qeHVGb0J1ZXRpN21RTC1YR1J3?oc=5",
-    "source": "Yahoo Finance",
-    "published": "2026-12-15T10:52+00:00",
-    "score": 6,
-    "tags": [
-     "earnings"
-    ],
-    "direction": "neutral",
-    "primary": false
-   },
-   {
-    "id": "b214f6f3bb378ddc",
-    "title": "Nvidia gives Amazon up to a year to pay for AI chips - report (NVDA:NASDAQ)",
-    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTTVOakdnN2dVcVZSc3ZHRlpUREtPeWpuNjFnVW5fajk5aVN3SlJBSV84RmQwN3N6TG5VT1c4N1NJRG9NbFdtZWhkVWhoVXZaMGpncEpqdmdtZ0RleFUtYXBsblhtWk9nTm9FSEwwVlBBWktPYXl5TWM3UnZCUTVlVmJHRFVFVjdubFZUM1BXTnVlU0ZzbWY5WmcyTXpMdU5s?oc=5",
-    "source": "Seeking Alpha",
-    "published": "2026-12-15T06:15+00:00",
-    "score": 6,
-    "tags": [
-     "earnings"
     ],
     "direction": "neutral",
     "primary": false
@@ -272,12 +272,39 @@
   ],
   "TSLA": [
    {
-    "id": "758f295b66307c7b",
-    "title": "Tesla Stock Forecast Into January: Can TSLA Clear $378.45 on EU Vote?",
-    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNLWdZVGhDdFo3cldoZWNOUzJja3NtRFJfVjN3SGJyQzg0eVRtenVpR1BTM1FTMmpHMFo5dmh3RmlOZ3dENFduZE5UakJYYmdKRmVacS1kZklzeWExNjZnVzgyWFRBbHJpajBPc2RQTHMxd3FJbzZNNktPdTNhbGdMcnFudktUbnFiZHI1enAzaUdodHlEVHJPUDk4anhRekxZcHB5VnZQUWF6UnpJcS12OVJSX1BHREtYdF9XZHBSUE92U0p2RGc?oc=5",
-    "source": "NewsBreak: Local News & Alerts",
-    "published": "2026-12-16T12:30+00:00",
-    "score": 9,
+    "id": "1ba37e892eec0c3e",
+    "title": "Tesla Won Europe’s Vote. A Million Subscribers Could Lift Free Cash By A Third. Buy At $366?",
+    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNdFpSWUhtLU0wd1g2Q2RBMHJJRllvQXpBbzlzRFdiOTB0dmFua05YajFKSWFzR28ySFliaGhnWFRKN1BBVlFvWkxTRGZvcHk1M18zdDJKQmk5NV9PZERvaHQza2NFMHJCLUluc0JyamlTSnBTU2xHQjNaVl9OT29YMHh5MG56b0pqWnp3VFQxMHl6WlRGVEJUMy1SVWgxWkFzQzY3ODFnMi1KUDFpc0FpQzZvR28tY2x6WFRjYzVxaklDZGROV1pNd3JCVTFFVjYxN3g0ZE85cldwdVRINkRGRUdLaw?oc=5",
+    "source": "Trefis",
+    "published": "2026-12-16T16:02+00:00",
+    "score": 13,
+    "tags": [
+     "ma",
+     "contract"
+    ],
+    "direction": "positive",
+    "primary": false
+   },
+   {
+    "id": "5fadcc09e3496587",
+    "title": "Tesla applies for driverless vehicle testing permit in California, Bloomberg News reports",
+    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNOWlvbm1xd0tCZm0zcVhEalg0a1ROSzNuSGt3eVpodV9HSVN5NEI5MzY1dDExTkN5RmpTd25DZXBkSFVIQ2k0VEd2OGN0cWZBVVVtdTJ2SnlfblB3N2JGZVllcFYxX0NQM3RLT3lnR0MyeEo1RU5RZG5IYi1xaTlHUlptMm9heGlEY0dEcFJueHpfcXZyYjctc1V6WUNZM2xEZE4tY0M2WF90VzQxeDQ4dUtPLWNHUHFId0U5Q0FPU25ZUE1wZFpqUTJnU3RVWFlyeHczTjNxbmg?oc=5",
+    "source": "marketscreener.com",
+    "published": "2026-12-16T15:47+00:00",
+    "score": 6,
+    "tags": [
+     "earnings"
+    ],
+    "direction": "neutral",
+    "primary": false
+   },
+   {
+    "id": "f1eddab9db5c3ca8",
+    "title": "Tesla stock range-bound with downside bias as sellers cap recovery: weekly outlook",
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSmp6YmFSMDIzX1owa0t1VVVDbTUxOEI4Q1dHdFZMTjYwWjlkM1BGMXJGQjJXd2o0MW9NcUp4UVljSl9GcnZPU3VpSDJvUE96dFdsM1NycWg1Z3hodkFhdWJfLVJ3UEZfRmVWaHdNOWw2bW1uLXVZUWNTM1B0a2FZTEQ5cXZmYUQxeE5J?oc=5",
+    "source": "Traders Union",
+    "published": "2026-12-16T14:34+00:00",
+    "score": 6,
     "tags": [
      "earnings"
     ],
@@ -287,8 +314,8 @@
    {
     "id": "b2a9a26dcd13878f",
     "title": "Tesla Chair’s TSLA Stake Hits $49M With Zero Shares Sold — Morningstar Sees 30% Upside After EU FSD Win",
-    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbVZPM2sxa2Vna0Q4RGppWVZvUklBX0wyV2lDcmtxNmlNMngtYk04TklZT2lhWVctVUlacVVoZEZVTVFIS2Q0YWlGRlZaQnhXNjB5NGJha1oxOWhBM0ZNWFRoVHRIWGNrZDJmYVFPd1VWQ05OT2NzaXdkQ0ZMN1NkS3lRVWtGc1lUUXZIdGxRS0p1N3ZFRzJ3?oc=5",
-    "source": "Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQTkZVaGpJaTNYZFRHMm44T2JCRVRHLTV5X0VqZDkyQlM1T3JFVC1XMmtiOXUtbzNyODVEQS0tV3Y0ckV0eHBPeThGbUpSamVIaHViVUdmRzVSREJGcW9pQkJyUktjVTVhdGFQbG1uWVRLckRWeGhqRVVfTU8ya19wV3lhY0k2Nk0zTFZSNndLZExlR3hDYkJ1TkNGa2tGcWNrczgzaDF4alM3eGIwZUkyclVrVTEtekJpQTVkYllRUFpLd2JoS1RybkFvWGRhRWRZNDhmcmNDSzcxcWJlU0NUdHRuWEVwano2Sy1hVEhHa21BZw?oc=5",
+    "source": "TradingView",
     "published": "2026-12-16T09:37+00:00",
     "score": 13,
     "tags": [
@@ -309,21 +336,6 @@
      "earnings"
     ],
     "direction": "neutral",
-    "primary": false
-   },
-   {
-    "id": "82e01f85c25b7ac1",
-    "title": "“Fake News”: Musk Attacks Merger Report. And Now Tesla’s Slide Has Shrunk the Gap That Killed the SpaceX Deal",
-    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPbjBrMzdkUmZOQ09WY1pFSDdpR1UyLUJ5dHNIQWlPMWJXZk9qcWVjQXZEWFJrWk1odDdqTG8tXzJtSkFKS1RqMXpWVE1nTUoxX0NRZE5wNzh2bTRjQUZQUW9kOXZVZDN3MEswb0tqZG80VUxtNkQydGlrU283UEFSSnBaV05QdFFkNHR4NVBxYVpON1RWbU5sekhrNE9DanFpdnh6ZkxzVHlRTW5BdVBwbHp6aWxvOHh3a0I3TlZ3V2RJUDBaRTBQSUxn?oc=5",
-    "source": "TIKR.com",
-    "published": "2026-12-16T04:34+00:00",
-    "score": 16,
-    "tags": [
-     "earnings",
-     "ma",
-     "contract"
-    ],
-    "direction": "negative",
     "primary": false
    },
    {
@@ -355,19 +367,6 @@
     "primary": false
    },
    {
-    "id": "757546476afdea05",
-    "title": "Tesla Quietly Removes China From FSD Subscription List as Europe Gives Musk A Major Win",
-    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPNmtqSEFBY2RqX21OaU85ZTVfTlFsemRleU8tclFjR1lCNXhVVDN4SVpSdnJTVVlsN0pVTl90SDAtWkt3Yk11UkJKbFpjSGQ0eElneVJiR3dPd1NjemE4VU1Sci1lUVhsemswenZyRTZjZzVyTmUyZEJXRjh4UjFNMi1HMmxWMVdzclcwTEgtNjVBS3gzTTNXOENyQWg?oc=5",
-    "source": "Yahoo Finance",
-    "published": "2026-12-15T17:53+00:00",
-    "score": 5,
-    "tags": [
-     "contract"
-    ],
-    "direction": "positive",
-    "primary": false
-   },
-   {
     "id": "aafbb73ccb6248a5",
     "title": "Tesla wins EU approval for full self-driving, stock gains",
     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbHIza29JRjEzVHZGUTBQUDdNSWNyNXJQeDRCOTRUb0ZzcEM5Ylc0YUE2VXVWNDZYZnJiWUhQejVfcDdSSGtiLWhmMWR3UkFrS0xsU2tpM1dGSGJqZFFBYkhqUGpRNE0xNGxseHBoUmdUQ1pyb2FIMjBiU29PUFBfYXZqUTNQd3oxLTRZblRGdXVWbkw0TXoxVDIwcVdORGd4NTdjTEZB?oc=5",
@@ -382,6 +381,19 @@
     "primary": false
    },
    {
+    "id": "fa8c916d049930a8",
+    "title": "A Small China Update Sends Tesla Stock 5% Higher After SpaceX Merger Collapse",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9aWW5xWFJHZDBSY3JkTXFRRlhvWmxRS01wRDlJWVN6cXc4RmZxV1R5Tng3TVp0QWNCdnhabFdTai1fcFBNZm8yNFA3VmgwWEF6aElkWEFpcmtuNTUta3lvdGs3X1pGU0ZpUkg3Qw?oc=5",
+    "source": "BeInCrypto",
+    "published": "2026-12-15T05:17+00:00",
+    "score": 5,
+    "tags": [
+     "ma"
+    ],
+    "direction": "neutral",
+    "primary": false
+   },
+   {
     "id": "aa347628d03ea7bf",
     "title": "Dow Jones Futures: S&P 500, Nasdaq, Nvidia Sell Off But Anthropic, SpaceX, Tesla Rally; Oracle Climbs On Earnings",
     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQaHJlamRpcDRaRjczWllmRjJwY0dmYk9MWnFPTG9jZnZROVBqWWNhWUpHSUh5a2RkdTB3YkNXVjR0ZERFZlUyTmpnQlZsZFlkRlREVHE3c1lSX0gwMTNzanlXeWQ0TUFTbXRJcU5sWW4xNzRFbk1vQXhRTHBnSXVSdFRral9ieS1DVWZkcTNzZ25nc3M?oc=5",
@@ -393,22 +405,35 @@
     ],
     "direction": "positive",
     "primary": false
+   }
+  ],
+  "PLTR": [
+   {
+    "id": "1e4b9f89cdb22309",
+    "title": "Data Partnership Expansion Could Be A Big Moment For Palantir (PLTR)",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNjNrQlYxQ0ZSNlE1U0RybEFSZjBJc3EzLVBwR2lUUDZ2R1Nqa3RVVzZlNmlLWl9TUEd2NDVQTXRseUdRaHB5MmVNejV1cFZfbXJETHpsU280MWs2YzZfYXZPLUszUWRYelJPTHFsekRhSDlYdVVPQW04bUMtNUhlSF9KM0sxa0VNaTFlVnJiZjJmZWl5cW1SR3pWeWtuXzJ6MlBj?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2026-12-16T20:10+00:00",
+    "score": 5,
+    "tags": [
+     "contract"
+    ],
+    "direction": "neutral",
+    "primary": false
    },
    {
-    "id": "20e814c96d0f1fb6",
-    "title": "Tesla Stock (TSLA) Rises 3.8% on Reports of FSD in China (Dec 14)",
-    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBPZU9zOWYyX1huMDQ4aHlyaXlNajNwclY1bGtQUkZ5SWd1ckkxV2hpRmRod2RBX09aa0tmQzhOTkRURVBOb2lSdnpfRy1lZjRUSHZVVmkwdHR1M1k1RE9BTldLN3JmVkZKM2h0SXRrOEZzUHF1ZVEwYVZWOVpEaTg?oc=5",
-    "source": "Gotrade",
-    "published": "2026-12-15T03:00+00:00",
+    "id": "243d87f95641d1d2",
+    "title": "Palantir Technologies (PLTR) Rallied on Strong Operating Results",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPN2lfMVJ5T2I1NjZhV1FQajlVSjFsZ2s0MExsOTNRLVVWWmhrUG14S1Z4Z0FOcDNTemM3czhzZXdGdzNYV3p1OE9TUFViTHpIWWRyZmh0a2tDQThwb1h1Qno5dDhEb3pjbnpFV2V3VkthRVFkcmRZdkF0TWczM2lIWHlxaEJGb09vVVBIeTBlQzNyMWQ1SmNIaElfUjFRd3k5SXloSDk1Zk54QQ?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2026-12-16T14:19+00:00",
     "score": 6,
     "tags": [
      "earnings"
     ],
-    "direction": "neutral",
+    "direction": "positive",
     "primary": false
-   }
-  ],
-  "PLTR": [
+   },
    {
     "id": "3103db94a78d4942",
     "title": "Palantir shares climb on Zeta Global $525 million Tealium deal",
@@ -423,32 +448,6 @@
     "primary": false
    },
    {
-    "id": "b983aaaa47fc3ee4",
-    "title": "Palantir Expands Zeta Partnership To Help Businesses Train and Own Their AI Models",
-    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOWEgwWWlsMGI3OXdNajNRbzFiZG9GSmxLZkR3R0tOWFRBVUlKNTNjNTRTdWFLamJkZ0VaVmlyNW9MZVJwVUs4Sm9ZNzd0ZUkyOGJvUDBiS2staUw5X1lUYWRGR3lyektoUHRtUDcyczdhOHdVb1cwYWo0eUJLX3k0NHpPX0Zqbm5WeWtPTnowU3dnT3hHa0VLS05ld2ZhWkw5eUR3MEVBTjNEWkxUMkRfTVRFX0Jid1JXV2dscEdJcVlsNTZGVlVrd3dIdU5xYzhpZ0ZiSWVkamM?oc=5",
-    "source": "TradingView",
-    "published": "2026-12-15T16:04+00:00",
-    "score": 5,
-    "tags": [
-     "contract"
-    ],
-    "direction": "positive",
-    "primary": false
-   },
-   {
-    "id": "0420d7e13c1a3a0f",
-    "title": "Palantir stock price forecast: Can $568M in Maven funding help buyers defend $176?",
-    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRTRyaWhPc293UDlLWHhyOE1oaXBieDkwZW02SmdQV0U2M1VSZndyVUZQd3dFUUFSOTFKYlhMTVJrRDNtZmtDUkxRYTA3Z2txYnFOWkloSFE0Z2tJRjgtc1ZyQ1FqaEZMSk9lbklXUENSSENONy1jTTdPZlZzY2o2SkdXVWx3WjZ3?oc=5",
-    "source": "Traders Union",
-    "published": "2026-12-15T12:25+00:00",
-    "score": 9,
-    "tags": [
-     "earnings"
-    ],
-    "direction": "neutral",
-    "primary": false
-   },
-   {
     "id": "381bb0b17ba83865",
     "title": "The Win-Win Income Trade On Palantir Stock",
     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbUNHWHpPcjZUTngwMGM2dWpGbFpMSmFvQkRjTTFTb3hrM0RxS3RfbVpDSDV1M2M4RUhic3Bqdlp6OGhvQ1FWNDlleVpZVVp0SFRHbGkxWmZ3QUpaVHdiNUtYLUEwQlRqdVFYN2JSdzJqZlFoay1fRDVTbTdpRE95LUQyR3NZb1Qtay00QVdITWhVbDZtdE5uUU1ZM0tId2xHazhTcHZB?oc=5",
@@ -460,61 +459,64 @@
     ],
     "direction": "positive",
     "primary": false
-   },
+   }
+  ],
+  "MSFT": [
    {
-    "id": "bae5f0e0e3ccb14d",
-    "title": "Palantir Technologies (PLTR) Wins Pentagon Drone Fleet AI Prize Challenge",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOazdDaHp6QkZWem9mLWZURVdUbUZaYXdQeWQ1cVBXM2x0OFh2UHZSTTlDR3JlZldKOVJyb1d0ajIzcUk5SkdzTy1UXzJac3Fic3U1WW9ONlRzamFBS1FVeFFOSnJ3dHQyaXZyWFdiN1hhUnNIOHVMT2ROdE5wMmhEcklUM2lfdEx5VXFqY3FCRXVfajVWa2hVTWhzX2c2cktZY0ZLd08zYw?oc=5",
-    "source": "Yahoo Finance",
-    "published": "2026-12-15T03:12+00:00",
+    "id": "ba6f4b02bfa74037",
+    "title": "Microsoft (MSFT): New Buy Recommendation for This Technology Giant",
+    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPQUFtVTROXzhHQTljUGx5Z1FXZTRuOHJSR0VfODJyWm1TdkhvXzRrMWxZUHFlMXN5SXdEU09QWk4xbE92V285WlFSLXJmUmplZ3pMUzVaVDUzNGJEajBoWFFLUmZoWEtTWU1LRlo5dDVlR1htX01fVUlReExtbnhmMFdOT1pJMjh0eHBfRnFjZnZnQ1hjNk1FRVRWbnNuMWhlTXBTUmp0dXY4TV85MWN3TGcxbl8teDZpcEl1NTc2RXB6ZDRLRHFpV0FwbnRUajhDTmF0MnZmM0NSTW9pU2lVQS1BVkw?oc=5",
+    "source": "The Globe and Mail",
+    "published": "2026-12-16T22:02+00:00",
     "score": 5,
     "tags": [
-     "contract"
+     "ma"
+    ],
+    "direction": "neutral",
+    "primary": false
+   },
+   {
+    "id": "974d3507fe2c1fcb",
+    "title": "Bank Of Montreal (BMO): Notes tied to Microsoft pay 3.75% quarterly if conditions met",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZnBxcW9JUXlkOUgzMnQyLVdlVE5rVXJtYWNOa19fc0d3RnVMRjNYZFRSaFpPcGtJcHcwM2RTbkg5VTlXeGxJQ21mQ1FnLTMwdmgzdjI4RVVFN0pUWU5BazZzT1dXQzN6SHN1MGZlZkNoUldqY3FKT0tVTUdkUXV5WUNZdw?oc=5",
+    "source": "Quantisnow",
+    "published": "2026-12-16T18:54+00:00",
+    "score": 11,
+    "tags": [
+     "earnings",
+     "capital"
+    ],
+    "direction": "negative",
+    "primary": false
+   },
+   {
+    "id": "784222abebb5b147",
+    "title": "Chevron wins approval from Texas regulator for Microsoft data center power plant (CVX:NYSE)",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPb21JOVVRSWJWWUxnYWd5T1o1T0FmS3N5TTZYZTFJcTRuMmxsQWJMSk5aZzVQbVF0dXVwaW1nZlEyTi1lbFE5VnlHSG5aZXdqZVNiM3lEdm5mX25jRG1Rc3h6Rkk4ZmhsSnJLUUdUMWtSU2JyNklRV2JWdDhYaUhqZDRrS25HNGQyZ2dJRGZULVpWQUF3N2VJU2dfYXpablNrVmlRNFdZRGpxSmN5TE5xRGlWWHNrVl9CRmc?oc=5",
+    "source": "Seeking Alpha",
+    "published": "2026-12-16T18:10+00:00",
+    "score": 19,
+    "tags": [
+     "legal",
+     "contract",
+     "operations"
     ],
     "direction": "positive",
     "primary": false
    },
    {
-    "id": "e1c2aa5a2a314985",
-    "title": "Palantir Q2 2026: Revenue $1.935B (+93%), U.S. Commercial Surge 149%, Rule of 40 Reaches 155%, Stock Extends Breakout",
-    "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPWTc5YmZsSUtnQkZLNTYwNVFJSkh2R0tRMTRCanpxSXVaenQ2V1o4MTNRaXNtZkh3ZU9tMDA0STdzaEdXeHNHeThCZjNBckFrQzZ1R0RsWTJJd3l2Y05PYWRMUWZkU3FrdEdRLUc2Qi11Q19HeG5yeFl3bkJhZDB5TWRLbktZZFZxd2wya2s5Z1VOQWFrbjRpUWpRbHltVFlVODdYTGM1YnY5V0xHdHpISW16LUdNVnQxM2ZYRkd0TWUzaGtJMVFOX2gyMDlWaUZXdVdQSURubFpkY3RvYkhxcXd3UDh6VldRT2hZVHFpdTQ0a3lUdGVCV2t6UXI?oc=5",
-    "source": "TradingKey",
-    "published": "2026-12-15T01:09+00:00",
+    "id": "8b04765016f80bf8",
+    "title": "Microsoft shares weekly forecast: Key support near $421 in focus as sellers test lows",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQandTNXpqYk9GOFBUQmQ1dEc1ZFowZjBPUE85Ukg1UGVCNlNnWVBRVEFqYWxSNjhRb1ZubWtlNU5PTjZLU05PYnZrS3Rmbk9MRDJaM1doX0lET2NlX2NMbEwzQ3JCLW1waXdTeTBXeHNqdzdzcC11MndVMlQ4NmJCVWlVUHQ5YmpyLVl3YjJHaWU?oc=5",
+    "source": "Traders Union",
+    "published": "2026-12-16T14:18+00:00",
     "score": 9,
     "tags": [
      "earnings"
     ],
-    "direction": "positive",
-    "primary": false
-   },
-   {
-    "id": "9bbfe8e5e3a9f9f8",
-    "title": "Palantir: The Thinking Machines Lab Deal Just Unlocked A Major Catalyst (NASDAQ:PLTR)",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNc2dROXliaXhqS2V0ekQtYkFVN05QQ2NZV0VXSl9oemJTelpnX24yXzlQMEF0N0hEc1BLcXh2SnM4ODRnQWpLOHZJNzdCUXlBaHFobkFVWTZZV08zZ0hrR2lDR00tUTlNZlhWSWc0bldTNnhjMlRURDZtRFJmVFZUWWcyTUZXN1JyUmFYZHlVMHRzVnc0SEx0NEliakdDTmtBRzhVWGpUakJRSEE4aC1SVw?oc=5",
-    "source": "Seeking Alpha",
-    "published": "2026-12-14T21:51+00:00",
-    "score": 5,
-    "tags": [
-     "contract"
-    ],
     "direction": "neutral",
     "primary": false
    },
-   {
-    "id": "b2c1ae1e38061d59",
-    "title": "Palantir (NASDAQ: PLTR) Sits On $10 Billion Cash Pile Yet Shareholders Shouldn't Expect Dividend Payouts Soon",
-    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNbHBkZzUwVC1xTzN0NHk2ZlFSV0NvTGZobUM2OEY0RkJSQWFuX1hvUF9aSWt1Mkwwa2xmei0ycnZFSGZIajhRb1Voanl2WUZSbVQtOEJSS3FybHNIbVVQWXVjVmtMOVdybVlzYjN5NGp1c3kxVHg4bjdDQ0lleGRqaUQ2S1lmWFM4VjlLMEVSUXlDaFBZMlFsVU95b3kxSkxOSlZKeTVmcWRZS19OVFdtazIzbG53RmlPc3VlMXZIUXhQOEhiRkR3NnRPQ05RclVxVnc0NW1Sd3g2NnVhTVBmTkl6ck5SRFpo?oc=5",
-    "source": "Foreign Policy Journal",
-    "published": "2026-12-14T17:45+00:00",
-    "score": 8,
-    "tags": [
-     "capital"
-    ],
-    "direction": "neutral",
-    "primary": false
-   }
-  ],
-  "MSFT": [
    {
     "id": "cfa6566a92aa0213",
     "title": "Dan Niles: OpenAI “Missing Their Revenue Targets by 20%” Is the Real AI Story. Bad News for Microsoft",
@@ -592,75 +594,9 @@
     ],
     "direction": "neutral",
     "primary": false
-   },
-   {
-    "id": "c551e55a491ff307",
-    "title": "Microsoft (NASDAQ:MSFT) Dividend Quality Beats Headline Yield for Dividend Investors",
-    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOVFozTDRDa3BJR2dYZUFXX1RmQ21BNHEtZEEzcDBycnNMd1pncG1mUE1YcXdtNlV5RnpvWjVTLXlYRjZLbDlQZFFmSldGeXV1Z2lmeEtBVGltbzdrSURkVS0tc25jdzdHbE0ybnJLTktGUkhFNVZuWDRFdkdsT3RyTVN0cHR1RUI0S3piVzhZTFNkalR4S2p5WUV2UlpXd1N6MDloNWFLMjd1WnlUQ2RGR3ZaZW1BbmstSmU2Q3BlNHh1NlZieWtHYXRrcENoZw?oc=5",
-    "source": "ChartMill",
-    "published": "2026-12-15T10:20+00:00",
-    "score": 11,
-    "tags": [
-     "earnings",
-     "capital"
-    ],
-    "direction": "positive",
-    "primary": false
-   },
-   {
-    "id": "87b686587638976f",
-    "title": "Bill Gates’ Microsoft Invested $150 Million In A Near-Broke Apple In 1997 And Sold Its Entire Stake By 2003. Four Years Later, The First iPhone Was Sold. Today Microsoft’s $150 Million Would Be Worth About $340 Billion.",
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNYWRYUXVycEc4NDIxRW9fVDhUN1FJQ0JMTENmWFIybk1VeE9lRFk4R2ZLcGp1ME5vbjZhRjdtX2JpNHpQZDhlVk9oU0ZucllaWVZGMFktLWhBME9ZbnJQTzNCdF9iTENFZ01UNUU1YndyOGltM1A4dWFJc01ZdTFnNDEtU3BuSHVEOG5GZlM4Y2ZIclZWeVpTcGJYX1o4VDQ?oc=5",
-    "source": "Yahoo Finance",
-    "published": "2026-12-15T09:24+00:00",
-    "score": 8,
-    "tags": [
-     "capital"
-    ],
-    "direction": "neutral",
-    "primary": false
-   },
-   {
-    "id": "63c2632fac41d599",
-    "title": "Microsoft (MSFT): New insider John Brochan Collison claimed no ownership of stock in the company (SEC Form 3)",
-    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTHAxNmNZZ2hrTGRhakVKdDVhVWNJd0lxSEpxbTN0RElIdlJOeFNuUC1iZVo0YVE4VXZjU3M2MGo1R0tHTFV6RW5peUpPdGozc1hhNHNsaTVIQkVxXy1WR2wtcFdfMm1BQnVJYXFCbjN3Z0dXSHR1ZjFSVG1sYVozT3A3N1ByNVlDdXZXY1hoYW9adzh6LTMxNU1RaUdwY010SE5CWkdROUVxUQ?oc=5",
-    "source": "Quantisnow",
-    "published": "2026-12-15T08:00+00:00",
-    "score": 6,
-    "tags": [
-     "filing"
-    ],
-    "direction": "neutral",
-    "primary": false
-   },
-   {
-    "id": "85e12b21bee16022",
-    "title": "Microsoft Stock (MSFT) Falls 2.7% After Azure Outages (Dec 14)",
-    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNSUE5QjFKOThSWnhnRnByX1pxdllXOFExaG15eE14QVdoQzdqTnNWYUNIWU5aT1gtcXNldTFTa2JLOW9fMGg2c2wzYWVlbVlJcDhPQVNoM3B5UjJIYVhrT3Zua3pzN1lVVWUtd084N0VGTVVEMUQwelVqRlVQWGRsTVZ3V0Q?oc=5",
-    "source": "Gotrade",
-    "published": "2026-12-15T03:00+00:00",
-    "score": 5,
-    "tags": [
-     "operations"
-    ],
-    "direction": "negative",
-    "primary": false
    }
   ],
   "GOOGL": [
-   {
-    "id": "0c6f877f8838bb87",
-    "title": "Form 4 Alphabet Inc Class C For: 16 December By Investing.com",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcDBSWC00R2k4N00xbFRqZEtpcDdIRkw0RUJGTFBjX2w2dEdFaWRzY19WX1hTdDFKNjAwV2V6R0VIdk9qTU8xUnV2NFF3UnV1TnZfYVJhRW13TnlWQ2UzaUp5ZktYQWY3VUxWTEdIV3lnQ1RIMU1wdFhWM3oxWXh1TXhUNnRVU01lQmRfTDNhOXJUeDl2UmZfVXo2NFlzWEkyaWJYRDg3OA?oc=5",
-    "source": "Investing.com UK",
-    "published": "2026-12-16T10:32+00:00",
-    "score": 6,
-    "tags": [
-     "filing"
-    ],
-    "direction": "neutral",
-    "primary": false
-   },
    {
     "id": "e904ee06aaa56f86",
     "title": "What Is Alphabet (GOOGL) Signaling With Its New AI Infrastructure Partnerships?",
@@ -675,82 +611,17 @@
     "primary": false
    },
    {
-    "id": "1ff57882da3a22c6",
-    "title": "Alphabet Has 53 Buy Ratings and No Sells. So Why Is the Stock Down 15% This Year?",
-    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRm1EV2tITkFNTTJoVVZybUFMMEhVRjRLajh2YmtXZ1hkcHZTc1ItcUJQWG5aM2V2VFZrcXVpMWZBWHhiMDRBaFJnT1E0OUU0V0tlSF9rLUxJSERPT21yMkU1ZmRLQXlGeldsYlV2SUpLQnllS19PcE9OejF4ZWhuV1hjeklaanZvTV9ZT3VrLV9sWjQwX0E?oc=5",
-    "source": "Yahoo Finance",
-    "published": "2026-12-15T17:47+00:00",
-    "score": 5,
+    "id": "d55f93d64bc96397",
+    "title": "Alphabet Stock Price Forecast — GOOGL ($268.78) $288 Upside Target on 103% Cloud Growth and TPU Deals",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNEJCMDYyWHc2WXNEa1YzdmV6Vk41b1BrNFpsQTVrdHA0TjdoM29vcV9yUUtwdVlZTnZfckM3UFRpOUFXeGljRWJhS1o4RHVKZjZINDNNWmFlald0TDdSbWlmMXFEaGNWR0Ztbm8xVWxfRlFIVmRIWk84VE5zcUtYVWhnSF84M3NpT3R3eFcxQmo3a1Jsd2MwZDVESWhVejhzQVJHSzBKQXJhbUNBRHZ5UnF2UQ?oc=5",
+    "source": "TradingNEWS",
+    "published": "2026-12-15T17:59+00:00",
+    "score": 14,
     "tags": [
-     "ma"
-    ],
-    "direction": "neutral",
-    "primary": false
-   },
-   {
-    "id": "efb32575d35412a0",
-    "title": "Alphabet Stocks Edge Higher After New York Times Expands Google AI Licensing Deal",
-    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOQUZINmgzOUh3U1lYcXRUb09IMzZmTFB1N0JuN0tqUDhHbjdFMW1qZE5NS043VDh5dGl5U3J3NWhSbUM5TGd1c1FqMXlkOTAta3dLREFuY3JyN0hyZzRQWTIwZkVoUC1xclhfSmhwV3BYc2hOSE1jU0FsZDVFaHdOeG5GUnZUSkFrVjRVa3Q3SVRvRnQwNE1BLWVVWVVmWTdYbkxHUkRoRlJkUERRQk0wQWhZa0RJTXVtZGVTUENOS3VGM3RlVUxpb2VTTEc1a0lZb1NNa3JKNF8?oc=5",
-    "source": "TradingView",
-    "published": "2026-12-15T17:07+00:00",
-    "score": 5,
-    "tags": [
+     "earnings",
      "contract"
     ],
     "direction": "positive",
-    "primary": false
-   },
-   {
-    "id": "d01cf1de447d69de",
-    "title": "Amazon, Alphabet, and Meta spend $163.6B on AI capex as depreciation outpaces revenue",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQci1tdXZKdnFLTzlyMmQyVGdWSVFwZ1RPTzdLVDhiSFRXTzNrWTl6LXhGM3ZNWVZyUkdwc0ItckFCTE53ZFZYX1J6c210WElqTGNTdkpwQjhFcFhqRWtTbGVibkRfRHJEZ19BamJOLUNFWWF6VU4yUk5ZOWFMaXJMbTJ5VWpNMzVfMGRlWThQUmFYbkhqR1VQNWxtRG5qSE03QklsZDU2R3BwNE0?oc=5",
-    "source": "PrimeXBT",
-    "published": "2026-12-15T16:02+00:00",
-    "score": 9,
-    "tags": [
-     "earnings"
-    ],
-    "direction": "neutral",
-    "primary": false
-   },
-   {
-    "id": "657903e38a61525f",
-    "title": "Alphabet Inc. : JP Morgan reaffirms its Buy rating",
-    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYURWNWxZbFdQbG9TQVpnbHRVWGdZSkJ3OUJyWE5ocmxrY0NGc0RJZzc2Y0Niamt5SW9ZUTNuUHZ3QkpjUkJkaDNRXzk5c3RYWjlwbkF4QWhvR2RGYnlHU2xVa1ZxMERQbndpbUY3dEc1czU5QTVWSG9xQXNEQTc0b1J4WVdCdmVqV2FFcE5oU2t5cXBuMDhxVlBUeFZnN0I1OUE?oc=5",
-    "source": "marketscreener.com",
-    "published": "2026-12-15T07:17+00:00",
-    "score": 5,
-    "tags": [
-     "ma"
-    ],
-    "direction": "neutral",
-    "primary": false
-   },
-   {
-    "id": "a90aed65131a2815",
-    "title": "Billionaires Laura and John Arnold’s Foundation Reported a $345 Million 13F Portfolio, Up 4.5%, With Just 5 Positions and Alphabet as Its Biggest Stock",
-    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPV3RCMVBnQ0ZyeVNnV1NndmVHVmRBWGZnb2VxeDFEZGxJVlpGQTdFem5TSEI1T2c2Vm01NEswMFdUZFRVWnFvbktVNlpQbUczYkV2T3ppV3dObmJ4MkxTaEFJZnMzMkFUMlFZMEp1QmZ2UGJybmtJWC11S3ZmQXM0OVI4ZXJ6eEdib1V1TUlBTjQ2dTVLU2dITzdGSVRBa1B1eXI0NVBCbVp1UQ?oc=5",
-    "source": "Yahoo Finance",
-    "published": "2026-12-14T21:56+00:00",
-    "score": 15,
-    "tags": [
-     "earnings",
-     "filing"
-    ],
-    "direction": "neutral",
-    "primary": false
-   },
-   {
-    "id": "33cd9958eeec9739",
-    "title": "Alphabet After 33% Sell-Off: Why I'm Upgrading To Buy Again (GOOGL)",
-    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeVB5R3kyZUJGRENBMnF0MkpaaWxmRjRKbGQwTzhTZUJvNGZEU2NlR0NxNHhXUm9KUldQV09qVDB5akZMenQwa1JTU2FBSGlCWWRiZU9RNWNGUFJGdlctZlp4RDZhY0R4NmRodjdScl9VMlhHZUlGV2lmeExZUmVpZnU5VzQ3d2FncmIwdEkxUGppYWpkSnJRNkEzNmVvWW5xbnF4b3VfVlI?oc=5",
-    "source": "Seeking Alpha",
-    "published": "2026-12-14T14:41+00:00",
-    "score": 5,
-    "tags": [
-     "ma"
-    ],
-    "direction": "neutral",
     "primary": false
    }
   ],
@@ -769,46 +640,6 @@
     "primary": false
    },
    {
-    "id": "fdf55e12870536e3",
-    "title": "HOOD Stock Slides Toward 52-Week Low Despite Fresh Buy Rating — Insider Doubles Down With Fresh $15M Purchase",
-    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVGhYSFNJbUJzQmFIZ0ctZkw5UlRBRUFULTJUNXhwaHlDRTZkem9RUUpZSE5QRU9sbFhNQzZsXzMza080bnJZSTgyZFk5TnRVWksza2dqTkhJNzdVa1Bvdm10ZUhTVkZiRGxjUGNpczR6dk9Zd0pQVjNWYzBMcnpBTVhMMHZlbnhGMW5DNHhqRE9SYkV5RURr?oc=5",
-    "source": "Yahoo Finance",
-    "published": "2026-12-16T08:46+00:00",
-    "score": 8,
-    "tags": [
-     "ma"
-    ],
-    "direction": "negative",
-    "primary": false
-   },
-   {
-    "id": "4c0936854d1b44f7",
-    "title": "Robinhood Director Bhatt Reports Transfers to Gift Trusts",
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTUNQTUFIdjVQbm5ULV9qaWFvbE9QMGRoVTVXUFZ2bm00c3JKc3lxU1ZOYzVubzhGSUhxWUlNN0JxMDhqREtRMmgyLUE0X1JnV3RUaDdXeks3SU1SZUN0R3BYOFVpVmZUMjhkMU1GaFM4Tk1rRTNyd0FDVEgxYmJhbDBBejZsZHd0UWpnajg3NENDdXJYYmo0S2c1anRadkFxUmphYUFzbTZEQ0pucWdnT2hSQ295QQ?oc=5",
-    "source": "StockTitan",
-    "published": "2026-12-15T22:00+00:00",
-    "score": 6,
-    "tags": [
-     "earnings"
-    ],
-    "direction": "neutral",
-    "primary": false
-   },
-   {
-    "id": "3608875692f235b7",
-    "title": "Robinhood Director Meyer Reports Fund Buy of 222,000 Shares",
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZ21zVEc4UWxFdy1FUU5wdFV1dzV6X19pcVZvWUw4Q3hBcVNXd204ZVRCanFCS0dBbkg4NGo1c2Fpek5PTi1rNG5idzhaMGNweU9BLVNzbVRyd0xkd3JTcUhLUmZEblhhUm1VeUM0QWFLWUw2eDF6VlZCaFhQWEdHZGZLa1pwUWZEM0FlLUV3T0MwNmJIckZOaGRaWFJ1dVJBcVREckhMZXRVMnEtTktzUWRuVEtOQQ?oc=5",
-    "source": "StockTitan",
-    "published": "2026-12-15T21:24+00:00",
-    "score": 11,
-    "tags": [
-     "earnings",
-     "ma"
-    ],
-    "direction": "neutral",
-    "primary": false
-   },
-   {
     "id": "7be7e734016b20b3",
     "title": "Robinhood Stocks Fall 3.99% as Crypto Slide Outweighs New Buy Rating From Jones",
     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNR0FFUG1ONXd0eVY3QmJpa01ZNG9vcmJSRE5VNzd2ZWNtbWdTRGVwdWxxdE80ZmtFQkdPYURfQjhHMzdhUklhZ1E4amJxUkcxMGluRGFlZVdXTi1zYWtsVkU2SlBfaGhJYWxkcnZYcFdzaWx4cTd5dVFwdkQ1bWJ2WVdaMmtQT2FnSzJESHhmMThUNzAwakg2LVlVaDVsdjBMNldFNF82bVNRMmJ2a25NTmJhWkN6X3hDTGV0MVh2OFhwanZRYzU1Y19iOXcyanMzYXg0UA?oc=5",
@@ -820,163 +651,80 @@
     ],
     "direction": "negative",
     "primary": false
-   },
-   {
-    "id": "52fe8737aa29fd14",
-    "title": "HOOD's Equity Volumes Jump 73% in November: Will Q4 Revenues Gain?",
-    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQMmt6ZFJWeVBBVFpJOUlSNENuVmo2NTVMdFNWbGhzM0c4bURyc0ZocU5YY29JQkMzSTRXS3dmTmJHbWdKOFdNVjA0SktNY3NXNmRNb25laEpPbldxV2o2dnlFcFRvbU1FUFRVVWxUTTFwN2xGdmhsM1plN2l2VFNaNlFzRjMyZWZBMlZ3VHpiYWltTUZROGo2YXRYUXVJTXdMbmpSdHR2clVKaTJEenZYVjM5VC0ySjRKa1ZuN3lva3luOHhCUzFrc3BsVXF3bm5Ua3lfQXo5bmdWaU0tbV9xdg?oc=5",
-    "source": "The Globe and Mail",
-    "published": "2026-12-14T16:06+00:00",
-    "score": 6,
-    "tags": [
-     "earnings"
-    ],
-    "direction": "positive",
-    "primary": false
    }
   ],
   "NVDA": [
    {
-    "id": "cd2dc3cc6e9bdd2a",
-    "title": "Cut Off From Nvidia, China’s A.I. Companies Fear Becoming ‘Cannon Fodder’",
-    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE94OHdPU0lqMWotTHhvMTd4cDJBRmRvREhvUUIwNEFOLXUxSFhhSVhLb0k1d3JVTXk3V2I5Y250WUdkbzR6MEFCLVRLZEVvbFpLc0o3UG9PQ1JVaFYtOVZCWTVpY1BOYWZfWDFBek9vMkNhR1dGNVBzdk5n?oc=5",
-    "source": "The New York Times",
-    "published": "2026-12-16T12:57+00:00",
+    "id": "31ca4344407037b9",
+    "title": "Nvidia eyes $17 billion Anthropic chip deal, but the stock is still below key levels",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUWY4WkpSbm4wRFM5YTdvOG5WUjVTRkx4UFRSTkJKSXNMdG43bmNDblcyaWQxemFKdDlCY2dkd3RFd1dnU3owV1dqVXlLNUZKaGhuTWdGQjBVanZqZ2Q0VTdMN3NEQk1FSUpBS2Zqdk1zNlV0ZW43ODl5NHNCRk5YQjFyTlRCWFJlZjJNTG4zRlcxbnowTkYtb3F2Ynhkd2RidTA5RnFIcW9wT0JvekFFS01yS2pndTQ?oc=5",
+    "source": "investingLive",
+    "published": "2026-12-16T19:27+00:00",
+    "score": 8,
+    "tags": [
+     "contract"
+    ],
+    "direction": "neutral",
+    "primary": false
+   },
+   {
+    "id": "aa44540264bbef62",
+    "title": "Nvidia Stock Has Now Fallen Lower Than Its Lowest Point When Jensen Huang Was Ousted",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPeUZRSWpUUVMzYXppYVN0Y2VMNW1pYlpYMmRVbkRocGpTVjNVcFphWm8wRXFwM1c5NGhMYmVrSW5UVnM4MW1ra1FQVHlIQVo1b3I0RVNrTXVZbnNEUzBRanp1U1Jwa1NRaVhGcFpDRE9JWUtrWDZZYUg0QWNNbU5FZG9xR1hMNlU?oc=5",
+    "source": "Futurism",
+    "published": "2026-12-16T17:48+00:00",
     "score": 5,
     "tags": [
-     "operations"
+     "leadership"
     ],
     "direction": "negative",
     "primary": false
    },
    {
-    "id": "507cbc922abe8a53",
-    "title": "Nvidia CEO Jensen Huang admitted to additional affairs during House Intelligence hearing: Report",
-    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPMmJMMDdmNFlLc093TjA4WUtDczNMZEQtVDJna1pjc3R6d3dIald0QkJFRGVFZXI2RnRlTTBPTllyc0Z6bS1NeVg0T0NVems3VkVJeHM2S2oxdFJLRmtCQ1hwMmNMcGVYdnlIYWFNYTJ4Ry1TaXl2OUlYMnFsOHJ1d2dIVVdqU2FRZmhqMU1vR3hXZERoZ3ZLbkhtQ0VIS3lzN2JjdUtLVTJIa2cyMXlOV2MzekdzWWlUdmhlMWp3QnlOZUozck5yNG9BdUhBcExnenRkOFREbUE2SGZYME8xclV0bDZjRjVydlFF?oc=5",
+    "id": "01eabff7447bb429",
+    "title": "Anthropic in talks to buy $17 billion in Nvidia chips",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZjJlRTVOclVzUnZESXpPbDhodk5kUEFEcDJRWHFCUmRKODBVdmhKN055T25jU3M5NXdfNE5MalJveDNGeHJlRXVEWURnMC05cS1Od3dmeWFuN1FsS3JVZk1TUTVrMU1mei11MnB4S0lFc2JUSFh4ZERWXzZNcWl3S0ZKb2RhU2NVMjgtaWhfREV5VEdJQVlBOWVOcVA0NlIxYzdBZEpUd1VsZ19ybXhOSF9nZlJQZTQ?oc=5",
     "source": "Yahoo Finance",
-    "published": "2026-12-16T12:50+00:00",
-    "score": 6,
-    "tags": [
-     "earnings"
-    ],
-    "direction": "neutral",
-    "primary": false
-   },
-   {
-    "id": "fc0b9edb5ccc9e02",
-    "title": "Chip Stocks Rebound in Premarket as Trump Backs Nvidia's Huang and Micron Earnings Loom",
-    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9XUG11LVRYdDJBbEpOTkpyRUxjVTJtcF81YkE0cENibWlrcXBHc29OVWNFY2kyRWtBZnFVWmhjRTRUZ3BER2JOTlFha0NwYTFqLVNGanU3QVNUbmUycFEzSmZJY2diTTVwTEJrblBJTkJWbDFQN3c?oc=5",
-    "source": "BigGo Finance",
-    "published": "2026-12-16T12:35+00:00",
-    "score": 6,
-    "tags": [
-     "earnings"
-    ],
-    "direction": "neutral",
-    "primary": false
-   },
-   {
-    "id": "cc6a934191f43ba5",
-    "title": "EU General Court Rules in Nvidia’s Favour Over Antitrust Review of Run:ai Acquisition",
-    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNazM4TU56MXdUZWxPMmMyZGxzYnIyZXI1TFpnMGdNcDNMRTNWNVo0N2VXc0NRbDlDLTdlZzRlaFJGbm1ESm45RG5OXzhEZkk5RHpidmt3NDZWbk1Oc1FzVmVWSktpTlpQbW42SUFIa3E0T1ZRektjOUdkUlNOREJvbGlPS2NUQlg2c2RpeVdRTzltMXloRzBKNQ?oc=5",
-    "source": "Yahoo Finance",
-    "published": "2026-12-16T11:03+00:00",
-    "score": 14,
-    "tags": [
-     "legal",
-     "ma",
-     "policy"
-    ],
-    "direction": "neutral",
-    "primary": false
-   },
-   {
-    "id": "904cf8884aaea1b5",
-    "title": "NVDA, AVGO, MU, AMD Jump Overnight: China Reportedly Says Trump Is Open To More Chip Exports — Nvidia Misses BofA’s Top 5 For 2027",
-    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTnNkVGpmZUhmNEpBNFluZC1DdUx3MjRHR3doYjdDX1g1dEc5NDR5R3l3alpPek5VbWJBNUZvN3M1MzlsOHd3QWtreVJ5UHBBN0ZNa2k2a1NLV3haWHdtMVBETmtqSFFDQlFOaHEwRFRzOUNHY0d1ZEpsZTI4LWZmVEhZNFJOdDhuaUw0Nl9Ydw?oc=5",
-    "source": "Yahoo Finance",
-    "published": "2026-12-16T07:44+00:00",
-    "score": 6,
-    "tags": [
-     "earnings"
-    ],
-    "direction": "neutral",
-    "primary": false
-   },
-   {
-    "id": "3c2343fdec34ee82",
-    "title": "Should I Buy Nvidia Stock Now?",
-    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1qTW9qNTV5TDhkSUtNbUpYMVduMm9DeUNkRW01UGxWOVhRUDZsbGxpLWQ3RXUzdUZnb2c1TWhxOGdtOWJiRm5PQ2FoQTlmeXRmc2d2WDRsSElNNm0za3Ezd2FQLVdVUTM4RW9KTTdVeGZ0czNRaUZSTdIBfkFVX3lxTE5YU183ZjVIbWt3Skd1bEZpN09IN281RjJaaHJjQVVTRDhqME12bXBDc0trUEJDbjBQR2JxWkM1VVIzeGkzVGxDNGl1azhYVEhPcTBLRWc0WExySlFwaUVyQWFtc2NQYjFiVVRnMHBIQkhoZW4ycHU3Mzd2bjRPUQ?oc=5",
-    "source": "Coinpedia",
-    "published": "2026-12-16T06:39+00:00",
-    "score": 5,
-    "tags": [
-     "ma"
-    ],
-    "direction": "neutral",
-    "primary": false
-   },
-   {
-    "id": "e9e2f806ee84d27b",
-    "title": "EXCLUSIVE: Nvidia halts China shipments of several AI chips that meet US export rules, sources say",
-    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNmRoMWVWS1JkVGpidHRvV2FVclBnbktER1FTdUJkMXZGNlI0bDdFWExqRkZoSmUxR3RkNEJwaTEzUkNKenZzbEk4eTA1LTNFbUZSYTlLcHZkS2ZoLWhDbG1WSzE2QnVEeXNTb1ltXzdhOEZxRUNJRENkMTZnbGJiZ01icjZlR0dDdmhXeTgwRDUzWmwxc1I0ZjJsTmtZMVhHTm1WWDEzUkRSaTUwcThrME5aSEh1MVFfQlhwVTF0dmNPb3lr?oc=5",
-    "source": "Reuters",
-    "published": "2026-12-16T03:13+00:00",
-    "score": 11,
-    "tags": [
-     "earnings",
-     "operations"
-    ],
-    "direction": "negative",
-    "primary": false
-   },
-   {
-    "id": "b1fa0af4a430d36e",
-    "title": "Nvidia provided Oracle's $15.7 billion equipment financing, Semafor reports",
-    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQNGlRcDc1aXNlVk93SVdWeGFJZkxpSmg1ZXBOYzgtN0VUTlZ1cEpmcTB0OUZvSXBpcGVXWkxiV1lVcGhMMWh1NEFyaXVyS2pac2JYZ3ZpVkprMHFHeW04dTI2TGY4TC1vOTFUZXpvWTk1YTRRM1cwX1pkTVpfclM5QlE3OW85a2UzTlhKdGs5TTFzOFlDMUMxc1NUQkk0RDhBQjhfVm1Va2YwbG1EWDdseVV4Y3hUZktfTmdlR3RIWmJNZ2Zib0g5Q2kyR0Y?oc=5",
-    "source": "Reuters",
-    "published": "2026-12-15T22:05+00:00",
-    "score": 9,
-    "tags": [
-     "earnings"
-    ],
-    "direction": "neutral",
-    "primary": false
-   },
-   {
-    "id": "7ba03cbc3c71eadf",
-    "title": "Not Nvidia. Not Broadcom. If I Could Buy and Hold Only 1 Artificial Intelligence (AI) Chip Stock Through 2030, It Would Be This One.",
-    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMDRkVk1PWlR0Znp0LTJWcmY2Q1BhSUFHUF9GZHlCdDNjM2U2aklhaE5RWW5IbWFnbnhjSzNYV09pcW1TcjBNS2ZNNjFNSmpRQUxwTmhPZ2dVcFlfWFl1bWdlSFpMaHNIM2xxaG93cHpWeUNPa0FGUU00NzR4blpCa0JXUEpYc0ViTUdIb2JpSDlRT3F3c0dRYw?oc=5",
-    "source": "Yahoo Finance",
-    "published": "2026-12-15T18:35+00:00",
-    "score": 5,
-    "tags": [
-     "ma"
-    ],
-    "direction": "neutral",
-    "primary": false
-   },
-   {
-    "id": "4ec1abb276c65b0c",
-    "title": "Nvidia Stock Is Down 46%. Is It a No-Brainer Buy at $127 or a Value Trap?",
-    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbU9SVzg5cFF4NjdlQWZBYjFpSVNlbGcxLXBCUC10UVRiS2RqeU9ENUtpcDFUTExrOWJ4dHZiajZpY2kxTGZ4Q3hIYWZ3SUtKcEczU1RNQncyWkRXSW5wd0FRVFlXcTBkSEJtWUdtc1lkUmYxc1hRa1VYQUNaQjdnOFBDeU9zcTFoNVlwR0RuY3hMQQ?oc=5",
-    "source": "Nasdaq",
-    "published": "2026-12-15T01:20+00:00",
+    "published": "2026-12-16T17:13+00:00",
     "score": 8,
     "tags": [
      "ma"
     ],
     "direction": "neutral",
     "primary": false
-   }
-  ],
-  "INTC": [
+   },
    {
-    "id": "7fa79be2a9859c9a",
-    "title": "Jim Cramer Calls Intel His ‘Worst Mistake’ of 2026 and Buys AMD Instead. Here’s What Went Wrong.",
-    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxObGdaTXJkRW9RNk50dWZPbUZ6V2dIVWlBWktyeDV1WGNPTHdia1FfM0V1NlhOVFFWX0RqVlJNRjBYRl83MnoyZi1yVEk3RTFnMHdodm8wcnZST1lXNTVKVEtkNHhlR204cGFib3JQRmg3ZkZTTERKWEpsNVhFWGxDRnFIUEl4QjhpWnczd1RrdGp5ZzdPQ3g3RFkteHlTbFVBdU44allKcVhLb0wzUVFCOXNWN3BTN2NQcHVyNlQwYkUtd1g5NDBacTBUbGlMQV90?oc=5",
+    "id": "2318810ea37dc5df",
+    "title": "Burry Drops Last Nvidia Puts, Buys Calls With Stock 50% Off",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMXFvM0VxMGQwdzNQLTlhbE9iODRxY3lOcnJXbjV5Um5zUHNJTklNTWcyYWgyTjRETTh6Z2RYRjFHNmROTHdMcTJPM0JidG9YSmp4eVNTdWI3NGJibXBTVmxtVVBKLS0tNF95Y3F3Nl9rTTBGMnRXT3JDcGFJenhsQzZnM0lFUkhEWnRwZ0Vn?oc=5",
+    "source": "FourWeekMBA",
+    "published": "2026-12-16T17:09+00:00",
+    "score": 5,
+    "tags": [
+     "ma"
+    ],
+    "direction": "negative",
+    "primary": false
+   },
+   {
+    "id": "935aa15bd1732bc5",
+    "title": "Nvidia Stock Has Been Cut in Half: Why It’s Time to Load Up",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPV3hqbzMtc1A1U2NvVUhfUHBuNzZXa19Vb0twc28zRHR3S281blJhVlNOeFZ0NWZaZVoxY3B2SXVENUtXWHZES2lxMUFFa0NYVlgtM25ScWM4czZycmdlX0YtMFBGdjNXN0xrcDMyM0Y3cm5fN2E3R3R2RjhIUHMzZzQyQkYzTDJsOXdMUWZ6OGI4UzRxQ0huWUJNYkc5cV9obnNv?oc=5",
     "source": "Barchart.com",
-    "published": "2026-12-16T12:55+00:00",
+    "published": "2026-12-16T17:08+00:00",
+    "score": 5,
+    "tags": [
+     "operations"
+    ],
+    "direction": "negative",
+    "primary": false
+   },
+   {
+    "id": "49516478d9013890",
+    "title": "Barron’s just gave up on Nvidia. Is this the ultimate contrarian buy signal?",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQRjFqcEZEN1hMZVV0T254cl9ZRGpBN2xXT3QyaHhoVGg5OTdZU0FEQTR4Y2Z4MG5UeGtEejVfc2pWRWVsZnZOSzF3TUVteGhNOEhHdTlQQ21TVS05ZGI3ekhPOFBJVzJzQkN5UC1HS180a0dUMldVcUxQbHMxUjZ5cHdWQU5xZ2xQWHpOcmZ6dkJsdGxDcUdqZHR1cE1JeDlXZ3c5SFlzemozUWhkNk81SnA0U21CZlJpV0pzMGN2UXZzRmw4RjJhTldR?oc=5",
+    "source": "Investing.com",
+    "published": "2026-12-16T15:08+00:00",
     "score": 5,
     "tags": [
      "ma"
@@ -985,11 +733,11 @@
     "primary": false
    },
    {
-    "id": "f57840859fccd93e",
-    "title": "INTC Stock Quote Price and Forecast",
-    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1lWkZjY0djMFFwSUlhcXJYVkRXQlptNHppd1R5NFlzSm9UckZacWJERUZpdWw5WlViaENhblBac0hQZ3BNdmZUZ1VONmU1dHp2?oc=5",
-    "source": "CNN",
-    "published": "2026-12-16T11:28+00:00",
+    "id": "fdc58597bce85efe",
+    "title": "Nvidia Stock Now Trades at Just 8.3 Times Forward Earnings",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdFRDZXhvdVdiRkIyc2gtUUFYMWdtcWZLaWRXZXBHbm5tSmpiRm9kNXE4cHY0d0VZQVEtbTFQQ2NobV9DNE50allCUm96WnlLR0NVWm1YTnBzMFhrQmNXeW1xcWZqM1hzZFV4cUtfNTNKZlZ1YjBfWndKZ283OTFUS2ozUGtOb0RhRVBDMWp0eDI2cElFa0UtUg?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2026-12-16T14:07+00:00",
     "score": 6,
     "tags": [
      "earnings"
@@ -998,24 +746,53 @@
     "primary": false
    },
    {
-    "id": "285e361e0ca7ad3d",
-    "title": "INVESTOR ALERT: Pomerantz Law Firm Reminds Investors with Losses on their Investment in Intel Corporation of Class Action Lawsuit and Upcoming Deadlines – INTC",
-    "link": "https://news.google.com/rss/articles/CBMiugJBVV95cUxPY0tkamsxVFNxZklhbDdIdk5TN2pCSzYydzJiT2hMckR5VzNEZ2FWNDZxMGFYNG84RWE4ak1BanlrdGtOVG0wSkw1dVluLWhjdjZUdWNMUFdFeklJZ2ozbk1wY01lOU5kaWVnUUZET0hfeHZzTjhGMmZiY1BVRVQtX1JHbEpuRnRzbU5McFRYV3VkRDZnMFVaaHlMeGxDRFBmdDlDa2tzRjRnd00zaEFtWGpkdi1ZTzE0NXI5RE9kZXVtZWNhdlgySG80aFp0N1VlM0JkWnB6Q3d4all4VmZWSnJxSXlwVjRuYk10YXEwcUtKbTJobnVfbVNETnp3SzBhdkZsTF9RZS1fLUtodUVyZlJ4RjROQ21hN01vV2pIWVpQYkdvaU05ZDdNTmNtOFNlOVlLa084eEg2UQ?oc=5",
-    "source": "FinancialContent",
-    "published": "2026-12-15T22:13+00:00",
+    "id": "8579f93fb58d4202",
+    "title": "Nvidia Stock Is Down 33% in 2026. Is It a Buy Before the New Year?",
+    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA0MnJmOUx5SC1EenZhcDVLTVFpNTJEclJFUGxlZkhnS2xZNFRZT3lQS2JnOU1NRlRHbE5WR2VRcUVSQkdnNmxfMkdGVFZyRERWZk14OHV3aGJ3VVNySmdxcm5YbTllSklXYVAyOF92alpwRnhCd210VDVMN2NBQQ?oc=5",
+    "source": "Nasdaq",
+    "published": "2026-12-16T14:05+00:00",
     "score": 5,
     "tags": [
-     "legal"
+     "ma"
+    ],
+    "direction": "neutral",
+    "primary": false
+   },
+   {
+    "id": "37588355409ebc04",
+    "title": "Nvidia Stock Caught Between Trump's China Chip Offer and Its Own Shipment Halt",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWVBUam1KUWZwX0thTmJyWUJic3h5ZFQ1Mmk5d2pkUDNiQlNmckM4UDd6OVVZSlU2NmZ3cnJvS2YzcjNjUldtLUYxejdMTWZDek9aSDVFQi16NF9HalZsX29QWHh2UnVZRzYtLUhTNXhIVWRvVF9ZSWJnLXBCMGxUYm9vVDZ6NlIwcWIwX2lFb3hVSGlwbFk0UlI2SDU1bF9H?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2026-12-16T13:18+00:00",
+    "score": 5,
+    "tags": [
+     "operations"
     ],
     "direction": "negative",
     "primary": false
    },
    {
-    "id": "0e5d2b70fb567646",
-    "title": "Why Intel (INTC) Says Demand Is Outrunning Its Supply",
-    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPb1RuV0E2SHpTNXpwWHlGY0oyOV9oVUE4Y1pORjUyMWN2UTNkZ29JeEhncGNqVkpaVTdDbGhYWms4Wm1PQjZNRWNIdzlobUhDczc1TVd0TmVSbHM2UXhiZkpBUmtXMm5mUmI0RmJLVDI4UWpsZDB1WUdrY3NwT1ljQ0hRU1lzbmx4bXNYTmI0dEhvLVdTelE?oc=5",
-    "source": "Yahoo Finance",
-    "published": "2026-12-15T14:15+00:00",
+    "id": "3af1eb11f287db89",
+    "title": "Exclusive | New York Attorney General Probes Nvidia Over Huang’s Affairs, Megaspeed Dealings",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWWZMSG11dkRZbWpvS0t0UnN4XzN3eWJNNVBidHFJSnUxc1BIeF84MmtSM0J2UVBIelVZaWNoMEtjSUd5em96SkpVVlR0SE1yWUpoRzQ2VC1mS1ppR2VoeUhHa1Rrb2ZrWk9ZMlUtV3dOMktxcGxoRnRybjJfR2JrTktPd1NXS1JnZjRxMm5iWEhnNUJIZ29oMFFFd1ZYekJyc2hlWE5hVTdzTS10UHBkYlFn?oc=5",
+    "source": "WSJ",
+    "published": "2026-12-16T03:53+00:00",
+    "score": 5,
+    "tags": [
+     "legal"
+    ],
+    "direction": "neutral",
+    "primary": false
+   }
+  ],
+  "INTC": [],
+  "NBIS": [
+   {
+    "id": "bfed2dd29fd5bb78",
+    "title": "Nebius: I Missed It Last Year, I Won't This Time (NASDAQ:NBIS)",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOV1lVZm16YnpyTnVPY2xza0J5WHFTMGtieEtYR1BvXzRVYTdoOHFoSUx3LWRLNlhhSDF3WmY5MXJVb2w5UktxbmdBXzAyRnlzc2VuaEp1SkJMYnNnSXo1MU5FWm1JYUdoc1hxYlp4bG5uTkpLOFpvZ09QdmgxSm1BVm5VRExROUdqZGNMTVBXUQ?oc=5",
+    "source": "Seeking Alpha",
+    "published": "2026-12-16T20:00+00:00",
     "score": 5,
     "tags": [
      "contract"
@@ -1024,20 +801,45 @@
     "primary": false
    },
    {
-    "id": "2c32c7a5ab0f30da",
-    "title": "AMD, Intel, Arm eye strong CPU shipments in 2027: GF",
-    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNnN1VktwNGZiNDgzT1lwZ093UlZDMFdJbzZCQkJZY2FSNDkxWVRHaTdqMUJSS09JNUhPbWhNSnl0U0ZhSHR4cWpjd3dxOVlJNU5uWjFoZUctRERwV2FlQWFqRF91OGY4U3c3ZjZJM0NwOXZjTzcxYUlFNGZmQUE1UFh4cGw1bjFjNTFuQzdSUEc?oc=5",
-    "source": "Seeking Alpha",
-    "published": "2026-12-14T16:26+00:00",
-    "score": 6,
+    "id": "32df5327009515e8",
+    "title": "Nebius Shares Jump Over 7% as Apple-Micron Deal Lifts AI Names, Even After Baird Cuts to Hold",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE92dmoxUExtbTFlZlNqUkd1TEgxM1I3dmFoMjljZ19qZDM1QThYUG92VHBDZk8xM0owYnBxMElZZWdSVXRseTRpVFZLaDFpVFhJMGp5ZnZqRUFlQ28wejh2UUp6OHd0LXJXdXhFWkpJWUN6THk4d0E?oc=5",
+    "source": "BigGo Finance",
+    "published": "2026-12-16T19:35+00:00",
+    "score": 10,
     "tags": [
-     "earnings"
+     "contract",
+     "operations"
     ],
-    "direction": "positive",
+    "direction": "neutral",
     "primary": false
-   }
-  ],
-  "NBIS": [
+   },
+   {
+    "id": "711c12a430c96d34",
+    "title": "Baird Just Cut Its Nebius Target From $200 to $110",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQOEtUUWtSa2xVTENjRmktLUxuNktpVkpPcDd4T0NXVUFDUkhWdGJOSzBYT3dFSGtfNF8waF9SOGFacUNqaG5RUzFpR3NyM1hsdC1Da1lZQXphaGNXY1JQT0w2MUhhVEFCUWZFUlZqX0h6YmRIYmxJbmk0YnZCbzZsclpFbldsX01HVTFoSkp6eXVHMjVIaDZqZ1d2WWR0Z295dlpVNzhpSkNfWTVQYWZlVXF3?oc=5",
+    "source": "TIKR.com",
+    "published": "2026-12-16T16:05+00:00",
+    "score": 8,
+    "tags": [
+     "operations"
+    ],
+    "direction": "negative",
+    "primary": false
+   },
+   {
+    "id": "fb1c003e7efcb7b0",
+    "title": "Nebius Pushed Its $7-9 Billion ARR Target to “Perhaps in February or March,” per Ankur Crawford. Neocloud Delays Keep Spreading",
+    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNNFRSZ0NraGZSVE1qSjZfbk95NXFUbmhSUzhGankwT293Z296bWpCRmdCa1pqVlA1ZzlBbGxDQWZNRTRDaWpYY2Vfa1FKMjF5THdMUU5DbjJXSW42THY0T1RQakhzcDVXeUZnTlBZQXhQR1ZKU1gyYkgzMDlKaGUtNGJEOFhZbzg5SzBpUy1LbmV3aExkU1FEV3Z4YTI3d1ZMV2FoYjlRVkpTWXVNRkFicTFaQnhmaXUxcEFONXY4Z19ycXJiRE01amI3R3kyVk5ZMzlfRDhZdlBDWVdNckNJckJ0UQ?oc=5",
+    "source": "TIKR.com",
+    "published": "2026-12-16T15:14+00:00",
+    "score": 8,
+    "tags": [
+     "operations"
+    ],
+    "direction": "negative",
+    "primary": false
+   },
    {
     "id": "3406d033847cfe64",
     "title": "Nebius Sinks 6% as Wells Fargo Warns Neocloud “Credit Risk Is Beginning to Translate Into Project Delays”",
@@ -1065,33 +867,6 @@
     "primary": false
    },
    {
-    "id": "aeb207def08debe3",
-    "title": "Nebius Is Down 4% in a Year Despite 571% Revenue Growth. Is It Really “a Hyperscaler Model”?",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNOVZDWUVBU2NrbjJtamI5VGFIc2d6SjFISVNWSmN6bnVDdjFMQkl5eTNWdlhhWjFOcmlsbDRqeVAyNklMNDg4OTdZd29BNDhwMkRrbk1Kb1cyZG51ejZzYVVDQ2hqM1BUS1V5OWNkOGc0YkpMbndxM294TUE0VzVLT1FQa3VyYlllS1ZidjU1SENrUkxudkpycmZQNzBaemprV0FNVnEyZERBWGN1N2oyR09B?oc=5",
-    "source": "TIKR.com",
-    "published": "2026-12-15T19:40+00:00",
-    "score": 6,
-    "tags": [
-     "earnings"
-    ],
-    "direction": "positive",
-    "primary": false
-   },
-   {
-    "id": "a0c9135cc60d9c35",
-    "title": "Nebius’ IR Head on Nvidia: “There’s No Guarantees, Backstop, Revenue Share.” Nvidia’s 10-Q Can Check That",
-    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMkdCekNJY1BtbG4xYmlNSmFoVXVIaFg2SlpaRUtvY2RQYUFkZ0xoUUhVU3YzR29oYTVJdEtuUk1TVWN0TFpVRVhsYzd0MXhFWUFTZWtEOGFmNmxVMVNHWU1iU1hqSDlTZE5IclJjZElQNDVLb1l3YVdSWUY0MzlpX0NWVThZclJWZVJVVmxMTkdraWFzeG1aQm9MVFZ3azFLZWE3R19iaEJtQWVMYlZSR2FTWjF3YUVEaFNpZ1JSRQ?oc=5",
-    "source": "TIKR.com",
-    "published": "2026-12-15T18:57+00:00",
-    "score": 12,
-    "tags": [
-     "earnings",
-     "filing"
-    ],
-    "direction": "neutral",
-    "primary": false
-   },
-   {
     "id": "21724f1eabcd14ad",
     "title": "Nebius Wins New Street Buy, If It Can Fund the Buildout",
     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPOEJfNzI3bDBkODBVYXNUS0JyOVdoRmkyVVFKRXljelM5Vzl0c1JqMHF1TGRFVmJ3aUdwVEJQWjVtMFhqamVvRlNUSEJnNy1FTzF0N1NVRzhxUHNvaDNnUk9Va0U4ZTlJOS1DbGxvbm0zbVVyWjk0SXh3MGdTa3dHMzAwbU56Vnh0YUJqQXZIS1JGcWRuZEhHWE9SYWpXQkJ2WUl4aVloQU1RYUMwLXlmbV82cDg?oc=5",
@@ -1104,142 +879,36 @@
     ],
     "direction": "positive",
     "primary": false
-   },
-   {
-    "id": "ae41f19807227809",
-    "title": "New Street Initiates Nebius at Buy",
-    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNWVma29qZy1JdkFBSkcxSkNPNGpTZWNxWG9yNXVSTFVIVHRpaG1SNmJwX2M0aHptVUo5akxSMkQ4VDZROFlRMHVFY2d2U21IQ3NwQ21GUThDUUxDSllTWl9YOHFTVWlhd3JLQzAzSHNjRVczWktPVk9meG5PRndvR1pvaTdRR011N2oyVk5fRnU?oc=5",
-    "source": "www.marketscreener.com",
-    "published": "2026-12-15T12:48+00:00",
-    "score": 5,
-    "tags": [
-     "ma"
-    ],
-    "direction": "neutral",
-    "primary": false
    }
   ],
-  "MRVL": [
+  "MRVL": [],
+  "META": [
    {
-    "id": "f8492e255c08430b",
-    "title": "Jensen Huang Called Marvell “the Next Trillion Dollar Company.” It’s Up 77% in a Year. Take Profits, or Buy More?",
-    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPLXhycTh3bHVwNHlVdzhNc2Q3X2lrSWF1OFpnWVFkWjd0N2E3TWhZZFdPTW5HTDdxS2NqVEVmX3RKa0lIcDE3eER2cGtEUjZGZ1VhcE5WbWdJWWtNU19YV1NuREJGeFphMXgyQ003Yk1Sd0hpNVFTYU9sdG5rX1l2UE1CNVEwVkM0YzBTRE5iNUhwcUYyTk9IRFMyUEYzQ1o3VTR2N2xCQlR0YVNGMXg3cjBmUWsxZDFlUF82VFJ5VjZsc0t2VGJ2Q2EwU2U?oc=5",
-    "source": "TIKR.com",
-    "published": "2026-12-16T13:52+00:00",
+    "id": "ccd2eac82dd03bae",
+    "title": "Bank Of Montreal (BMO): Autocallable notes linked to Meta Platforms, due December 2029",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOemt6SWFsYzdWZmVPX1dEZTdHTVhtYTh0MDJUX0psaTNRRVNiUHU5Z0ZmUjZDVXp2STB4ZTNTRHpZT0o2cHEyY3pYXzdDM0dQbjRQUXRjaFVOenljcTc2dG5RbGtIVlV4V1h1UDhoSGdyWWU5bGl3Z3VtUU5DZ0dWS3pyUkN1bkg2?oc=5",
+    "source": "Quantisnow",
+    "published": "2026-12-16T17:29+00:00",
     "score": 5,
     "tags": [
-     "ma"
-    ],
-    "direction": "neutral",
-    "primary": false
-   },
-   {
-    "id": "aba4a621848c9960",
-    "title": "Marvell: 5x 2031 Earnings Is Hard To Ignore (NASDAQ:MRVL)",
-    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWkU2Q0ZMOFN0YmJIenVLTl9TeU1rM3lpT1R4VTFITmVWZkZPSWUtNjdyOUpSTC1tTUJJREZhSld0UVVrNWxsdVpkVTY5RGdYMkxKc2xmSmE1aWIwb1FiTHZSSWUxRmRwaWtFcTZJTkZ5UVRVbXZhdVhYUWtSeWZzXzh6ZDhpZUJDcG8w?oc=5",
-    "source": "Seeking Alpha",
-    "published": "2026-12-15T18:00+00:00",
-    "score": 6,
-    "tags": [
-     "earnings"
-    ],
-    "direction": "neutral",
-    "primary": false
-   },
-   {
-    "id": "e5020f3dd8e7d62b",
-    "title": "Marvell Lumentum deal spread",
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE81RWxpemkzeWRaUVYyTUFacTRoeTJGTFk4dUR4TkpveEFwSkQ2Z3MwUmxJSEpOdUtUd2ZJWGRQZE9qbG5WWVU1cnlKcFB3NjhTcDljNk5kWmhEX3E2SGFyaVZ5R0FUVkwyZ0JLdQ?oc=5",
-    "source": "Startup Fortune",
-    "published": "2026-12-15T14:32+00:00",
-    "score": 5,
-    "tags": [
-     "contract"
-    ],
-    "direction": "neutral",
-    "primary": false
-   },
-   {
-    "id": "79535a756ceedd93",
-    "title": "Should Marvell Stock Investors Worry About Its Growth Forecast?",
-    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNY3JQanZRdGdxZmhWMzRDQlBvWlhXZFktTWtnd0I2blY3dm5IZ3hsUFNVOFRselo5R05VenBBaUdrNGw2OTN6VnBBdUh0Z0NwY3lwYWdlYVo2Wlc1TUdGVDZ4MXozZE9jVzMzNkNLZW5ickxIZHViWWxmUWVYVWp5SFJET0gzR09fc2NZc01RbmNKMkpod3Jpbk5pRjl5SWFZLVRTZTU2c1R3U0lwdmg2TVQyMzN4bjFncGhNRGQzQ28?oc=5",
-    "source": "Trefis",
-    "published": "2026-12-15T09:49+00:00",
-    "score": 6,
-    "tags": [
-     "earnings"
-    ],
-    "direction": "positive",
-    "primary": false
-   },
-   {
-    "id": "cb5cd8a4d68ef6db",
-    "title": "BofA flips Marvell and Coherent to Buy as AI optics get picked over GPUs",
-    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPaG5saVNrRklRMnBBWmZsMkltektpTGYxWE1LbkdZZTVybklWNWFmWG9mMExKaFdIeFVyZ1EzRG1wd3FwSnhpd0VCMVU1Q1JCNTdNaU9mQ3RWRzJJaGZZUUs0NzF1NjlkWFZ2R29UcDIwN3dvb1U1dDBfVmxBbmN3dzhLRWxlMTFUeURsRVllaTBWSUVkaVUtYWJ3eTNMUi1nX1E?oc=5",
-    "source": "Startup Fortune",
-    "published": "2026-12-15T00:24+00:00",
-    "score": 5,
-    "tags": [
-     "ma"
-    ],
-    "direction": "neutral",
-    "primary": false
-   },
-   {
-    "id": "d21f25cf3fd44c1b",
-    "title": "BofA Upgrades Marvell to Buy, Calls Chipmaker a Differentiated AI Infrastructure Play",
-    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA5VXN6YnRPR2Z0d0JralBJZUtSTWk3VktzTDRuTk9SOURNeW41R2kxX3cxTlUyRWVHMlNtMGNIZzVvU3dvMmo2Yzl2OExFMlp2ZzdWbDljR1dfTHlZQlprMkxsRzY3OFVNaTY2OTRoMHVPQ1BBSVE?oc=5",
-    "source": "BigGo Finance",
-    "published": "2026-12-14T19:05+00:00",
-    "score": 5,
-    "tags": [
-     "ma"
-    ],
-    "direction": "positive",
-    "primary": false
-   },
-   {
-    "id": "434cb24baedf5613",
-    "title": "Marvell Declares $0.06 Quarterly Dividend, Payable Jan. 28",
-    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNaUp0ZzRkeHlPdDBJdjYwbm85TlJyVDk1dldkUEFTcTdZS1pVODlBSW9fS0g4eDhfWmY2UzZYWVpZSzBLck5EOHR4WUgtZFowVDZRbXYwR2FxanRXUTdsS0thRDZJeHdNT1Qwc2tnNWg3eFJUVWJjcjlGMnc5UEY1YWpYdzhJTHlvTGQw?oc=5",
-    "source": "Briefs Finance",
-    "published": "2026-12-14T17:30+00:00",
-    "score": 14,
-    "tags": [
-     "earnings",
      "capital"
     ],
-    "direction": "neutral",
+    "direction": "negative",
     "primary": false
    },
    {
-    "id": "7109ddc847b0926b",
-    "title": "Jim Cramer Tracks Marvell’s Sales Outlook From $18 Billion to “More Than $22 Billion”",
-    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNa1pvMkRiTHdOR1BxaWNQcmtIQUtnNVhLNTFYcmladTRRQzhYWFJocFZLY3VyS2c2NlN2TGdPU2p3SW1tZlBBZkdHUkxsR2VyODV1VEZnSzYxd0RXVGdXcmF3MURybGdhWGEwejliZkc1TlA0NWNRak5LbnNvZ1BQSkFxLUpaZUE?oc=5",
-    "source": "TIKR.com",
-    "published": "2026-12-14T17:11+00:00",
-    "score": 9,
+    "id": "d798d4267600aece",
+    "title": "(META) Risk-Controlled Trading Report (META:CA)",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTkthVWxWZEx2cGg0UlF4VWJyaG1VbXpacHJvYy1qSFlMWllCVHAzdTF5SDRLMDVXcUg0WDJ1ZEY1TVVEQjZ2dUNBR3V5UHdUMXpFMUVHTXM4RHNMQVNwckM0UFdXWm5kYTJ2eHFxMkN2cjczRUFFWHFhVG1JLXhoTmVKTzBYT0Y4amUyMkpPRTRKYVU0eUxOUg?oc=5",
+    "source": "Stock Traders Daily",
+    "published": "2026-12-16T15:08+00:00",
+    "score": 6,
     "tags": [
      "earnings"
     ],
     "direction": "neutral",
     "primary": false
    },
-   {
-    "id": "bcc9077288054165",
-    "title": "The Lumentum Merger Creates “$10 Billion in Operating Income”, Says Marvell’s CEO. Now It Has to Close",
-    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeVJ6ZzFKNW9WNW1CM0czYXlqd2g4QW5JNlV4X0M4d0xabUNUVnE5NzlNb0FvTTRwUlR6bGxTZVd2V004QmltaGhMXy1Oc0JaZjVjUFhSM2IySXRISVNoRFA3TkxJV3VrLVc5T3ROQ3lwNmZ3Ml9WYVY1Ti0xMXBESUlDT2JVZkk2?oc=5",
-    "source": "TIKR.com",
-    "published": "2026-12-14T17:03+00:00",
-    "score": 8,
-    "tags": [
-     "ma"
-    ],
-    "direction": "neutral",
-    "primary": false
-   }
-  ],
-  "META": [
    {
     "id": "05cf77432010575e",
     "title": "Meta Platforms (META) Stock: Climbs Despite $295 Million French Antitrust Fine",
@@ -1263,19 +932,6 @@
     "score": 6,
     "tags": [
      "earnings"
-    ],
-    "direction": "neutral",
-    "primary": false
-   },
-   {
-    "id": "4ea3ba8a730120bd",
-    "title": "Outages Hit Meta Platforms: How to Play META Stock After Facebook, Instagram, WhatsApp Went Down",
-    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNODVaUjc5R3pDdGprZUpDMWVBQVpOOXI2QXJQcDZERHBvV212VkM0TExral9GVWtaeG5GbGhMc2dMQ183MFpHNEltYUZVNmczTENoR0xMTS1NNHMtb25QN3k0QjRZMy0tMy1MeTZLN0FDUEQtbUdTMkRpdXdCUkw3cjN0WFcwNnJRaVFMSDk2djJNbnVXN3pFNG5QQm1tbmJzRWNrNlBWSjVaZ1RHbDc1bTJvVzFZZVl3NlFxdHJ6UHVXNGh5eUVxSmZSLS14a0R3RUJR?oc=5",
-    "source": "Barchart.com",
-    "published": "2026-12-14T19:52+00:00",
-    "score": 5,
-    "tags": [
-     "operations"
     ],
     "direction": "neutral",
     "primary": false
@@ -1308,17 +964,19 @@
    "sec: HTTP 403"
   ],
   "INTC": [
-   "sec: HTTP 403"
+   "sec: HTTP 403",
+   "news: HTTP 429"
   ],
   "NBIS": [
    "sec: HTTP 403"
   ],
   "MRVL": [
-   "sec: HTTP 403"
+   "sec: HTTP 403",
+   "news: HTTP 429"
   ],
   "META": [
    "sec: HTTP 403"
   ]
  },
- "count": 95
+ "count": 69
 }
