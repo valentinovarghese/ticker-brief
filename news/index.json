@@ -1,6 +1,6 @@
 {
- "checked": "2027-01-01T20:59:18+00:00",
- "changed": "2027-01-01T20:59:18+00:00",
+ "checked": "2027-01-02T01:51:59+00:00",
+ "changed": "2027-01-02T01:51:59+00:00",
  "window_hours": 48,
  "tickers": {
   "AAPL": [
@@ -83,6 +83,19 @@
     "primary": false
    },
    {
+    "id": "87b86f8dd66851bb",
+    "title": "AAPL Stock Quote Price and Forecast",
+    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE00U3JoRzhkckt5aVFxb1NVNnBndWhrcDM5N0NqUzZGUk8xQk04OF9jVWRULXh2RmlJaGpTS1FJWEREaUlNUnhfSHk2cm53NllX?oc=5",
+    "source": "CNN",
+    "published": "2026-12-31T20:32+00:00",
+    "score": 6,
+    "tags": [
+     "earnings"
+    ],
+    "direction": "neutral",
+    "primary": false
+   },
+   {
     "id": "0637bfc35dfe95cd",
     "title": "Hackers race to develop Apple iPhone exploit that could affect millions of devices: report (AAPL)",
     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbXlyWjJZSnV1SGhnNmdUNV8wR0xvQUgzak5NRWd2bHFXMjllelpJbmdzY2VuMFZaZkRrbW9lb0JZZUt6Q0lza1FNa3o1X0xja254MGQ3OE5ZZHF3SGsyM29MYVZPclc0cTdnbWNwbno2eENfbktkaEZMQ3UwQVdqUElHcm9fRzA2SklUOFgtWTV1cVpOdV9UZnFwODlKOEc4NzJtR2hBdHlMUklRdnptcEU5SkNnemhMVTFCb0NR?oc=5",
@@ -119,19 +132,6 @@
      "earnings"
     ],
     "direction": "neutral",
-    "primary": false
-   },
-   {
-    "id": "827cdf1cb89f93ca",
-    "title": "Apple Reportedly Plans to Stock Over 30 Million iPhone 18 and iPhone 18e Units Despite Rumored Cost Cuts",
-    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1CWmE2RjVjZFVRR2t2VGlINHFwbUkxNGxfZzhSa0xWeUFpd3JRZmItT2V0V194YUpuTmh2Q04tdDN3alNNaDBHbnctNHdNMUp3T0Zob21WYThWWGkyXzVnMDdvM25OWXRrUVFsS1NsR1hSMm1iV2c?oc=5",
-    "source": "WinCentral",
-    "published": "2026-12-31T09:02+00:00",
-    "score": 5,
-    "tags": [
-     "operations"
-    ],
-    "direction": "negative",
     "primary": false
    }
   ],
@@ -189,19 +189,6 @@
     "primary": false
    },
    {
-    "id": "953fcc827d042dbb",
-    "title": "Forget SpaceX: Amazon Could Win the Compute Anthropic Planned to Spend $3 Billion a Month On",
-    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOcnVaUGN4QXhRLUoxZjAxQ0xGNDVqX1RXZk9QTGRHRFZSV0U0SWg2MnA5aEVLR0l5X3hhckpJZnpjTUFNa1RaV0d4MnpUeFhudlZkNWtYVE43VDI4OVZOMnZKTWRPQThqQ29tSWhMc2VVSVgwMDVaYWhrbE5tWUpPT2pSNmVsZzd5WkJIUWtzUjl2cUQwSzdWbE53SnBMd003UmhGLXkwS21CeFRNcmtSQXNTLXFZOGM?oc=5",
-    "source": "TIKR.com",
-    "published": "2026-12-31T15:49+00:00",
-    "score": 8,
-    "tags": [
-     "contract"
-    ],
-    "direction": "positive",
-    "primary": false
-   },
-   {
     "id": "9cbc5d8eaa76d2f7",
     "title": "Amazon shares weekly forecast: Consolidation persists as price remains pinned below resistance",
     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNaG0wbFdSM052NzVsZk92SjVuZ01iZ1BiNU5zUFl3ekYzaEh3aWVQcjl0Mms1SXNMcG9qbDdNTm5OTzdVcS00b2lGenV1eXdZZk9Ueko1WE9GRlY3UFJudV9yNzNSTE1CZE5DNlktaXNhUi1SMnFIbTBxWXI0c0w3Nk92bks5N2drLVpKNg?oc=5",
@@ -212,6 +199,19 @@
      "earnings"
     ],
     "direction": "neutral",
+    "primary": false
+   },
+   {
+    "id": "953fcc827d042dbb",
+    "title": "Forget SpaceX: Amazon Could Win the Compute Anthropic Planned to Spend $3 Billion a Month On",
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZ0ZJcFloeEtSeXJ0NFM2VDVhLTBhRkxVVkdlcDNBQllHakhnc3lOQXdnS3N0d1B1Q3FBUEUxWUpnQmxPRG5vemtOdVAtVTZoVGRFS3pWdXI5NTdWUVJoR2xoYWY0OFhpTTNBeE5YRFBGTml3dWlPd01uV0ZMUVd4djA4dHBQNTdvZjYxOWV5ZnIxOWsySUo4TkRlN1c3X200WkdybXREUVNQbUJwXzMtUFd4dmFkelh1VXNFY0R0LWFRcXZvMy11cQ?oc=5",
+    "source": "TIKR.com",
+    "published": "2026-12-31T14:15+00:00",
+    "score": 8,
+    "tags": [
+     "contract"
+    ],
+    "direction": "positive",
     "primary": false
    },
    {
@@ -239,22 +239,22 @@
     ],
     "direction": "neutral",
     "primary": false
-   },
-   {
-    "id": "8f72f2c5f613da62",
-    "title": "Amazon’s Instinct Deal Will Likely Have a Small Sales Impact, But It Offers Big Strategic Leverage",
-    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMTV6QUl4ZjlWLVdVRjdBWE5sWXJOeTN5Q1JzRE1xZDdfNGkzQzdsZ09NLUtLbFZrdFBRaG9rU0JJVkVkeEdJcnFvWmhLNHNtdGM5OHMtZTA4N0tBLVUyeEZLdF9HOGRXNXJoT0xxRGZGZEJCRmpyTUZBU1RVeVhDQlZINElTZTlublI5MnU2YnpNNFNITVZ1azhEWlZsQQ?oc=5",
-    "source": "Yahoo Finance",
-    "published": "2026-12-30T21:48+00:00",
-    "score": 5,
-    "tags": [
-     "contract"
-    ],
-    "direction": "neutral",
-    "primary": false
    }
   ],
   "TSLA": [
+   {
+    "id": "53eaf800b8c25331",
+    "title": "Tesla Q4 Deliveries: What to Watch for Saturday’s Report",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5nYTNhamZtaHBQeFUxVlR2WUYwbjExSEJpVW1vcTc4bGgyTG5jcXlZR19fenVneEljUlJ0RlhJYldsQ1VHSUZYUTRMVklyUzVxREV2X0xDS3hvWDBFaGJGVXRVOUNCRmYxLUZma2NmM08xMnFtU1E?oc=5",
+    "source": "Barron's",
+    "published": "2027-01-01T21:35+00:00",
+    "score": 6,
+    "tags": [
+     "earnings"
+    ],
+    "direction": "neutral",
+    "primary": false
+   },
    {
     "id": "00b79f44350782a8",
     "title": "Dow Jones Futures: Stock Market Breaks Key Levels; Meta, SpaceX, Amazon, Tesla Near Buy Points To Start 2027",
@@ -323,8 +323,8 @@
    {
     "id": "cc6a9032b562d504",
     "title": "TSLA Stock Alert: What Investors Need to Know Amid a Probe That Could Force Tesla to Recall Millions of Vehicles",
-    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSEJMTGRCWU5lM1NsR2VWaktadU9oOS1pemdqU25sTS1OYmZGSnFDRENwOERrOUFRMTh0cFpBYXVDTm13TGVmTm8yeHNjTmRad3lfa2pRZUdFX29ubVRGY291a2pNRHN6ZmYzNzFvR2lUOVJrYnpwRUp5d19LOFRrVGF6RUVDMzA3bjVYUHNFVDBKNHAzMzB2OVIwWWo?oc=5",
-    "source": "Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOX05KMUZxb1h5VWFPbnNEU3NPMjhUVmxwUnB0amFjSW1wbVBnNDY5WmxKTkNrWF9BZ1B3TDJjS0hwOUNQWHhtTU5hX18yT2VKTmh5cUZRYkZhaG5ZUVRsZ2l0ODVsWjZ0RzVLT01Wc1lYSk9RQ2NVZHhCWlRxYjhneHltazNWUF9QeVNvdUlfSnhEQm11NF9fV3Nra1pZZDFfbkhkRFczT0dQdFBDNFJ4TXRteHpmMHNVNmhWVi1XQ1E4ekVuYmVNOFB5Y1NWMDJGTXQxTVdSclMwVnJlMkltNmg5SFRuYWVhNllN?oc=5",
+    "source": "Barchart.com",
     "published": "2026-12-31T15:56+00:00",
     "score": 10,
     "tags": [
@@ -361,35 +361,23 @@
     ],
     "direction": "positive",
     "primary": false
-   },
-   {
-    "id": "8854494d96bc538c",
-    "title": "Learn Why The Bull Case For Palantir Stock Could Change Following Guidance Raise",
-    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMWc2YmlrUmpfa04zSzZ4UFpET2FYMW9OSEFvcEZMZko4bXQwRENRU094QWxibmJCTmxSbjFZeTlmeTAza2hZM0tQeVpIYURBOHRYckdfQU9CdXRHR3p4MzhhX25QWnhHNTdCRjhRRzJzN0hfd0hWUm1VcktGWVF4RS1lajJvUkNIUjFhX21HckxXSEtCb1Y4ag?oc=5",
-    "source": "Yahoo Finance",
-    "published": "2026-12-30T21:09+00:00",
-    "score": 6,
-    "tags": [
-     "earnings"
-    ],
-    "direction": "positive",
-    "primary": false
-   },
-   {
-    "id": "abb3f782b2296471",
-    "title": "PLTR Stock Quote Price and Forecast",
-    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5OczhoclROTzRScHYxdzFkV05RZk5ValVkQmo2TEx5NUxIaGN3X1dXZ2d5SlJ5V3BTS3JsdEF1N0czV256MVhWUU9rUjlXRWJO?oc=5",
-    "source": "CNN",
-    "published": "2026-12-30T21:00+00:00",
-    "score": 6,
-    "tags": [
-     "earnings"
-    ],
-    "direction": "neutral",
-    "primary": false
    }
   ],
   "MSFT": [
+   {
+    "id": "1ce2c52ae6f8b69c",
+    "title": "Microsoft Stock Forecast: Is Spending $190 Billion on AI Infrastructure in 2026 — Is MSFT a Buy at $452?",
+    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPSzQzUHo1QjF5QktqWDB4dWJVLXhIYldVYlQ5TW14ai12WG0yQlhGcjUxSW5ZMHBtZExmNkMzVXBqd3E1Wk1vcjBsQlhDelBZQXNLQWtfTDhIZUdGVjRKYXNjZUw5RlFlMmpsNUE3Y3AxWGJIYnlVcUs3Ym1JX21CSTZfT1FkSEdHR0FjTW1MSXkyYWNicXV1Zm1nZ1VUNm1ydHMwbVl3TExqaVpjQTl3QzBaZV8tTVRtN3RmX3dGSWVTdjl6NmQtN0NNNGNwV0E?oc=5",
+    "source": "TradingKey",
+    "published": "2027-01-01T12:00+00:00",
+    "score": 14,
+    "tags": [
+     "earnings",
+     "ma"
+    ],
+    "direction": "neutral",
+    "primary": false
+   },
    {
     "id": "f46830eccb79c1d8",
     "title": "Microsoft Corporation (MSFT) Beats Expectations, Powered by Cloud Momentum",
@@ -428,32 +416,6 @@
     ],
     "direction": "neutral",
     "primary": false
-   },
-   {
-    "id": "df4a7c92bacb3668",
-    "title": "Will Microsoft Split Its Stock? 1 Share of 1986 Is Now 288",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9FZS03U3dnTkZ3MXl5UHVBdUJLY25oUklrN3JuYkdqeTdSSHhKSXctc0tDQV83Q2FFaEp5M1lPaUJNYTRmalJ3YnRlYktjc1FNdWwyMFdqaXVDQQ?oc=5",
-    "source": "FourWeekMBA",
-    "published": "2026-12-30T23:49+00:00",
-    "score": 5,
-    "tags": [
-     "capital"
-    ],
-    "direction": "neutral",
-    "primary": false
-   },
-   {
-    "id": "c7f017385358d9a9",
-    "title": "Microsoft stock forecast: $492 estimate and its weak spot",
-    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1Sc0NrN2V1X2hSbWZTekk5VGcyNXd2T0k5M2VSb2VQazRZakZEMk91TFZqdXZyQVkwWkNJejN5QUcxMFdpXzZfVHVwdUZCZ0RZa01DU2luNy1Wa29xTGU5U1RPZlU1el8xLUpjT1FFaDNyUG41dWdRWVZxcy0?oc=5",
-    "source": "Techi",
-    "published": "2026-12-30T21:36+00:00",
-    "score": 9,
-    "tags": [
-     "earnings"
-    ],
-    "direction": "negative",
-    "primary": false
    }
   ],
   "GOOGL": [
@@ -489,9 +451,9 @@
    {
     "id": "18f60592f5185a0a",
     "title": "Robinhood Markets, Inc. (HOOD) Stock Forecasts",
-    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMUVwUTF2T1M4UkNHNzB3d0twWXAzQzNfTzVqU3pfSzlqOGdFa1J5NlJZcXRZaEJ5NThCMm9sSFk4X3NlWTM3ZExScTJUbllTOWd5ZENUZTg0SEZCejRhUERuanVSVVZrRE0xQWJ2YUNobC1tTC16SkVvUkR3OEd6UWYzanVsQlJYXzVSckF3LXc?oc=5",
-    "source": "Yahoo! Finance Canada",
-    "published": "2027-01-01T04:13+00:00",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQOU1Za3VlOHdJRnJNeWl4MXJ2b0xjclc2SDBqT0dpU3hHQk1ZQlRUeFBPdTZ2U0NTc0VYTXJrWl9ReE00QlNNZjJINlZyXzc5alRsTjFhMHM3VFJlU0Q2MEFqS25kODdBTHRwNEJqNTJTRTgxTTcybnVjcmlPWFF0WFJGNDFydk9vc0t1bQ?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2027-01-01T04:27+00:00",
     "score": 6,
     "tags": [
      "earnings"
@@ -593,19 +555,6 @@
     ],
     "direction": "neutral",
     "primary": false
-   },
-   {
-    "id": "895aa527f809b866",
-    "title": "Nvidia stock closes lower after company opens probe into CEO Jensen Huang - ABC News - Breaking News, Latest News and Videos",
-    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSGdCVXFUbVFHRGZpeE1wVjZ1ekhMRHh0aVZmSG5sZTl6Q1dSeUVwTFBsQ09iTlVHNURTT3M4b2ttTGRqU0xWQTlUcld5dG55Zlh6ay11NFY2VGQ0djc2NWliS1RSYnVqYWRyajRUZ0YtWWtVaDRxcHNJcjlCUGw3bGFFWDgyT2J5M2d3aGNtYldaZXpDTWdJdm9aTDPSAaIBQVVfeXFMT0Z3cEdFWWhNemxyYVlQWFJEQm8tYllLbm1MTzFZektNR0RKczg3b2U1NXNfVkYxWklzQUR6bHVqQ1IyaU9KWnZER3VLUlRITnFaU3VhRTR6alp4dUhOeXFKM3BUZG1XeTQ5WFBRUGtBYlBRY3F6dzhYSkZNX3RuUFZKS2RHN1Z5MlNsTjdKelk5Q2RmT1hwT2hqU1h5LS1kQzh3?oc=5",
-    "source": "ABC News - Breaking News, Latest News and Videos",
-    "published": "2026-12-31T03:23+00:00",
-    "score": 5,
-    "tags": [
-     "legal"
-    ],
-    "direction": "negative",
-    "primary": false
    }
   ],
   "INTC": [
@@ -645,19 +594,6 @@
     "score": 6,
     "tags": [
      "filing"
-    ],
-    "direction": "neutral",
-    "primary": false
-   },
-   {
-    "id": "d22a14ea88dc857c",
-    "title": "Intel (INTC): US May Buy 241M Shares at $20; Foundry Trigger",
-    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYUQwekhTM1l0Yi1mZXZ4Yno3ZXE5SHlmWTdkX0N5WUpFYWFVQXBMajVVMFQyYjJuc1FobHVwWmwxZkx2NHFYN0hjYmw0UndzTEhCRWZBaVZ0anZIZUdoallWNktkWVlTb1NqMlUwLXNNaDlNZ09Ja0hzbzZEajN3eTA5NEZVWGRGaDNSeUFucWI?oc=5",
-    "source": "FourWeekMBA",
-    "published": "2026-12-31T20:47+00:00",
-    "score": 8,
-    "tags": [
-     "ma"
     ],
     "direction": "neutral",
     "primary": false
@@ -735,6 +671,19 @@
     "source": "Trefis",
     "published": "2026-12-31T11:58+00:00",
     "score": 5,
+    "tags": [
+     "contract"
+    ],
+    "direction": "neutral",
+    "primary": false
+   },
+   {
+    "id": "1929c1206f2a0047",
+    "title": "Intel Is Trapped at $57 With China Orders Piling Up—Why 2027 Breaks the Lock",
+    "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPbGVhMW5PTjhBSVRqcmk3NXgyTWtXYlpYUC1IU1RnUTh4TG9YNlc4V3MzWTlFdlNuNnZCUEJSdGRUcXJyN0tjd1lJQ3JmZUFQbS16bXdzTDB5RHYxUVRuaXlmOTZGWGdpcEZROFJKWUpndXdpN1p0MWRvSG5OZ0UwMXBwT05lZXlxTUJtQjFlbWhRWnlQaFF1ODJtdENVVEpZa0xUVVN6djA4aWFEcEswTTIyeGgxaDBTWTBkTmdnYzMwUGhwbU9wTUNzT3dpUWFBWkU0Rm1JWWJrVkxYcktCbjN6QVpvazNRMEh1cjZ6eEI?oc=5",
+    "source": "The Globe and Mail",
+    "published": "2026-12-31T03:11+00:00",
+    "score": 8,
     "tags": [
      "contract"
     ],
@@ -825,6 +774,33 @@
   ],
   "META": [
    {
+    "id": "abe58a63a96c1954",
+    "title": "Meta Stock Price Forecast — META ($703.13) $745 Upside Target on 26% Revenue Growth and 2-for-1 Class C Split",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSEhIOUhpMlNSNnJGR2RMZWRSQThTTHlGR1JibzJvanJPVVZsLUtJUmtWaGl3dkEyMTZOUU5leTRsdUhSYVZsTVlsQW1xOXNOeVJ4YXc5MGR5SGQwZW0tX3ZuaGVUeGVLSVpoaWdLVWV1VHNJUzJGVUV3Y0lTYTFWLXdSUFZKUlpPQW4yQUtrTUhBS2VhdE1iNS1nSmVacUREZUxYbFdlTkJXdTBNbWxidTNqNWZ0ajdBOEw2Sk1JOFE?oc=5",
+    "source": "TradingNEWS",
+    "published": "2027-01-01T21:14+00:00",
+    "score": 14,
+    "tags": [
+     "earnings",
+     "capital"
+    ],
+    "direction": "positive",
+    "primary": false
+   },
+   {
+    "id": "affb3490eefaddc8",
+    "title": "Meta (META) Stock Looks Like A Bargain On Earnings",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNcXNiYTRaVE9LaXpzbUhiT2dKREJnc0MxMEN2ekZ4WXBSbHNMRjNEZ0V2UExKdjl6b0NBV0FVRnBVeUNLNjlMWFdXS25aaWN0TnJIRnNqcGxYaFdwZ2VqNzFabDBuNFN5ejVvbVZZU09PdVlQcFhnUkxNVGlXZVRxMi1CQVpQaVJNdFdROUJ5YlBJNVdhNFlOVmt3?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2027-01-01T21:07+00:00",
+    "score": 6,
+    "tags": [
+     "earnings"
+    ],
+    "direction": "neutral",
+    "primary": false
+   },
+   {
     "id": "44ab7863b6181e85",
     "title": "What Could Meta Platforms (META) Discovery In California Scam Ad Lawsuit Reveal?",
     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPS3c0QzRGMUlFMFpPbnBtbHA1TmRxQThwMkdtLU9mUGRFTGlJelI2ZGw3UV9JMmk2alJJQVc1anV1SGl3R2FQZVBrck5SZ1cwQTZrN2JtR01FVkppV0FpU1JQbVg5LUJNOEpXQjZrV2RZZGgxV05VcG1MQjhnTnRGYzQtU1JpUjI2WUY0S29sSlZvaW1tam9sSENvdzUzZ0dySEE?oc=5",
@@ -875,19 +851,6 @@
     ],
     "direction": "neutral",
     "primary": false
-   },
-   {
-    "id": "9ba84081b1daed40",
-    "title": "Meta Platforms COO Olivan Reports Sales of 1,466 Shares",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQb0hJTjRnQWFzTU53bm1uQUQtVVVRXzhoWm5LNk5nVXpkaEYtSER3dGZyel9ZNDVuaTljRXN1d0pHZXhocC1tWThENnZzd090NFFkRk5oN2NxNWFubVQtZDF3YzFPeGNuSEdQWlppSzBfby0yb2wwTzJmblgwM2NRVXJuM3BYbzZMal81RHBmYUZMQ3RsME1PZlhiU3otMlYtR3dtdHlqUUpmSWtueWpXLXBB?oc=5",
-    "source": "StockTitan",
-    "published": "2026-12-30T23:47+00:00",
-    "score": 6,
-    "tags": [
-     "earnings"
-    ],
-    "direction": "neutral",
-    "primary": false
    }
   ]
  },
@@ -929,5 +892,5 @@
    "sec: HTTP 403"
   ]
  },
- "count": 66
+ "count": 63
 }
